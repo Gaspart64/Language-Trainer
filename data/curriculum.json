@@ -1,0 +1,2262 @@
+{
+  "variety": "Latin American Spanish (Mexican/US neutral)",
+  "native_language": "English",
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "units": [
+    {
+      "id": "A1.1",
+      "level": "A1",
+      "title": "Articles, gender, number, and ser",
+      "concepts_introduced": [
+        "article.gender",
+        "noun.plural",
+        "adj.agreement.gender",
+        "adj.agreement.number",
+        "ser.present.identity",
+        "ser.present.characteristic"
+      ],
+      "new_lemmas": [
+        {
+          "lemma": "el",
+          "pos": "DET",
+          "gloss": "the (masculine article)"
+        },
+        {
+          "lemma": "la",
+          "pos": "DET",
+          "gloss": "the (feminine article)"
+        },
+        {
+          "lemma": "uno",
+          "pos": "DET",
+          "gloss": "a/an article lemma"
+        },
+        {
+          "lemma": "ser",
+          "pos": "VERB",
+          "gloss": "to be"
+        },
+        {
+          "lemma": "libro",
+          "pos": "NOUN",
+          "gender": "Masc",
+          "gloss": "book"
+        },
+        {
+          "lemma": "casa",
+          "pos": "NOUN",
+          "gender": "Fem",
+          "gloss": "house"
+        },
+        {
+          "lemma": "mesa",
+          "pos": "NOUN",
+          "gender": "Fem",
+          "gloss": "table"
+        },
+        {
+          "lemma": "silla",
+          "pos": "NOUN",
+          "gender": "Fem",
+          "gloss": "chair"
+        },
+        {
+          "lemma": "perro",
+          "pos": "NOUN",
+          "gender": "Masc",
+          "gloss": "dog"
+        },
+        {
+          "lemma": "gato",
+          "pos": "NOUN",
+          "gender": "Masc",
+          "gloss": "cat"
+        },
+        {
+          "lemma": "carro",
+          "pos": "NOUN",
+          "gender": "Masc",
+          "gloss": "car"
+        },
+        {
+          "lemma": "habitación",
+          "pos": "NOUN",
+          "gender": "Fem",
+          "gloss": "room"
+        },
+        {
+          "lemma": "escuela",
+          "pos": "NOUN",
+          "gender": "Fem",
+          "gloss": "school"
+        },
+        {
+          "lemma": "jardín",
+          "pos": "NOUN",
+          "gender": "Masc",
+          "gloss": "garden"
+        },
+        {
+          "lemma": "niño",
+          "pos": "NOUN",
+          "gender": "Masc",
+          "gloss": "boy"
+        },
+        {
+          "lemma": "niña",
+          "pos": "NOUN",
+          "gender": "Fem",
+          "gloss": "girl"
+        },
+        {
+          "lemma": "maestro",
+          "pos": "NOUN",
+          "gender": "Masc",
+          "gloss": "male teacher"
+        },
+        {
+          "lemma": "maestra",
+          "pos": "NOUN",
+          "gender": "Fem",
+          "gloss": "female teacher"
+        },
+        {
+          "lemma": "amigo",
+          "pos": "NOUN",
+          "gender": "Masc",
+          "gloss": "male friend"
+        },
+        {
+          "lemma": "amiga",
+          "pos": "NOUN",
+          "gender": "Fem",
+          "gloss": "female friend"
+        },
+        {
+          "lemma": "hermano",
+          "pos": "NOUN",
+          "gender": "Masc",
+          "gloss": "brother"
+        },
+        {
+          "lemma": "hermana",
+          "pos": "NOUN",
+          "gender": "Fem",
+          "gloss": "sister"
+        },
+        {
+          "lemma": "ventana",
+          "pos": "NOUN",
+          "gender": "Fem",
+          "gloss": "window"
+        },
+        {
+          "lemma": "puerta",
+          "pos": "NOUN",
+          "gender": "Fem",
+          "gloss": "door"
+        },
+        {
+          "lemma": "lápiz",
+          "pos": "NOUN",
+          "gender": "Masc",
+          "gloss": "pencil"
+        },
+        {
+          "lemma": "cuaderno",
+          "pos": "NOUN",
+          "gender": "Masc",
+          "gloss": "notebook"
+        },
+        {
+          "lemma": "hombre",
+          "pos": "NOUN",
+          "gender": "Masc",
+          "gloss": "man"
+        },
+        {
+          "lemma": "mujer",
+          "pos": "NOUN",
+          "gender": "Fem",
+          "gloss": "woman"
+        },
+        {
+          "lemma": "médico",
+          "pos": "NOUN",
+          "gender": "Masc",
+          "gloss": "doctor"
+        },
+        {
+          "lemma": "estudiante",
+          "pos": "NOUN",
+          "gender": "Com",
+          "gloss": "student"
+        },
+        {
+          "lemma": "nuevo",
+          "pos": "ADJ",
+          "gloss": "new"
+        },
+        {
+          "lemma": "pequeño",
+          "pos": "ADJ",
+          "gloss": "small"
+        },
+        {
+          "lemma": "viejo",
+          "pos": "ADJ",
+          "gloss": "old"
+        },
+        {
+          "lemma": "negro",
+          "pos": "ADJ",
+          "gloss": "black"
+        },
+        {
+          "lemma": "blanco",
+          "pos": "ADJ",
+          "gloss": "white"
+        },
+        {
+          "lemma": "rojo",
+          "pos": "ADJ",
+          "gloss": "red"
+        },
+        {
+          "lemma": "limpio",
+          "pos": "ADJ",
+          "gloss": "clean"
+        },
+        {
+          "lemma": "moderno",
+          "pos": "ADJ",
+          "gloss": "modern"
+        },
+        {
+          "lemma": "hermoso",
+          "pos": "ADJ",
+          "gloss": "beautiful"
+        },
+        {
+          "lemma": "alto",
+          "pos": "ADJ",
+          "gloss": "tall"
+        },
+        {
+          "lemma": "inteligente",
+          "pos": "ADJ",
+          "gloss": "intelligent"
+        },
+        {
+          "lemma": "amable",
+          "pos": "ADJ",
+          "gloss": "kind"
+        },
+        {
+          "lemma": "tranquilo",
+          "pos": "ADJ",
+          "gloss": "calm"
+        },
+        {
+          "lemma": "paciente",
+          "pos": "ADJ",
+          "gloss": "patient"
+        },
+        {
+          "lemma": "divertido",
+          "pos": "ADJ",
+          "gloss": "funny"
+        },
+        {
+          "lemma": "útil",
+          "pos": "ADJ",
+          "gloss": "useful"
+        },
+        {
+          "lemma": "grande",
+          "pos": "ADJ",
+          "gloss": "large"
+        },
+        {
+          "lemma": "cómodo",
+          "pos": "ADJ",
+          "gloss": "comfortable"
+        },
+        {
+          "lemma": "marrón",
+          "pos": "ADJ",
+          "gloss": "brown"
+        },
+        {
+          "lemma": "amarillo",
+          "pos": "ADJ",
+          "gloss": "yellow"
+        },
+        {
+          "lemma": "verde",
+          "pos": "ADJ",
+          "gloss": "green"
+        },
+        {
+          "lemma": "bonito",
+          "pos": "ADJ",
+          "gloss": "pretty"
+        },
+        {
+          "lemma": "y",
+          "pos": "CCONJ",
+          "gloss": "and"
+        }
+      ]
+    },
+    {
+      "id": "A1.2",
+      "level": "A1",
+      "title": "Adjectives, estar, and location",
+      "concepts_introduced": [
+        "adj.position",
+        "adj.agreement.gender",
+        "adj.agreement.number",
+        "estar.state",
+        "estar.location",
+        "ser.estar.contrast"
+      ],
+      "new_lemmas": [
+        {
+          "lemma": "estar",
+          "pos": "VERB",
+          "gloss": "to be (state/location)"
+        },
+        {
+          "lemma": "sopa",
+          "pos": "NOUN",
+          "gender": "Fem",
+          "gloss": "soup"
+        },
+        {
+          "lemma": "café",
+          "pos": "NOUN",
+          "gender": "Masc",
+          "gloss": "coffee"
+        },
+        {
+          "lemma": "clase",
+          "pos": "NOUN",
+          "gender": "Fem",
+          "gloss": "class"
+        },
+        {
+          "lemma": "leche",
+          "pos": "NOUN",
+          "gender": "Fem",
+          "gloss": "milk"
+        },
+        {
+          "lemma": "té",
+          "pos": "NOUN",
+          "gender": "Masc",
+          "gloss": "tea"
+        },
+        {
+          "lemma": "arroz",
+          "pos": "NOUN",
+          "gender": "Masc",
+          "gloss": "rice"
+        },
+        {
+          "lemma": "comida",
+          "pos": "NOUN",
+          "gender": "Fem",
+          "gloss": "food"
+        },
+        {
+          "lemma": "plato",
+          "pos": "NOUN",
+          "gender": "Masc",
+          "gloss": "plate/dish"
+        },
+        {
+          "lemma": "pan",
+          "pos": "NOUN",
+          "gender": "Masc",
+          "gloss": "bread"
+        },
+        {
+          "lemma": "bebé",
+          "pos": "NOUN",
+          "gender": "Masc",
+          "gloss": "baby"
+        },
+        {
+          "lemma": "llave",
+          "pos": "NOUN",
+          "gender": "Fem",
+          "gloss": "key"
+        },
+        {
+          "lemma": "bolsa",
+          "pos": "NOUN",
+          "gender": "Fem",
+          "gloss": "bag"
+        },
+        {
+          "lemma": "garaje",
+          "pos": "NOUN",
+          "gender": "Masc",
+          "gloss": "garage"
+        },
+        {
+          "lemma": "cama",
+          "pos": "NOUN",
+          "gender": "Fem",
+          "gloss": "bed"
+        },
+        {
+          "lemma": "patio",
+          "pos": "NOUN",
+          "gender": "Masc",
+          "gloss": "yard/patio"
+        },
+        {
+          "lemma": "salón",
+          "pos": "NOUN",
+          "gender": "Masc",
+          "gloss": "classroom/living room"
+        },
+        {
+          "lemma": "banco",
+          "pos": "NOUN",
+          "gender": "Masc",
+          "gloss": "bank"
+        },
+        {
+          "lemma": "restaurante",
+          "pos": "NOUN",
+          "gender": "Masc",
+          "gloss": "restaurant"
+        },
+        {
+          "lemma": "calle",
+          "pos": "NOUN",
+          "gender": "Fem",
+          "gloss": "street"
+        },
+        {
+          "lemma": "tienda",
+          "pos": "NOUN",
+          "gender": "Fem",
+          "gloss": "store"
+        },
+        {
+          "lemma": "ciudad",
+          "pos": "NOUN",
+          "gender": "Fem",
+          "gloss": "city"
+        },
+        {
+          "lemma": "María",
+          "pos": "PROPN",
+          "gender": "Fem",
+          "gloss": "María"
+        },
+        {
+          "lemma": "frío",
+          "pos": "ADJ",
+          "gloss": "cold"
+        },
+        {
+          "lemma": "caliente",
+          "pos": "ADJ",
+          "gloss": "hot"
+        },
+        {
+          "lemma": "tibio",
+          "pos": "ADJ",
+          "gloss": "warm"
+        },
+        {
+          "lemma": "listo",
+          "pos": "ADJ",
+          "gloss": "ready"
+        },
+        {
+          "lemma": "delicioso",
+          "pos": "ADJ",
+          "gloss": "delicious"
+        },
+        {
+          "lemma": "abierto",
+          "pos": "ADJ",
+          "gloss": "open"
+        },
+        {
+          "lemma": "cerrado",
+          "pos": "ADJ",
+          "gloss": "closed"
+        },
+        {
+          "lemma": "cansado",
+          "pos": "ADJ",
+          "gloss": "tired"
+        },
+        {
+          "lemma": "triste",
+          "pos": "ADJ",
+          "gloss": "sad"
+        },
+        {
+          "lemma": "feliz",
+          "pos": "ADJ",
+          "gloss": "happy"
+        },
+        {
+          "lemma": "dormido",
+          "pos": "ADJ",
+          "gloss": "asleep"
+        },
+        {
+          "lemma": "fresco",
+          "pos": "ADJ",
+          "gloss": "fresh/cool"
+        },
+        {
+          "lemma": "salado",
+          "pos": "ADJ",
+          "gloss": "salty"
+        },
+        {
+          "lemma": "amargo",
+          "pos": "ADJ",
+          "gloss": "bitter"
+        },
+        {
+          "lemma": "oscuro",
+          "pos": "ADJ",
+          "gloss": "dark"
+        },
+        {
+          "lemma": "interesante",
+          "pos": "ADJ",
+          "gloss": "interesting"
+        },
+        {
+          "lemma": "ahora",
+          "pos": "ADV",
+          "gloss": "now"
+        },
+        {
+          "lemma": "hoy",
+          "pos": "ADV",
+          "gloss": "today"
+        },
+        {
+          "lemma": "siempre",
+          "pos": "ADV",
+          "gloss": "always"
+        },
+        {
+          "lemma": "sobre",
+          "pos": "ADP",
+          "gloss": "on/over"
+        },
+        {
+          "lemma": "en",
+          "pos": "ADP",
+          "gloss": "in/at/on"
+        },
+        {
+          "lemma": "debajo",
+          "pos": "ADV",
+          "gloss": "underneath"
+        },
+        {
+          "lemma": "cerca",
+          "pos": "ADV",
+          "gloss": "near"
+        },
+        {
+          "lemma": "de",
+          "pos": "ADP",
+          "gloss": "of/from"
+        }
+      ]
+    },
+    {
+      "id": "A1.3",
+      "level": "A1",
+      "title": "Regular -ar present, pronouns, and negation",
+      "concepts_introduced": [
+        "present.ar.regular",
+        "subject.pronoun",
+        "null.subject",
+        "negation.no"
+      ],
+      "new_lemmas": [
+        {
+          "lemma": "hablar",
+          "pos": "VERB",
+          "gloss": "to speak"
+        },
+        {
+          "lemma": "trabajar",
+          "pos": "VERB",
+          "gloss": "to work"
+        },
+        {
+          "lemma": "estudiar",
+          "pos": "VERB",
+          "gloss": "to study"
+        },
+        {
+          "lemma": "cocinar",
+          "pos": "VERB",
+          "gloss": "to cook"
+        },
+        {
+          "lemma": "bailar",
+          "pos": "VERB",
+          "gloss": "to dance"
+        },
+        {
+          "lemma": "cantar",
+          "pos": "VERB",
+          "gloss": "to sing"
+        },
+        {
+          "lemma": "caminar",
+          "pos": "VERB",
+          "gloss": "to walk"
+        },
+        {
+          "lemma": "comprar",
+          "pos": "VERB",
+          "gloss": "to buy"
+        },
+        {
+          "lemma": "buscar",
+          "pos": "VERB",
+          "gloss": "to look for"
+        },
+        {
+          "lemma": "mirar",
+          "pos": "VERB",
+          "gloss": "to watch/look at"
+        },
+        {
+          "lemma": "escuchar",
+          "pos": "VERB",
+          "gloss": "to listen to"
+        },
+        {
+          "lemma": "esperar",
+          "pos": "VERB",
+          "gloss": "to wait/hope"
+        },
+        {
+          "lemma": "necesitar",
+          "pos": "VERB",
+          "gloss": "to need"
+        },
+        {
+          "lemma": "usar",
+          "pos": "VERB",
+          "gloss": "to use"
+        },
+        {
+          "lemma": "visitar",
+          "pos": "VERB",
+          "gloss": "to visit"
+        },
+        {
+          "lemma": "llamar",
+          "pos": "VERB",
+          "gloss": "to call"
+        },
+        {
+          "lemma": "preparar",
+          "pos": "VERB",
+          "gloss": "to prepare"
+        },
+        {
+          "lemma": "practicar",
+          "pos": "VERB",
+          "gloss": "to practice"
+        },
+        {
+          "lemma": "pagar",
+          "pos": "VERB",
+          "gloss": "to pay"
+        },
+        {
+          "lemma": "ayudar",
+          "pos": "VERB",
+          "gloss": "to help"
+        },
+        {
+          "lemma": "descansar",
+          "pos": "VERB",
+          "gloss": "to rest"
+        },
+        {
+          "lemma": "dibujar",
+          "pos": "VERB",
+          "gloss": "to draw"
+        },
+        {
+          "lemma": "enseñar",
+          "pos": "VERB",
+          "gloss": "to teach"
+        },
+        {
+          "lemma": "conversar",
+          "pos": "VERB",
+          "gloss": "to converse"
+        },
+        {
+          "lemma": "viajar",
+          "pos": "VERB",
+          "gloss": "to travel"
+        },
+        {
+          "lemma": "trabajo",
+          "pos": "NOUN",
+          "gloss": "work",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "música",
+          "pos": "NOUN",
+          "gloss": "music",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "español",
+          "pos": "NOUN",
+          "gloss": "Spanish language",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "inglés",
+          "pos": "NOUN",
+          "gloss": "English language",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "tarea",
+          "pos": "NOUN",
+          "gloss": "homework/task",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "con",
+          "pos": "ADP",
+          "gloss": "with"
+        },
+        {
+          "lemma": "a",
+          "pos": "ADP",
+          "gloss": "to/at"
+        },
+        {
+          "lemma": "pero",
+          "pos": "CCONJ",
+          "gloss": "but"
+        },
+        {
+          "lemma": "yo",
+          "pos": "PRON",
+          "gloss": "I"
+        },
+        {
+          "lemma": "tú",
+          "pos": "PRON",
+          "gloss": "you (informal singular)"
+        },
+        {
+          "lemma": "él",
+          "pos": "PRON",
+          "gloss": "he"
+        },
+        {
+          "lemma": "ella",
+          "pos": "PRON",
+          "gloss": "she"
+        },
+        {
+          "lemma": "nosotros",
+          "pos": "PRON",
+          "gloss": "we"
+        },
+        {
+          "lemma": "ellos",
+          "pos": "PRON",
+          "gloss": "they"
+        },
+        {
+          "lemma": "no",
+          "pos": "ADV",
+          "gloss": "not"
+        }
+      ]
+    },
+    {
+      "id": "A1.4",
+      "level": "A1",
+      "title": "Regular -er/-ir present and questions",
+      "concepts_introduced": [
+        "present.er_ir.regular",
+        "question.yes_no",
+        "question.words"
+      ],
+      "new_lemmas": [
+        {
+          "lemma": "comer",
+          "pos": "VERB",
+          "gloss": "to eat"
+        },
+        {
+          "lemma": "beber",
+          "pos": "VERB",
+          "gloss": "to drink"
+        },
+        {
+          "lemma": "leer",
+          "pos": "VERB",
+          "gloss": "to read"
+        },
+        {
+          "lemma": "aprender",
+          "pos": "VERB",
+          "gloss": "to learn"
+        },
+        {
+          "lemma": "vender",
+          "pos": "VERB",
+          "gloss": "to sell"
+        },
+        {
+          "lemma": "correr",
+          "pos": "VERB",
+          "gloss": "to run"
+        },
+        {
+          "lemma": "abrir",
+          "pos": "VERB",
+          "gloss": "to open"
+        },
+        {
+          "lemma": "vivir",
+          "pos": "VERB",
+          "gloss": "to live"
+        },
+        {
+          "lemma": "escribir",
+          "pos": "VERB",
+          "gloss": "to write"
+        },
+        {
+          "lemma": "recibir",
+          "pos": "VERB",
+          "gloss": "to receive"
+        },
+        {
+          "lemma": "compartir",
+          "pos": "VERB",
+          "gloss": "to share"
+        },
+        {
+          "lemma": "decidir",
+          "pos": "VERB",
+          "gloss": "to decide"
+        },
+        {
+          "lemma": "subir",
+          "pos": "VERB",
+          "gloss": "to go up/upload"
+        },
+        {
+          "lemma": "asistir",
+          "pos": "VERB",
+          "gloss": "to attend"
+        },
+        {
+          "lemma": "describir",
+          "pos": "VERB",
+          "gloss": "to describe"
+        },
+        {
+          "lemma": "fruta",
+          "pos": "NOUN",
+          "gloss": "fruit",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "manzana",
+          "pos": "NOUN",
+          "gloss": "apple",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "verdura",
+          "pos": "NOUN",
+          "gloss": "vegetable",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "agua",
+          "pos": "NOUN",
+          "gloss": "water",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "jugo",
+          "pos": "NOUN",
+          "gloss": "juice",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "carta",
+          "pos": "NOUN",
+          "gloss": "letter",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "película",
+          "pos": "NOUN",
+          "gloss": "movie",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "correo",
+          "pos": "NOUN",
+          "gloss": "mail/email",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "periódico",
+          "pos": "NOUN",
+          "gloss": "newspaper",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "revista",
+          "pos": "NOUN",
+          "gloss": "magazine",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "universidad",
+          "pos": "NOUN",
+          "gloss": "university",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "trabajador",
+          "pos": "NOUN",
+          "gloss": "worker",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "canción",
+          "pos": "NOUN",
+          "gloss": "song",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "poema",
+          "pos": "NOUN",
+          "gloss": "poem",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "qué",
+          "pos": "PRON",
+          "gloss": "what"
+        },
+        {
+          "lemma": "quién",
+          "pos": "PRON",
+          "gloss": "who"
+        },
+        {
+          "lemma": "dónde",
+          "pos": "ADV",
+          "gloss": "where"
+        },
+        {
+          "lemma": "cuándo",
+          "pos": "ADV",
+          "gloss": "when"
+        },
+        {
+          "lemma": "cómo",
+          "pos": "ADV",
+          "gloss": "how"
+        },
+        {
+          "lemma": "cuánto",
+          "pos": "PRON",
+          "gloss": "how much/how many"
+        },
+        {
+          "lemma": "por qué",
+          "pos": "ADV",
+          "gloss": "why"
+        },
+        {
+          "lemma": "o",
+          "pos": "CCONJ",
+          "gloss": "or"
+        }
+      ]
+    },
+    {
+      "id": "A1.5",
+      "level": "A1",
+      "title": "Tener, hay, numbers, age, and obligation",
+      "concepts_introduced": [
+        "tener.present",
+        "haber.hay",
+        "tener.que",
+        "numbers.0_100",
+        "age.tener"
+      ],
+      "new_lemmas": [
+        {
+          "lemma": "tener",
+          "pos": "VERB",
+          "gloss": "to have"
+        },
+        {
+          "lemma": "haber",
+          "pos": "VERB",
+          "gloss": "to be/exist (hay)"
+        },
+        {
+          "lemma": "cero",
+          "pos": "NUM",
+          "gloss": "zero"
+        },
+        {
+          "lemma": "dos",
+          "pos": "NUM",
+          "gloss": "two"
+        },
+        {
+          "lemma": "tres",
+          "pos": "NUM",
+          "gloss": "three"
+        },
+        {
+          "lemma": "cuatro",
+          "pos": "NUM",
+          "gloss": "four"
+        },
+        {
+          "lemma": "cinco",
+          "pos": "NUM",
+          "gloss": "five"
+        },
+        {
+          "lemma": "seis",
+          "pos": "NUM",
+          "gloss": "six"
+        },
+        {
+          "lemma": "siete",
+          "pos": "NUM",
+          "gloss": "seven"
+        },
+        {
+          "lemma": "ocho",
+          "pos": "NUM",
+          "gloss": "eight"
+        },
+        {
+          "lemma": "nueve",
+          "pos": "NUM",
+          "gloss": "nine"
+        },
+        {
+          "lemma": "diez",
+          "pos": "NUM",
+          "gloss": "ten"
+        },
+        {
+          "lemma": "once",
+          "pos": "NUM",
+          "gloss": "eleven"
+        },
+        {
+          "lemma": "doce",
+          "pos": "NUM",
+          "gloss": "twelve"
+        },
+        {
+          "lemma": "trece",
+          "pos": "NUM",
+          "gloss": "thirteen"
+        },
+        {
+          "lemma": "catorce",
+          "pos": "NUM",
+          "gloss": "fourteen"
+        },
+        {
+          "lemma": "quince",
+          "pos": "NUM",
+          "gloss": "fifteen"
+        },
+        {
+          "lemma": "dieciséis",
+          "pos": "NUM",
+          "gloss": "sixteen"
+        },
+        {
+          "lemma": "diecisiete",
+          "pos": "NUM",
+          "gloss": "seventeen"
+        },
+        {
+          "lemma": "dieciocho",
+          "pos": "NUM",
+          "gloss": "eighteen"
+        },
+        {
+          "lemma": "diecinueve",
+          "pos": "NUM",
+          "gloss": "nineteen"
+        },
+        {
+          "lemma": "veinte",
+          "pos": "NUM",
+          "gloss": "twenty"
+        },
+        {
+          "lemma": "treinta",
+          "pos": "NUM",
+          "gloss": "thirty"
+        },
+        {
+          "lemma": "cuarenta",
+          "pos": "NUM",
+          "gloss": "forty"
+        },
+        {
+          "lemma": "cincuenta",
+          "pos": "NUM",
+          "gloss": "fifty"
+        },
+        {
+          "lemma": "sesenta",
+          "pos": "NUM",
+          "gloss": "sixty"
+        },
+        {
+          "lemma": "setenta",
+          "pos": "NUM",
+          "gloss": "seventy"
+        },
+        {
+          "lemma": "ochenta",
+          "pos": "NUM",
+          "gloss": "eighty"
+        },
+        {
+          "lemma": "noventa",
+          "pos": "NUM",
+          "gloss": "ninety"
+        },
+        {
+          "lemma": "cien",
+          "pos": "NUM",
+          "gloss": "one hundred"
+        },
+        {
+          "lemma": "año",
+          "pos": "NOUN",
+          "gloss": "year",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "dinero",
+          "pos": "NOUN",
+          "gloss": "money",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "minuto",
+          "pos": "NOUN",
+          "gloss": "minute",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "teléfono",
+          "pos": "NOUN",
+          "gloss": "telephone",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "peso",
+          "pos": "NOUN",
+          "gloss": "peso",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "problema",
+          "pos": "NOUN",
+          "gloss": "problem",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "moneda",
+          "pos": "NOUN",
+          "gloss": "coin",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "boleto",
+          "pos": "NOUN",
+          "gloss": "ticket",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "mascota",
+          "pos": "NOUN",
+          "gloss": "pet",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "que",
+          "pos": "SCONJ",
+          "gloss": "that/to"
+        },
+        {
+          "lemma": "para",
+          "pos": "ADP",
+          "gloss": "for"
+        }
+      ]
+    },
+    {
+      "id": "A1.6",
+      "level": "A1",
+      "title": "Ir, hacer, poder, querer, saber, and plans",
+      "concepts_introduced": [
+        "ir.present",
+        "hacer.present",
+        "poder.present",
+        "querer.present",
+        "saber.present",
+        "ir.a.infinitive"
+      ],
+      "new_lemmas": [
+        {
+          "lemma": "ir",
+          "pos": "VERB",
+          "gloss": "to go"
+        },
+        {
+          "lemma": "hacer",
+          "pos": "VERB",
+          "gloss": "to do/make"
+        },
+        {
+          "lemma": "poder",
+          "pos": "VERB",
+          "gloss": "can/to be able"
+        },
+        {
+          "lemma": "querer",
+          "pos": "VERB",
+          "gloss": "to want"
+        },
+        {
+          "lemma": "saber",
+          "pos": "VERB",
+          "gloss": "to know (information/how)"
+        },
+        {
+          "lemma": "cine",
+          "pos": "NOUN",
+          "gloss": "movie theater",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "parque",
+          "pos": "NOUN",
+          "gloss": "park",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "playa",
+          "pos": "NOUN",
+          "gloss": "beach",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "museo",
+          "pos": "NOUN",
+          "gloss": "museum",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "biblioteca",
+          "pos": "NOUN",
+          "gloss": "library",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "mercado",
+          "pos": "NOUN",
+          "gloss": "market",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "fiesta",
+          "pos": "NOUN",
+          "gloss": "party",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "juego",
+          "pos": "NOUN",
+          "gloss": "game",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "deporte",
+          "pos": "NOUN",
+          "gloss": "sport",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "plan",
+          "pos": "NOUN",
+          "gloss": "plan",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "ejercicio",
+          "pos": "NOUN",
+          "gloss": "exercise",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "proyecto",
+          "pos": "NOUN",
+          "gloss": "project",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "respuesta",
+          "pos": "NOUN",
+          "gloss": "answer",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "fin",
+          "pos": "NOUN",
+          "gloss": "end",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "semana",
+          "pos": "NOUN",
+          "gloss": "week",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "sábado",
+          "pos": "NOUN",
+          "gloss": "Saturday",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "domingo",
+          "pos": "NOUN",
+          "gloss": "Sunday",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "venir",
+          "pos": "VERB",
+          "gloss": "to come"
+        },
+        {
+          "lemma": "salir",
+          "pos": "VERB",
+          "gloss": "to go out"
+        },
+        {
+          "lemma": "pasear",
+          "pos": "VERB",
+          "gloss": "to take a walk"
+        },
+        {
+          "lemma": "juntos",
+          "pos": "ADJ",
+          "gloss": "together"
+        },
+        {
+          "lemma": "también",
+          "pos": "ADV",
+          "gloss": "also"
+        },
+        {
+          "lemma": "todavía",
+          "pos": "ADV",
+          "gloss": "still/yet"
+        }
+      ]
+    },
+    {
+      "id": "A1.7",
+      "level": "A1",
+      "title": "Possessives, demonstratives, contractions, and personal a",
+      "concepts_introduced": [
+        "possessives",
+        "demonstratives",
+        "contractions.al_del",
+        "personal.a"
+      ],
+      "new_lemmas": [
+        {
+          "lemma": "mi",
+          "pos": "DET",
+          "gloss": "my"
+        },
+        {
+          "lemma": "tu",
+          "pos": "DET",
+          "gloss": "your (informal singular)"
+        },
+        {
+          "lemma": "su",
+          "pos": "DET",
+          "gloss": "his/her/their"
+        },
+        {
+          "lemma": "nuestro",
+          "pos": "DET",
+          "gloss": "our (masculine singular)"
+        },
+        {
+          "lemma": "esta",
+          "pos": "DET",
+          "gloss": "this (feminine)"
+        },
+        {
+          "lemma": "este",
+          "pos": "DET",
+          "gloss": "this (masculine)"
+        },
+        {
+          "lemma": "estos",
+          "pos": "DET",
+          "gloss": "these (masculine)"
+        },
+        {
+          "lemma": "estas",
+          "pos": "DET",
+          "gloss": "these (feminine)"
+        },
+        {
+          "lemma": "ese",
+          "pos": "DET",
+          "gloss": "that (masculine)"
+        },
+        {
+          "lemma": "esa",
+          "pos": "DET",
+          "gloss": "that (feminine)"
+        },
+        {
+          "lemma": "esos",
+          "pos": "DET",
+          "gloss": "those (masculine)"
+        },
+        {
+          "lemma": "esas",
+          "pos": "DET",
+          "gloss": "those (feminine)"
+        },
+        {
+          "lemma": "al",
+          "pos": "ADP",
+          "gloss": "to the (a + el)"
+        },
+        {
+          "lemma": "del",
+          "pos": "ADP",
+          "gloss": "of/from the (de + el)"
+        },
+        {
+          "lemma": "abuelo",
+          "pos": "NOUN",
+          "gloss": "grandfather",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "abuela",
+          "pos": "NOUN",
+          "gloss": "grandmother",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "primo",
+          "pos": "NOUN",
+          "gloss": "male cousin",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "prima",
+          "pos": "NOUN",
+          "gloss": "female cousin",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "vecino",
+          "pos": "NOUN",
+          "gloss": "neighbor",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "vecina",
+          "pos": "NOUN",
+          "gloss": "neighbor",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "hijo",
+          "pos": "NOUN",
+          "gloss": "son",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "hija",
+          "pos": "NOUN",
+          "gloss": "daughter",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "papá",
+          "pos": "NOUN",
+          "gloss": "dad",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "mamá",
+          "pos": "NOUN",
+          "gloss": "mom",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "mochila",
+          "pos": "NOUN",
+          "gloss": "backpack",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "reloj",
+          "pos": "NOUN",
+          "gloss": "clock/watch",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "foto",
+          "pos": "NOUN",
+          "gloss": "photo",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "regalo",
+          "pos": "NOUN",
+          "gloss": "gift",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "bicicleta",
+          "pos": "NOUN",
+          "gloss": "bicycle",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "doctor",
+          "pos": "NOUN",
+          "gloss": "doctor",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "México",
+          "pos": "PROPN",
+          "gloss": "Mexico"
+        },
+        {
+          "lemma": "Ana",
+          "pos": "PROPN",
+          "gloss": "Ana"
+        },
+        {
+          "lemma": "Luis",
+          "pos": "PROPN",
+          "gloss": "Luis"
+        },
+        {
+          "lemma": "Pedro",
+          "pos": "PROPN",
+          "gloss": "Pedro"
+        },
+        {
+          "lemma": "Sofía",
+          "pos": "PROPN",
+          "gloss": "Sofía"
+        }
+      ]
+    },
+    {
+      "id": "A1.8",
+      "level": "A1",
+      "title": "Time, routines, reflexives, and gustar",
+      "concepts_introduced": [
+        "time.date",
+        "reflexive.daily",
+        "gustar.present"
+      ],
+      "new_lemmas": [
+        {
+          "lemma": "gustar",
+          "pos": "VERB",
+          "gloss": "to like/please"
+        },
+        {
+          "lemma": "levantarse",
+          "pos": "VERB",
+          "gloss": "to get up"
+        },
+        {
+          "lemma": "bañarse",
+          "pos": "VERB",
+          "gloss": "to bathe/take a bath"
+        },
+        {
+          "lemma": "ducharse",
+          "pos": "VERB",
+          "gloss": "to shower"
+        },
+        {
+          "lemma": "lavarse",
+          "pos": "VERB",
+          "gloss": "to wash oneself"
+        },
+        {
+          "lemma": "cepillarse",
+          "pos": "VERB",
+          "gloss": "to brush oneself"
+        },
+        {
+          "lemma": "hora",
+          "pos": "NOUN",
+          "gloss": "hour/time",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "mañana",
+          "pos": "NOUN",
+          "gloss": "morning",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "tarde",
+          "pos": "NOUN",
+          "gloss": "afternoon/evening",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "noche",
+          "pos": "NOUN",
+          "gloss": "night",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "mediodía",
+          "pos": "NOUN",
+          "gloss": "noon",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "medianoche",
+          "pos": "NOUN",
+          "gloss": "midnight",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "lunes",
+          "pos": "NOUN",
+          "gloss": "Monday",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "martes",
+          "pos": "NOUN",
+          "gloss": "Tuesday",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "miércoles",
+          "pos": "NOUN",
+          "gloss": "Wednesday",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "jueves",
+          "pos": "NOUN",
+          "gloss": "Thursday",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "viernes",
+          "pos": "NOUN",
+          "gloss": "Friday",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "enero",
+          "pos": "NOUN",
+          "gloss": "January",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "febrero",
+          "pos": "NOUN",
+          "gloss": "February",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "marzo",
+          "pos": "NOUN",
+          "gloss": "March",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "abril",
+          "pos": "NOUN",
+          "gloss": "April",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "mayo",
+          "pos": "NOUN",
+          "gloss": "May",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "junio",
+          "pos": "NOUN",
+          "gloss": "June",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "julio",
+          "pos": "NOUN",
+          "gloss": "July",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "agosto",
+          "pos": "NOUN",
+          "gloss": "August",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "septiembre",
+          "pos": "NOUN",
+          "gloss": "September",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "octubre",
+          "pos": "NOUN",
+          "gloss": "October",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "noviembre",
+          "pos": "NOUN",
+          "gloss": "November",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "diciembre",
+          "pos": "NOUN",
+          "gloss": "December",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "me",
+          "pos": "PRON",
+          "gloss": "to/for me"
+        },
+        {
+          "lemma": "te",
+          "pos": "PRON",
+          "gloss": "to/for you"
+        },
+        {
+          "lemma": "le",
+          "pos": "PRON",
+          "gloss": "to/for him/her"
+        },
+        {
+          "lemma": "les",
+          "pos": "PRON",
+          "gloss": "to/for them"
+        },
+        {
+          "lemma": "se",
+          "pos": "PRON",
+          "gloss": "reflexive pronoun"
+        },
+        {
+          "lemma": "nos",
+          "pos": "PRON",
+          "gloss": "to/for us"
+        },
+        {
+          "lemma": "mano",
+          "pos": "NOUN",
+          "gloss": "hand",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "diente",
+          "pos": "NOUN",
+          "gloss": "tooth",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "temprano",
+          "pos": "ADV",
+          "gloss": "early"
+        },
+        {
+          "lemma": "reunión",
+          "pos": "NOUN",
+          "gloss": "meeting",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "primero",
+          "pos": "NUM",
+          "gloss": "first"
+        }
+      ]
+    },
+    {
+      "id": "A2.1",
+      "level": "A2",
+      "title": "Stem-changing verbs; conocer and saber",
+      "concepts_introduced": [
+        "stem_change.e_ie",
+        "stem_change.o_ue",
+        "stem_change.e_i",
+        "conocer.vs.saber"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "A2.2",
+      "level": "A2",
+      "title": "Reflexive verbs and frequency",
+      "concepts_introduced": [
+        "reflexive.expanded",
+        "frequency.adverbs"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "A2.3",
+      "level": "A2",
+      "title": "Direct and indirect object pronouns",
+      "concepts_introduced": [
+        "object.direct",
+        "object.indirect",
+        "pronoun.position.present"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "A2.4",
+      "level": "A2",
+      "title": "Regular preterite",
+      "concepts_introduced": [
+        "preterite.regular.ar",
+        "preterite.regular.er_ir"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "A2.5",
+      "level": "A2",
+      "title": "Irregular preterite",
+      "concepts_introduced": [
+        "preterite.irregular.ser_ir",
+        "preterite.irregular.hacer",
+        "preterite.irregular.other"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "A2.6",
+      "level": "A2",
+      "title": "Imperfect forms and uses",
+      "concepts_introduced": [
+        "imperfect.regular",
+        "imperfect.ser_ir_ver"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "A2.7",
+      "level": "A2",
+      "title": "Preterite and imperfect; comparison",
+      "concepts_introduced": [
+        "past.preterite_imperfect",
+        "comparatives",
+        "superlatives"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "A2.8",
+      "level": "A2",
+      "title": "Present perfect, commands, usted, por and para",
+      "concepts_introduced": [
+        "present_perfect",
+        "imperative.tu",
+        "imperative.usted",
+        "usted.ustedes",
+        "por.vs.para.basic"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "B1.1",
+      "level": "B1",
+      "title": "Present subjunctive: wishes, requests, emotions",
+      "concepts_introduced": [
+        "subj.present.wish",
+        "subj.present.request",
+        "subj.present.emotion"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "B1.2",
+      "level": "B1",
+      "title": "Present subjunctive: doubt and impersonal expressions",
+      "concepts_introduced": [
+        "subj.present.doubt",
+        "subj.present.denial",
+        "subj.present.impersonal"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "B1.3",
+      "level": "B1",
+      "title": "Future and conditional",
+      "concepts_introduced": [
+        "future.simple",
+        "conditional.simple"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "B1.4",
+      "level": "B1",
+      "title": "Pluperfect and past narration",
+      "concepts_introduced": [
+        "pluperfect.indicative",
+        "narration.past"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "B1.5",
+      "level": "B1",
+      "title": "Double object pronouns and placement",
+      "concepts_introduced": [
+        "object.double.se_lo",
+        "pronoun.placement.infinitive",
+        "pronoun.placement.gerund",
+        "pronoun.placement.imperative"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "B1.6",
+      "level": "B1",
+      "title": "Relative clauses",
+      "concepts_introduced": [
+        "relative.que",
+        "relative.quien",
+        "relative.donde",
+        "relative.lo_que",
+        "relative.el_cual"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "B1.7",
+      "level": "B1",
+      "title": "Passive voice and impersonal se",
+      "concepts_introduced": [
+        "passive.ser",
+        "passive.se",
+        "impersonal.se"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "B1.8",
+      "level": "B1",
+      "title": "Periphrases, reported speech, and connectors",
+      "concepts_introduced": [
+        "periphrasis.estar_gerund",
+        "periphrasis.seguir",
+        "periphrasis.llevar",
+        "periphrasis.acabar_de",
+        "periphrasis.volver_a",
+        "reported.basic",
+        "connectors.common"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "B2.1",
+      "level": "B2",
+      "title": "Imperfect subjunctive",
+      "concepts_introduced": [
+        "subj.imperfect.forms",
+        "subj.imperfect.uses"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "B2.2",
+      "level": "B2",
+      "title": "Conditionals and si clauses",
+      "concepts_introduced": [
+        "conditional.si.real",
+        "conditional.si.unlikely",
+        "conditional.si.unreal"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "B2.3",
+      "level": "B2",
+      "title": "Subjunctive in adverbial clauses",
+      "concepts_introduced": [
+        "subj.adverbial.cuando",
+        "subj.adverbial.aunque",
+        "subj.adverbial.purpose",
+        "subj.adverbial.a_menos_que",
+        "subj.adverbial.antes_de_que"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "B2.4",
+      "level": "B2",
+      "title": "Present perfect subjunctive and sequence of tenses",
+      "concepts_introduced": [
+        "subj.present_perfect",
+        "subj.sequence"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "B2.5",
+      "level": "B2",
+      "title": "Reported speech and tense shifts",
+      "concepts_introduced": [
+        "reported.full",
+        "reported.tense_shift"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "B2.6",
+      "level": "B2",
+      "title": "Ser/estar nuance and non-finite constructions",
+      "concepts_introduced": [
+        "ser.estar.nuance",
+        "participial.construction",
+        "gerund.construction"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "B2.7",
+      "level": "B2",
+      "title": "Subjunctive relatives, lo + adjective, and clefts",
+      "concepts_introduced": [
+        "relative.subjunctive",
+        "lo.adjective",
+        "cleft.es_lo_que"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "B2.8",
+      "level": "B2",
+      "title": "Connectors, concession, idioms, and register",
+      "concepts_introduced": [
+        "connectors.discourse",
+        "concessive.structures",
+        "collocations.idioms",
+        "register.formal_informal"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "C1.1",
+      "level": "C1",
+      "title": "Pluperfect subjunctive and counterfactuals",
+      "concepts_introduced": [
+        "subj.pluperfect",
+        "conditional.mixed",
+        "conditional.past_counterfactual"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "C1.2",
+      "level": "C1",
+      "title": "Subjunctive nuance and stance",
+      "concepts_introduced": [
+        "subj.quiza",
+        "subj.ojala",
+        "subj.como_si",
+        "subj.por_mas_que",
+        "subj.cualquiera_que"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "C1.3",
+      "level": "C1",
+      "title": "Nominalization and absolute constructions",
+      "concepts_introduced": [
+        "nominalization",
+        "absolute.participle",
+        "absolute.gerund"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "C1.4",
+      "level": "C1",
+      "title": "Word order, emphasis, and topicalization",
+      "concepts_introduced": [
+        "word_order.stylistic",
+        "topicalization",
+        "left_dislocation.clitics"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "C1.5",
+      "level": "C1",
+      "title": "Formal written register and hedging",
+      "concepts_introduced": [
+        "register.hedging",
+        "register.concession",
+        "register.academic"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "C1.6",
+      "level": "C1",
+      "title": "Idioms, register shifts, and variation",
+      "concepts_introduced": [
+        "idioms.advanced",
+        "register.shift",
+        "variation.regional"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "C2.1",
+      "level": "C2",
+      "title": "Rare and literary forms: recognition",
+      "concepts_introduced": [
+        "literary.recognition",
+        "future_subjunctive.recognition"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "C2.2",
+      "level": "C2",
+      "title": "Near-synonyms and precision",
+      "concepts_introduced": [
+        "lexical.near_synonyms",
+        "lexical.precision"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "C2.3",
+      "level": "C2",
+      "title": "Irony, understatement, and pragmatic nuance",
+      "concepts_introduced": [
+        "pragmatics.irony",
+        "pragmatics.understatement",
+        "pragmatics.nuance"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "C2.4",
+      "level": "C2",
+      "title": "Long multi-clause sentences and combining",
+      "concepts_introduced": [
+        "syntax.multiclause",
+        "syntax.sentence_combining"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "C2.5",
+      "level": "C2",
+      "title": "Proverbs and idiomatic translation",
+      "concepts_introduced": [
+        "proverbs",
+        "idiomatic.translation"
+      ],
+      "new_lemmas": []
+    },
+    {
+      "id": "C2.6",
+      "level": "C2",
+      "title": "Short passages and cohesion",
+      "concepts_introduced": [
+        "cohesion.reference",
+        "cohesion.connectors",
+        "cohesion.discourse"
+      ],
+      "new_lemmas": []
+    }
+  ]
+}

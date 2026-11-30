@@ -1,0 +1,14 @@
+{
+  "name": "Español por Composición",
+  "short_name": "Español",
+  "description": "Spanish active-composition drills from A1 to C2.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f2ea",
+  "theme_color": "#f5f2ea",
+  "lang": "en",
+  "icons": [
+    { "src": "./icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

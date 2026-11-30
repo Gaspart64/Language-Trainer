@@ -1,0 +1,98 @@
+
+> espanol-por-composicion@1.0.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: case, final punctuation, repeated whitespace, and NFC normalization are accepted
+ok 1 - case, final punctuation, repeated whitespace, and NFC normalization are accepted
+  ---
+  duration_ms: 5.917649
+  type: 'test'
+  ...
+# Subtest: curly and straight apostrophes compare equivalently
+ok 2 - curly and straight apostrophes compare equivalently
+  ---
+  duration_ms: 0.55456
+  type: 'test'
+  ...
+# Subtest: opening Spanish punctuation is a soft issue
+ok 3 - opening Spanish punctuation is a soft issue
+  ---
+  duration_ms: 0.7629
+  type: 'test'
+  ...
+# Subtest: missing accent is soft unless strict accents are enabled
+ok 4 - missing accent is soft unless strict accents are enabled
+  ---
+  duration_ms: 0.7905
+  type: 'test'
+  ...
+# Subtest: accepted variants are all recognized
+ok 5 - accepted variants are all recognized
+  ---
+  duration_ms: 0.703282
+  type: 'test'
+  ...
+# Subtest: word alignment identifies substitutions, omissions, and insertions
+ok 6 - word alignment identifies substitutions, omissions, and insertions
+  ---
+  duration_ms: 0.883036
+  type: 'test'
+  ...
+# Subtest: distance fallback shows compare-with rather than an unreliable diff
+ok 7 - distance fallback shows compare-with rather than an unreliable diff
+  ---
+  duration_ms: 1.989933
+  type: 'test'
+  ...
+# Subtest: the first wrong form can select a specific override rule
+ok 8 - the first wrong form can select a specific override rule
+  ---
+  duration_ms: 0.380674
+  type: 'test'
+  ...
+# Subtest: eighty accepted-answer cases pass the exact checker
+ok 9 - eighty accepted-answer cases pass the exact checker
+  ---
+  duration_ms: 27.385897
+  type: 'test'
+  ...
+# Subtest: curriculum feed object is normalized to its units array
+ok 10 - curriculum feed object is normalized to its units array
+  ---
+  duration_ms: 1.506697
+  type: 'test'
+  ...
+# Subtest: unlock-all bypasses the previous-unit completion gate
+ok 11 - unlock-all bypasses the previous-unit completion gate
+  ---
+  duration_ms: 0.442375
+  type: 'test'
+  ...
+# Subtest: all A1 units include at least forty drills
+ok 12 - all A1 units include at least forty drills
+  ---
+  duration_ms: 0.841838
+  type: 'test'
+  ...
+# Subtest: every shipped accepted translation passes the same checker used by the app
+ok 13 - every shipped accepted translation passes the same checker used by the app
+  ---
+  duration_ms: 46.565978
+  type: 'test'
+  ...
+# Subtest: each populated sentence concept is introduced by its unit or earlier
+ok 14 - each populated sentence concept is introduced by its unit or earlier
+  ---
+  duration_ms: 1.738207
+  type: 'test'
+  ...
+1..14
+# tests 14
+# suites 0
+# pass 14
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 182.34972

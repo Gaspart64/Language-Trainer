@@ -1,0 +1,6236 @@
+{
+  "level": "A1",
+  "units": [
+    {
+      "id": "A1.3",
+      "title": "Regular -ar present, pronouns, and negation",
+      "concepts_introduced": [
+        "present.ar.regular",
+        "subject.pronoun",
+        "null.subject",
+        "negation.no"
+      ],
+      "new_lemmas": [
+        {
+          "lemma": "hablar",
+          "pos": "VERB",
+          "gloss": "to speak"
+        },
+        {
+          "lemma": "trabajar",
+          "pos": "VERB",
+          "gloss": "to work"
+        },
+        {
+          "lemma": "estudiar",
+          "pos": "VERB",
+          "gloss": "to study"
+        },
+        {
+          "lemma": "cocinar",
+          "pos": "VERB",
+          "gloss": "to cook"
+        },
+        {
+          "lemma": "bailar",
+          "pos": "VERB",
+          "gloss": "to dance"
+        },
+        {
+          "lemma": "cantar",
+          "pos": "VERB",
+          "gloss": "to sing"
+        },
+        {
+          "lemma": "caminar",
+          "pos": "VERB",
+          "gloss": "to walk"
+        },
+        {
+          "lemma": "comprar",
+          "pos": "VERB",
+          "gloss": "to buy"
+        },
+        {
+          "lemma": "buscar",
+          "pos": "VERB",
+          "gloss": "to look for"
+        },
+        {
+          "lemma": "mirar",
+          "pos": "VERB",
+          "gloss": "to watch/look at"
+        },
+        {
+          "lemma": "escuchar",
+          "pos": "VERB",
+          "gloss": "to listen to"
+        },
+        {
+          "lemma": "esperar",
+          "pos": "VERB",
+          "gloss": "to wait/hope"
+        },
+        {
+          "lemma": "necesitar",
+          "pos": "VERB",
+          "gloss": "to need"
+        },
+        {
+          "lemma": "usar",
+          "pos": "VERB",
+          "gloss": "to use"
+        },
+        {
+          "lemma": "visitar",
+          "pos": "VERB",
+          "gloss": "to visit"
+        },
+        {
+          "lemma": "llamar",
+          "pos": "VERB",
+          "gloss": "to call"
+        },
+        {
+          "lemma": "preparar",
+          "pos": "VERB",
+          "gloss": "to prepare"
+        },
+        {
+          "lemma": "practicar",
+          "pos": "VERB",
+          "gloss": "to practice"
+        },
+        {
+          "lemma": "pagar",
+          "pos": "VERB",
+          "gloss": "to pay"
+        },
+        {
+          "lemma": "ayudar",
+          "pos": "VERB",
+          "gloss": "to help"
+        },
+        {
+          "lemma": "descansar",
+          "pos": "VERB",
+          "gloss": "to rest"
+        },
+        {
+          "lemma": "dibujar",
+          "pos": "VERB",
+          "gloss": "to draw"
+        },
+        {
+          "lemma": "enseñar",
+          "pos": "VERB",
+          "gloss": "to teach"
+        },
+        {
+          "lemma": "conversar",
+          "pos": "VERB",
+          "gloss": "to converse"
+        },
+        {
+          "lemma": "viajar",
+          "pos": "VERB",
+          "gloss": "to travel"
+        },
+        {
+          "lemma": "trabajo",
+          "pos": "NOUN",
+          "gloss": "work",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "música",
+          "pos": "NOUN",
+          "gloss": "music",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "español",
+          "pos": "NOUN",
+          "gloss": "Spanish language",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "inglés",
+          "pos": "NOUN",
+          "gloss": "English language",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "tarea",
+          "pos": "NOUN",
+          "gloss": "homework/task",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "con",
+          "pos": "ADP",
+          "gloss": "with"
+        },
+        {
+          "lemma": "a",
+          "pos": "ADP",
+          "gloss": "to/at"
+        },
+        {
+          "lemma": "pero",
+          "pos": "CCONJ",
+          "gloss": "but"
+        },
+        {
+          "lemma": "yo",
+          "pos": "PRON",
+          "gloss": "I"
+        },
+        {
+          "lemma": "tú",
+          "pos": "PRON",
+          "gloss": "you (informal singular)"
+        },
+        {
+          "lemma": "él",
+          "pos": "PRON",
+          "gloss": "he"
+        },
+        {
+          "lemma": "ella",
+          "pos": "PRON",
+          "gloss": "she"
+        },
+        {
+          "lemma": "nosotros",
+          "pos": "PRON",
+          "gloss": "we"
+        },
+        {
+          "lemma": "ellos",
+          "pos": "PRON",
+          "gloss": "they"
+        },
+        {
+          "lemma": "no",
+          "pos": "ADV",
+          "gloss": "not"
+        }
+      ],
+      "concept_rules": {
+        "present.ar.regular": {
+          "rule_short": "Regular -ar verbs use present endings -o, -as, -a, -amos, and -an for the corresponding subjects."
+        },
+        "subject.pronoun": {
+          "rule_short": "Use a subject pronoun when you want to identify or contrast the person doing the action."
+        },
+        "null.subject": {
+          "rule_short": "Spanish often omits a subject pronoun when the verb ending already identifies the subject."
+        },
+        "negation.no": {
+          "rule_short": "Place no immediately before the conjugated verb to make a basic negative."
+        }
+      },
+      "sentences": [
+        {
+          "id": "A1.3-001",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "I speak Spanish at school.",
+          "hint": "",
+          "es": [
+            "Hablo español en la escuela."
+          ],
+          "concept": "present.ar.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-002",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "You study English at home.",
+          "hint": "",
+          "es": [
+            "Estudias inglés en casa."
+          ],
+          "concept": "present.ar.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-003",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "She works in the city.",
+          "hint": "",
+          "es": [
+            "Ella trabaja en la ciudad.",
+            "trabaja en la ciudad."
+          ],
+          "concept": "present.ar.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-004",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "We cook rice today.",
+          "hint": "",
+          "es": [
+            "Cocinamos arroz hoy."
+          ],
+          "concept": "present.ar.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-005",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "They dance with friends.",
+          "hint": "",
+          "es": [
+            "Ellos bailan con amigos.",
+            "bailan con amigos."
+          ],
+          "concept": "present.ar.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-006",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "I sing at school.",
+          "hint": "",
+          "es": [
+            "Canto en la escuela."
+          ],
+          "concept": "present.ar.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-007",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "You walk to the store.",
+          "hint": "",
+          "es": [
+            "Caminas a la tienda."
+          ],
+          "concept": "present.ar.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-008",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "He buys bread.",
+          "hint": "",
+          "es": [
+            "Él compra pan.",
+            "compra pan."
+          ],
+          "concept": "present.ar.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-009",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "We look for the book.",
+          "hint": "",
+          "es": [
+            "Buscamos el libro."
+          ],
+          "concept": "present.ar.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-010",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "She looks at the door.",
+          "hint": "",
+          "es": [
+            "Ella mira la puerta.",
+            "mira la puerta."
+          ],
+          "concept": "present.ar.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-011",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "I listen to music.",
+          "hint": "",
+          "es": [
+            "Escucho música."
+          ],
+          "concept": "present.ar.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-012",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "They wait at the restaurant.",
+          "hint": "",
+          "es": [
+            "Ellos esperan en el restaurante.",
+            "esperan en el restaurante."
+          ],
+          "concept": "present.ar.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-013",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "You need a pencil.",
+          "hint": "",
+          "es": [
+            "Necesitas un lápiz."
+          ],
+          "concept": "present.ar.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-014",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "I use the telephone.",
+          "hint": "",
+          "es": [
+            "Uso el teléfono."
+          ],
+          "concept": "present.ar.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-015",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "We visit the city.",
+          "hint": "",
+          "es": [
+            "Visitamos la ciudad."
+          ],
+          "concept": "present.ar.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-016",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "He calls his sister.",
+          "hint": "",
+          "es": [
+            "Él llama a su hermana.",
+            "llama a su hermana."
+          ],
+          "concept": "present.ar.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-017",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "She prepares the food.",
+          "hint": "",
+          "es": [
+            "Ella prepara la comida.",
+            "prepara la comida."
+          ],
+          "concept": "present.ar.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-018",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "I practice Spanish with María.",
+          "hint": "",
+          "es": [
+            "Practico español con María."
+          ],
+          "concept": "present.ar.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-019",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "You pay for the coffee.",
+          "hint": "",
+          "es": [
+            "Pagas el café."
+          ],
+          "concept": "present.ar.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-020",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "We help at school.",
+          "hint": "",
+          "es": [
+            "Ayudamos en la escuela."
+          ],
+          "concept": "present.ar.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-021",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "They rest in the garden.",
+          "hint": "",
+          "es": [
+            "Ellos descansan en el jardín.",
+            "descansan en el jardín."
+          ],
+          "concept": "present.ar.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-022",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "I draw a small house.",
+          "hint": "",
+          "es": [
+            "Dibujo una casa pequeña."
+          ],
+          "concept": "present.ar.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-023",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "She teaches English.",
+          "hint": "",
+          "es": [
+            "Ella enseña inglés.",
+            "enseña inglés."
+          ],
+          "concept": "present.ar.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-024",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "We talk with the students.",
+          "hint": "",
+          "es": [
+            "Conversamos con los estudiantes."
+          ],
+          "concept": "present.ar.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-025",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "I travel with my brother.",
+          "hint": "",
+          "es": [
+            "Viajo con mi hermano."
+          ],
+          "concept": "present.ar.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-026",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "I do not work today.",
+          "hint": "",
+          "es": [
+            "No trabajo hoy."
+          ],
+          "concept": "negation.no",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-027",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "She does not study English.",
+          "hint": "",
+          "es": [
+            "Ella no estudia inglés.",
+            "no estudia inglés."
+          ],
+          "concept": "negation.no",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-028",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "We do not cook at home.",
+          "hint": "",
+          "es": [
+            "No cocinamos en casa."
+          ],
+          "concept": "negation.no",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-029",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "You do not need the book.",
+          "hint": "",
+          "es": [
+            "No necesitas el libro."
+          ],
+          "concept": "negation.no",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-030",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "They do not sing at school.",
+          "hint": "",
+          "es": [
+            "Ellos no cantan en la escuela.",
+            "no cantan en la escuela."
+          ],
+          "concept": "negation.no",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-031",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "I speak, but I do not sing.",
+          "hint": "",
+          "es": [
+            "Hablo, pero no canto."
+          ],
+          "concept": "negation.no",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-032",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "I study; I speak Spanish.",
+          "hint": "",
+          "es": [
+            "Estudio; hablo español."
+          ],
+          "concept": "null.subject",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-033",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "You work; you rest at home.",
+          "hint": "",
+          "es": [
+            "Trabajas; descansas en casa."
+          ],
+          "concept": "null.subject",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-034",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "She cooks; she listens to music.",
+          "hint": "",
+          "es": [
+            "Ella cocina; escucha música.",
+            "cocina; escucha música."
+          ],
+          "concept": "null.subject",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-035",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "We travel and visit the store.",
+          "hint": "",
+          "es": [
+            "Viajamos y visitamos la tienda."
+          ],
+          "concept": "null.subject",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-036",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "They draw and sing.",
+          "hint": "",
+          "es": [
+            "Dibujan y cantan."
+          ],
+          "concept": "null.subject",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-037",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "I help at school.",
+          "hint": "",
+          "es": [
+            "Yo ayudo en la escuela.",
+            "ayudo en la escuela."
+          ],
+          "concept": "subject.pronoun",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-038",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "You speak with the teacher.",
+          "hint": "",
+          "es": [
+            "Tú conversas con el maestro.",
+            "conversas con el maestro."
+          ],
+          "concept": "subject.pronoun",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-039",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "He works; she studies.",
+          "hint": "",
+          "es": [
+            "Él trabaja; ella estudia.",
+            "trabaja; ella estudia."
+          ],
+          "concept": "subject.pronoun",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.3-040",
+          "level": "A1",
+          "unit": "A1.3",
+          "en": "We cook and they dance.",
+          "hint": "",
+          "es": [
+            "Nosotros cocinamos y ellos bailan.",
+            "cocinamos y ellos bailan."
+          ],
+          "concept": "subject.pronoun",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1.4",
+      "title": "Regular -er/-ir present and questions",
+      "concepts_introduced": [
+        "present.er_ir.regular",
+        "question.yes_no",
+        "question.words"
+      ],
+      "new_lemmas": [
+        {
+          "lemma": "comer",
+          "pos": "VERB",
+          "gloss": "to eat"
+        },
+        {
+          "lemma": "beber",
+          "pos": "VERB",
+          "gloss": "to drink"
+        },
+        {
+          "lemma": "leer",
+          "pos": "VERB",
+          "gloss": "to read"
+        },
+        {
+          "lemma": "aprender",
+          "pos": "VERB",
+          "gloss": "to learn"
+        },
+        {
+          "lemma": "vender",
+          "pos": "VERB",
+          "gloss": "to sell"
+        },
+        {
+          "lemma": "correr",
+          "pos": "VERB",
+          "gloss": "to run"
+        },
+        {
+          "lemma": "abrir",
+          "pos": "VERB",
+          "gloss": "to open"
+        },
+        {
+          "lemma": "vivir",
+          "pos": "VERB",
+          "gloss": "to live"
+        },
+        {
+          "lemma": "escribir",
+          "pos": "VERB",
+          "gloss": "to write"
+        },
+        {
+          "lemma": "recibir",
+          "pos": "VERB",
+          "gloss": "to receive"
+        },
+        {
+          "lemma": "compartir",
+          "pos": "VERB",
+          "gloss": "to share"
+        },
+        {
+          "lemma": "decidir",
+          "pos": "VERB",
+          "gloss": "to decide"
+        },
+        {
+          "lemma": "subir",
+          "pos": "VERB",
+          "gloss": "to go up/upload"
+        },
+        {
+          "lemma": "asistir",
+          "pos": "VERB",
+          "gloss": "to attend"
+        },
+        {
+          "lemma": "describir",
+          "pos": "VERB",
+          "gloss": "to describe"
+        },
+        {
+          "lemma": "fruta",
+          "pos": "NOUN",
+          "gloss": "fruit",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "manzana",
+          "pos": "NOUN",
+          "gloss": "apple",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "verdura",
+          "pos": "NOUN",
+          "gloss": "vegetable",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "agua",
+          "pos": "NOUN",
+          "gloss": "water",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "jugo",
+          "pos": "NOUN",
+          "gloss": "juice",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "carta",
+          "pos": "NOUN",
+          "gloss": "letter",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "película",
+          "pos": "NOUN",
+          "gloss": "movie",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "correo",
+          "pos": "NOUN",
+          "gloss": "mail/email",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "periódico",
+          "pos": "NOUN",
+          "gloss": "newspaper",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "revista",
+          "pos": "NOUN",
+          "gloss": "magazine",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "universidad",
+          "pos": "NOUN",
+          "gloss": "university",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "trabajador",
+          "pos": "NOUN",
+          "gloss": "worker",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "canción",
+          "pos": "NOUN",
+          "gloss": "song",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "poema",
+          "pos": "NOUN",
+          "gloss": "poem",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "qué",
+          "pos": "PRON",
+          "gloss": "what"
+        },
+        {
+          "lemma": "quién",
+          "pos": "PRON",
+          "gloss": "who"
+        },
+        {
+          "lemma": "dónde",
+          "pos": "ADV",
+          "gloss": "where"
+        },
+        {
+          "lemma": "cuándo",
+          "pos": "ADV",
+          "gloss": "when"
+        },
+        {
+          "lemma": "cómo",
+          "pos": "ADV",
+          "gloss": "how"
+        },
+        {
+          "lemma": "cuánto",
+          "pos": "PRON",
+          "gloss": "how much/how many"
+        },
+        {
+          "lemma": "por qué",
+          "pos": "ADV",
+          "gloss": "why"
+        },
+        {
+          "lemma": "o",
+          "pos": "CCONJ",
+          "gloss": "or"
+        }
+      ],
+      "concept_rules": {
+        "present.er_ir.regular": {
+          "rule_short": "Regular -er verbs use -o, -es, -e, -emos, and -en; regular -ir verbs use -o, -es, -e, -imos, and -en."
+        },
+        "question.yes_no": {
+          "rule_short": "A yes-or-no question can keep statement word order and use opening and closing question marks."
+        },
+        "question.words": {
+          "rule_short": "Direct Spanish questions use an accented question word such as qué, quién, dónde, cuándo, cómo, or cuánto."
+        }
+      },
+      "sentences": [
+        {
+          "id": "A1.4-001",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "I eat bread at home.",
+          "hint": "",
+          "es": [
+            "Como pan en casa."
+          ],
+          "concept": "present.er_ir.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-002",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "You drink cold water.",
+          "hint": "",
+          "es": [
+            "Bebes agua fría."
+          ],
+          "concept": "present.er_ir.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-003",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "She reads the newspaper.",
+          "hint": "",
+          "es": [
+            "Ella lee el periódico.",
+            "lee el periódico."
+          ],
+          "concept": "present.er_ir.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-004",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "We learn Spanish at school.",
+          "hint": "",
+          "es": [
+            "Aprendemos español en la escuela."
+          ],
+          "concept": "present.er_ir.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-005",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "They sell fruit at the market.",
+          "hint": "",
+          "es": [
+            "Ellos venden fruta en el mercado.",
+            "venden fruta en el mercado."
+          ],
+          "concept": "present.er_ir.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-006",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "He runs in the park.",
+          "hint": "",
+          "es": [
+            "Él corre en el parque.",
+            "corre en el parque."
+          ],
+          "concept": "present.er_ir.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-007",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "I open the window.",
+          "hint": "",
+          "es": [
+            "Abro la ventana."
+          ],
+          "concept": "present.er_ir.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-008",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "You live in Mexico.",
+          "hint": "",
+          "es": [
+            "Vives en México."
+          ],
+          "concept": "present.er_ir.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-009",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "She writes a letter.",
+          "hint": "",
+          "es": [
+            "Ella escribe una carta.",
+            "escribe una carta."
+          ],
+          "concept": "present.er_ir.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-010",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "We receive email.",
+          "hint": "",
+          "es": [
+            "Recibimos correo."
+          ],
+          "concept": "present.er_ir.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-011",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "They share the food.",
+          "hint": "",
+          "es": [
+            "Ellos comparten la comida.",
+            "comparten la comida."
+          ],
+          "concept": "present.er_ir.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-012",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "I decide today.",
+          "hint": "",
+          "es": [
+            "Decido hoy."
+          ],
+          "concept": "present.er_ir.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-013",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "You run in the park.",
+          "hint": "",
+          "es": [
+            "Corres en el parque."
+          ],
+          "concept": "present.er_ir.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-014",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "She attends the university.",
+          "hint": "",
+          "es": [
+            "Ella asiste a la universidad.",
+            "asiste a la universidad."
+          ],
+          "concept": "present.er_ir.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-015",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "We describe the house.",
+          "hint": "",
+          "es": [
+            "Describimos la casa."
+          ],
+          "concept": "present.er_ir.regular",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-016",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "Do you eat fruit?",
+          "hint": "",
+          "es": [
+            "¿Comes fruta?"
+          ],
+          "concept": "question.yes_no",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-017",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "Does Ana drink tea?",
+          "hint": "",
+          "es": [
+            "¿Ana bebe té?"
+          ],
+          "concept": "question.yes_no",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-018",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "Do they read at home?",
+          "hint": "",
+          "es": [
+            "¿Ellos leen en casa?"
+          ],
+          "concept": "question.yes_no",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-019",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "Does he live in the city?",
+          "hint": "",
+          "es": [
+            "¿Él vive en la ciudad?"
+          ],
+          "concept": "question.yes_no",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-020",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "Do we open the store today?",
+          "hint": "",
+          "es": [
+            "¿Abrimos la tienda hoy?"
+          ],
+          "concept": "question.yes_no",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-021",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "What do you eat at school?",
+          "hint": "",
+          "es": [
+            "¿Qué comes en la escuela?"
+          ],
+          "concept": "question.words",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-022",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "What does she read?",
+          "hint": "",
+          "es": [
+            "¿Qué lee ella?",
+            "¿Qué lee?"
+          ],
+          "concept": "question.words",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-023",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "Who writes the letter?",
+          "hint": "",
+          "es": [
+            "¿Quién escribe la carta?"
+          ],
+          "concept": "question.words",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-024",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "Where do you live?",
+          "hint": "",
+          "es": [
+            "¿Dónde vives?"
+          ],
+          "concept": "question.words",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-025",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "When do they eat?",
+          "hint": "",
+          "es": [
+            "¿Cuándo comen ellos?"
+          ],
+          "concept": "question.words",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-026",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "How do you drink the juice?",
+          "hint": "",
+          "es": [
+            "¿Cómo bebes el jugo?"
+          ],
+          "concept": "question.words",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-027",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "How much water do you drink?",
+          "hint": "",
+          "es": [
+            "¿Cuánta agua bebes?"
+          ],
+          "concept": "question.words",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-028",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "Why does he run?",
+          "hint": "",
+          "es": [
+            "¿Por qué corre él?",
+            "¿Por qué corre?"
+          ],
+          "concept": "question.words",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-029",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "Do you write in Spanish?",
+          "hint": "",
+          "es": [
+            "¿Escribes en español?"
+          ],
+          "concept": "question.yes_no",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-030",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "Does María sell the magazine?",
+          "hint": "",
+          "es": [
+            "¿María vende la revista?"
+          ],
+          "concept": "question.yes_no",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-031",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "Do the students learn English?",
+          "hint": "",
+          "es": [
+            "¿Los estudiantes aprenden inglés?"
+          ],
+          "concept": "question.yes_no",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-032",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "Who attends the class?",
+          "hint": "",
+          "es": [
+            "¿Quién asiste a la clase?"
+          ],
+          "concept": "question.words",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-033",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "What do you write in the notebook?",
+          "hint": "",
+          "es": [
+            "¿Qué escribes en el cuaderno?"
+          ],
+          "concept": "question.words",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-034",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "Where does María work?",
+          "hint": "",
+          "es": [
+            "¿Dónde trabaja María?"
+          ],
+          "concept": "question.words",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-035",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "When is the class?",
+          "hint": "",
+          "es": [
+            "¿Cuándo es la clase?"
+          ],
+          "concept": "question.words",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-036",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "How do you describe the song?",
+          "hint": "",
+          "es": [
+            "¿Cómo describes la canción?"
+          ],
+          "concept": "question.words",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-037",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "Does the boy run in the garden?",
+          "hint": "",
+          "es": [
+            "¿El niño corre en el jardín?"
+          ],
+          "concept": "question.yes_no",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-038",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "Do you drink coffee or tea?",
+          "hint": "",
+          "es": [
+            "¿Bebes café o té?"
+          ],
+          "concept": "question.yes_no",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-039",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "Who lives near the school?",
+          "hint": "",
+          "es": [
+            "¿Quién vive cerca de la escuela?"
+          ],
+          "concept": "question.words",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.4-040",
+          "level": "A1",
+          "unit": "A1.4",
+          "en": "Why do they share the food?",
+          "hint": "",
+          "es": [
+            "¿Por qué comparten la comida?"
+          ],
+          "concept": "question.words",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1.5",
+      "title": "Tener, hay, numbers, age, and obligation",
+      "concepts_introduced": [
+        "tener.present",
+        "haber.hay",
+        "tener.que",
+        "numbers.0_100",
+        "age.tener"
+      ],
+      "new_lemmas": [
+        {
+          "lemma": "tener",
+          "pos": "VERB",
+          "gloss": "to have"
+        },
+        {
+          "lemma": "haber",
+          "pos": "VERB",
+          "gloss": "to be/exist (hay)"
+        },
+        {
+          "lemma": "cero",
+          "pos": "NUM",
+          "gloss": "zero"
+        },
+        {
+          "lemma": "dos",
+          "pos": "NUM",
+          "gloss": "two"
+        },
+        {
+          "lemma": "tres",
+          "pos": "NUM",
+          "gloss": "three"
+        },
+        {
+          "lemma": "cuatro",
+          "pos": "NUM",
+          "gloss": "four"
+        },
+        {
+          "lemma": "cinco",
+          "pos": "NUM",
+          "gloss": "five"
+        },
+        {
+          "lemma": "seis",
+          "pos": "NUM",
+          "gloss": "six"
+        },
+        {
+          "lemma": "siete",
+          "pos": "NUM",
+          "gloss": "seven"
+        },
+        {
+          "lemma": "ocho",
+          "pos": "NUM",
+          "gloss": "eight"
+        },
+        {
+          "lemma": "nueve",
+          "pos": "NUM",
+          "gloss": "nine"
+        },
+        {
+          "lemma": "diez",
+          "pos": "NUM",
+          "gloss": "ten"
+        },
+        {
+          "lemma": "once",
+          "pos": "NUM",
+          "gloss": "eleven"
+        },
+        {
+          "lemma": "doce",
+          "pos": "NUM",
+          "gloss": "twelve"
+        },
+        {
+          "lemma": "trece",
+          "pos": "NUM",
+          "gloss": "thirteen"
+        },
+        {
+          "lemma": "catorce",
+          "pos": "NUM",
+          "gloss": "fourteen"
+        },
+        {
+          "lemma": "quince",
+          "pos": "NUM",
+          "gloss": "fifteen"
+        },
+        {
+          "lemma": "dieciséis",
+          "pos": "NUM",
+          "gloss": "sixteen"
+        },
+        {
+          "lemma": "diecisiete",
+          "pos": "NUM",
+          "gloss": "seventeen"
+        },
+        {
+          "lemma": "dieciocho",
+          "pos": "NUM",
+          "gloss": "eighteen"
+        },
+        {
+          "lemma": "diecinueve",
+          "pos": "NUM",
+          "gloss": "nineteen"
+        },
+        {
+          "lemma": "veinte",
+          "pos": "NUM",
+          "gloss": "twenty"
+        },
+        {
+          "lemma": "treinta",
+          "pos": "NUM",
+          "gloss": "thirty"
+        },
+        {
+          "lemma": "cuarenta",
+          "pos": "NUM",
+          "gloss": "forty"
+        },
+        {
+          "lemma": "cincuenta",
+          "pos": "NUM",
+          "gloss": "fifty"
+        },
+        {
+          "lemma": "sesenta",
+          "pos": "NUM",
+          "gloss": "sixty"
+        },
+        {
+          "lemma": "setenta",
+          "pos": "NUM",
+          "gloss": "seventy"
+        },
+        {
+          "lemma": "ochenta",
+          "pos": "NUM",
+          "gloss": "eighty"
+        },
+        {
+          "lemma": "noventa",
+          "pos": "NUM",
+          "gloss": "ninety"
+        },
+        {
+          "lemma": "cien",
+          "pos": "NUM",
+          "gloss": "one hundred"
+        },
+        {
+          "lemma": "año",
+          "pos": "NOUN",
+          "gloss": "year",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "dinero",
+          "pos": "NOUN",
+          "gloss": "money",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "minuto",
+          "pos": "NOUN",
+          "gloss": "minute",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "teléfono",
+          "pos": "NOUN",
+          "gloss": "telephone",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "peso",
+          "pos": "NOUN",
+          "gloss": "peso",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "problema",
+          "pos": "NOUN",
+          "gloss": "problem",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "moneda",
+          "pos": "NOUN",
+          "gloss": "coin",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "boleto",
+          "pos": "NOUN",
+          "gloss": "ticket",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "mascota",
+          "pos": "NOUN",
+          "gloss": "pet",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "que",
+          "pos": "SCONJ",
+          "gloss": "that/to"
+        },
+        {
+          "lemma": "para",
+          "pos": "ADP",
+          "gloss": "for"
+        }
+      ],
+      "concept_rules": {
+        "tener.present": {
+          "rule_short": "Present-tense tener means “to have” and changes irregularly: tengo, tienes, tiene, tenemos, and tienen."
+        },
+        "haber.hay": {
+          "rule_short": "Use the invariable form hay to say that something exists or is present."
+        },
+        "tener.que": {
+          "rule_short": "Use tener que followed by an infinitive to express an obligation."
+        },
+        "numbers.0_100": {
+          "rule_short": "Spanish number words from cero to cien identify quantities, prices, and counts."
+        },
+        "age.tener": {
+          "rule_short": "Express a person’s age with tener followed by a number and años."
+        }
+      },
+      "sentences": [
+        {
+          "id": "A1.5-001",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "I have a telephone.",
+          "hint": "",
+          "es": [
+            "Tengo un teléfono."
+          ],
+          "concept": "tener.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-002",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "You have two books.",
+          "hint": "",
+          "es": [
+            "Tienes dos libros."
+          ],
+          "concept": "tener.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-003",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "She has three tickets.",
+          "hint": "",
+          "es": [
+            "Ella tiene tres boletos.",
+            "tiene tres boletos."
+          ],
+          "concept": "tener.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-004",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "We have four minutes.",
+          "hint": "",
+          "es": [
+            "Tenemos cuatro minutos."
+          ],
+          "concept": "tener.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-005",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "They have five coins.",
+          "hint": "",
+          "es": [
+            "Ellos tienen cinco monedas.",
+            "tienen cinco monedas."
+          ],
+          "concept": "tener.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-006",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "He has six problems.",
+          "hint": "",
+          "es": [
+            "Él tiene seis problemas.",
+            "tiene seis problemas."
+          ],
+          "concept": "tener.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-007",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "I have seven pets.",
+          "hint": "",
+          "es": [
+            "Tengo siete mascotas."
+          ],
+          "concept": "tener.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-008",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "You have eight notebooks.",
+          "hint": "",
+          "es": [
+            "Tienes ocho cuadernos."
+          ],
+          "concept": "tener.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-009",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "There is one chair here.",
+          "hint": "",
+          "es": [
+            "Hay una silla aquí."
+          ],
+          "concept": "haber.hay",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-010",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "There are nine students in class.",
+          "hint": "",
+          "es": [
+            "Hay nueve estudiantes en la clase."
+          ],
+          "concept": "haber.hay",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-011",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "There are ten apples on the table.",
+          "hint": "",
+          "es": [
+            "Hay diez manzanas en la mesa."
+          ],
+          "concept": "haber.hay",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-012",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "There is a problem at school.",
+          "hint": "",
+          "es": [
+            "Hay un problema en la escuela."
+          ],
+          "concept": "haber.hay",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-013",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "There are eleven books in the room.",
+          "hint": "",
+          "es": [
+            "Hay once libros en la habitación."
+          ],
+          "concept": "haber.hay",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-014",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "There are twelve chairs in the classroom.",
+          "hint": "",
+          "es": [
+            "Hay doce sillas en el salón."
+          ],
+          "concept": "haber.hay",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-015",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "There are thirteen books.",
+          "hint": "",
+          "es": [
+            "Hay trece libros."
+          ],
+          "concept": "numbers.0_100",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-016",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "I am fourteen years old.",
+          "hint": "",
+          "es": [
+            "Tengo catorce años."
+          ],
+          "concept": "age.tener",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-017",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "You are fifteen years old.",
+          "hint": "",
+          "es": [
+            "Tienes quince años."
+          ],
+          "concept": "age.tener",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-018",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "The girl is sixteen years old.",
+          "hint": "",
+          "es": [
+            "La niña tiene dieciséis años."
+          ],
+          "concept": "age.tener",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-019",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "The boy is seventeen years old.",
+          "hint": "",
+          "es": [
+            "El niño tiene diecisiete años."
+          ],
+          "concept": "age.tener",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-020",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "We are eighteen years old.",
+          "hint": "",
+          "es": [
+            "Tenemos dieciocho años."
+          ],
+          "concept": "age.tener",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-021",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "They are nineteen years old.",
+          "hint": "",
+          "es": [
+            "Ellos tienen diecinueve años.",
+            "tienen diecinueve años."
+          ],
+          "concept": "age.tener",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-022",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "There are twenty students here.",
+          "hint": "",
+          "es": [
+            "Hay veinte estudiantes aquí."
+          ],
+          "concept": "numbers.0_100",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-023",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "There are thirty books.",
+          "hint": "",
+          "es": [
+            "Hay treinta libros."
+          ],
+          "concept": "numbers.0_100",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-024",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "There are forty coins.",
+          "hint": "",
+          "es": [
+            "Hay cuarenta monedas."
+          ],
+          "concept": "numbers.0_100",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-025",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "There are fifty chairs in the school.",
+          "hint": "",
+          "es": [
+            "Hay cincuenta sillas en la escuela."
+          ],
+          "concept": "numbers.0_100",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-026",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "There are sixty tickets.",
+          "hint": "",
+          "es": [
+            "Hay sesenta boletos."
+          ],
+          "concept": "numbers.0_100",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-027",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "There are seventy students at school.",
+          "hint": "",
+          "es": [
+            "Hay setenta estudiantes en la escuela."
+          ],
+          "concept": "numbers.0_100",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-028",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "There are eighty students here.",
+          "hint": "",
+          "es": [
+            "Hay ochenta estudiantes aquí."
+          ],
+          "concept": "numbers.0_100",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-029",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "There are ninety students at the school.",
+          "hint": "",
+          "es": [
+            "Hay noventa estudiantes en la escuela."
+          ],
+          "concept": "numbers.0_100",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-030",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "You have one hundred pesos.",
+          "hint": "",
+          "es": [
+            "Tienes cien pesos."
+          ],
+          "concept": "numbers.0_100",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-031",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "I have no money.",
+          "hint": "",
+          "es": [
+            "No tengo dinero."
+          ],
+          "concept": "tener.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-032",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "There are four apples here.",
+          "hint": "",
+          "es": [
+            "Hay cuatro manzanas aquí."
+          ],
+          "concept": "haber.hay",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-033",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "You have to study today.",
+          "hint": "",
+          "es": [
+            "Tienes que estudiar hoy."
+          ],
+          "concept": "tener.que",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-034",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "She has to work at home.",
+          "hint": "",
+          "es": [
+            "Ella tiene que trabajar en casa.",
+            "tiene que trabajar en casa."
+          ],
+          "concept": "tener.que",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-035",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "We have to buy bread.",
+          "hint": "",
+          "es": [
+            "Tenemos que comprar pan."
+          ],
+          "concept": "tener.que",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-036",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "They have to open the store.",
+          "hint": "",
+          "es": [
+            "Tienen que abrir la tienda."
+          ],
+          "concept": "tener.que",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-037",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "He has to prepare the food.",
+          "hint": "",
+          "es": [
+            "Él tiene que preparar la comida.",
+            "tiene que preparar la comida."
+          ],
+          "concept": "tener.que",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-038",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "I have to read the letter.",
+          "hint": "",
+          "es": [
+            "Tengo que leer la carta."
+          ],
+          "concept": "tener.que",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-039",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "You have to help at school.",
+          "hint": "",
+          "es": [
+            "Tienes que ayudar en la escuela."
+          ],
+          "concept": "tener.que",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.5-040",
+          "level": "A1",
+          "unit": "A1.5",
+          "en": "There are zero students in the room.",
+          "hint": "",
+          "es": [
+            "No hay estudiantes en la habitación."
+          ],
+          "concept": "haber.hay",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1.6",
+      "title": "Ir, hacer, poder, querer, saber, and plans",
+      "concepts_introduced": [
+        "ir.present",
+        "hacer.present",
+        "poder.present",
+        "querer.present",
+        "saber.present",
+        "ir.a.infinitive"
+      ],
+      "new_lemmas": [
+        {
+          "lemma": "ir",
+          "pos": "VERB",
+          "gloss": "to go"
+        },
+        {
+          "lemma": "hacer",
+          "pos": "VERB",
+          "gloss": "to do/make"
+        },
+        {
+          "lemma": "poder",
+          "pos": "VERB",
+          "gloss": "can/to be able"
+        },
+        {
+          "lemma": "querer",
+          "pos": "VERB",
+          "gloss": "to want"
+        },
+        {
+          "lemma": "saber",
+          "pos": "VERB",
+          "gloss": "to know (information/how)"
+        },
+        {
+          "lemma": "cine",
+          "pos": "NOUN",
+          "gloss": "movie theater",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "parque",
+          "pos": "NOUN",
+          "gloss": "park",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "playa",
+          "pos": "NOUN",
+          "gloss": "beach",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "museo",
+          "pos": "NOUN",
+          "gloss": "museum",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "biblioteca",
+          "pos": "NOUN",
+          "gloss": "library",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "mercado",
+          "pos": "NOUN",
+          "gloss": "market",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "fiesta",
+          "pos": "NOUN",
+          "gloss": "party",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "juego",
+          "pos": "NOUN",
+          "gloss": "game",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "deporte",
+          "pos": "NOUN",
+          "gloss": "sport",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "plan",
+          "pos": "NOUN",
+          "gloss": "plan",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "ejercicio",
+          "pos": "NOUN",
+          "gloss": "exercise",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "proyecto",
+          "pos": "NOUN",
+          "gloss": "project",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "respuesta",
+          "pos": "NOUN",
+          "gloss": "answer",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "fin",
+          "pos": "NOUN",
+          "gloss": "end",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "semana",
+          "pos": "NOUN",
+          "gloss": "week",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "sábado",
+          "pos": "NOUN",
+          "gloss": "Saturday",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "domingo",
+          "pos": "NOUN",
+          "gloss": "Sunday",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "venir",
+          "pos": "VERB",
+          "gloss": "to come"
+        },
+        {
+          "lemma": "salir",
+          "pos": "VERB",
+          "gloss": "to go out"
+        },
+        {
+          "lemma": "pasear",
+          "pos": "VERB",
+          "gloss": "to take a walk"
+        },
+        {
+          "lemma": "juntos",
+          "pos": "ADJ",
+          "gloss": "together"
+        },
+        {
+          "lemma": "también",
+          "pos": "ADV",
+          "gloss": "also"
+        },
+        {
+          "lemma": "todavía",
+          "pos": "ADV",
+          "gloss": "still/yet"
+        }
+      ],
+      "concept_rules": {
+        "ir.present": {
+          "rule_short": "Present-tense ir is voy, vas, va, vamos, or van according to the subject."
+        },
+        "hacer.present": {
+          "rule_short": "Present-tense hacer is hago, haces, hace, hacemos, or hacen."
+        },
+        "poder.present": {
+          "rule_short": "Use poder plus an infinitive to say someone can do something."
+        },
+        "querer.present": {
+          "rule_short": "Present-tense querer means to want and is followed by a noun or an infinitive."
+        },
+        "saber.present": {
+          "rule_short": "Use saber for knowledge of facts or skills, with an infinitive for knowing how to do something."
+        },
+        "ir.a.infinitive": {
+          "rule_short": "Use a conjugated form of ir, followed by a and an infinitive, for a planned action."
+        }
+      },
+      "sentences": [
+        {
+          "id": "A1.6-001",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "I go to school today.",
+          "hint": "",
+          "es": [
+            "Voy a la escuela hoy."
+          ],
+          "concept": "ir.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-002",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "You go to the store.",
+          "hint": "",
+          "es": [
+            "Vas a la tienda."
+          ],
+          "concept": "ir.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-003",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "She goes to the city.",
+          "hint": "",
+          "es": [
+            "Ella va a la ciudad.",
+            "va a la ciudad."
+          ],
+          "concept": "ir.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-004",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "We go to the beach.",
+          "hint": "",
+          "es": [
+            "Vamos a la playa."
+          ],
+          "concept": "ir.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-005",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "They go to the beach.",
+          "hint": "",
+          "es": [
+            "Ellos van a la playa.",
+            "van a la playa."
+          ],
+          "concept": "ir.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-006",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "He goes to the library.",
+          "hint": "",
+          "es": [
+            "Él va a la biblioteca.",
+            "va a la biblioteca."
+          ],
+          "concept": "ir.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-007",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "I make a plan.",
+          "hint": "",
+          "es": [
+            "Hago un plan."
+          ],
+          "concept": "hacer.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-008",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "You make the food.",
+          "hint": "",
+          "es": [
+            "Haces la comida."
+          ],
+          "concept": "hacer.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-009",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "She does the exercise.",
+          "hint": "",
+          "es": [
+            "Ella hace el ejercicio.",
+            "hace el ejercicio."
+          ],
+          "concept": "hacer.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-010",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "We make a project.",
+          "hint": "",
+          "es": [
+            "Hacemos un proyecto."
+          ],
+          "concept": "hacer.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-011",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "They do the work together.",
+          "hint": "",
+          "es": [
+            "Ellos hacen el trabajo juntos.",
+            "hacen el trabajo juntos."
+          ],
+          "concept": "hacer.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-012",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "He makes a game.",
+          "hint": "",
+          "es": [
+            "Él hace un juego.",
+            "hace un juego."
+          ],
+          "concept": "hacer.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-013",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "I can read the book.",
+          "hint": "",
+          "es": [
+            "Puedo leer el libro."
+          ],
+          "concept": "poder.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-014",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "You can run in the park.",
+          "hint": "",
+          "es": [
+            "Puedes correr en el parque."
+          ],
+          "concept": "poder.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-015",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "She can cook rice.",
+          "hint": "",
+          "es": [
+            "Ella puede cocinar arroz.",
+            "puede cocinar arroz."
+          ],
+          "concept": "poder.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-016",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "We can visit the museum.",
+          "hint": "",
+          "es": [
+            "Podemos visitar el museo."
+          ],
+          "concept": "poder.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-017",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "They can study at the library.",
+          "hint": "",
+          "es": [
+            "Ellos pueden estudiar en la biblioteca.",
+            "pueden estudiar en la biblioteca."
+          ],
+          "concept": "poder.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-018",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "He can work today.",
+          "hint": "",
+          "es": [
+            "Él puede trabajar hoy.",
+            "puede trabajar hoy."
+          ],
+          "concept": "poder.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-019",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "I want to watch the movie.",
+          "hint": "",
+          "es": [
+            "Quiero mirar la película."
+          ],
+          "concept": "querer.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-020",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "You want to go to the party.",
+          "hint": "",
+          "es": [
+            "Quieres ir a la fiesta."
+          ],
+          "concept": "querer.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-021",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "She wants to buy a book.",
+          "hint": "",
+          "es": [
+            "Ella quiere comprar un libro.",
+            "quiere comprar un libro."
+          ],
+          "concept": "querer.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-022",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "We want to walk on Sunday.",
+          "hint": "",
+          "es": [
+            "Queremos pasear el domingo."
+          ],
+          "concept": "querer.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-023",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "They want to play a sport.",
+          "hint": "",
+          "es": [
+            "Ellos quieren practicar un deporte.",
+            "quieren practicar un deporte."
+          ],
+          "concept": "querer.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-024",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "He wants to come to the beach.",
+          "hint": "",
+          "es": [
+            "Él quiere venir a la playa.",
+            "quiere venir a la playa."
+          ],
+          "concept": "querer.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-025",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "I know the plan.",
+          "hint": "",
+          "es": [
+            "Sé el plan."
+          ],
+          "concept": "saber.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-026",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "You know Spanish.",
+          "hint": "",
+          "es": [
+            "Sabes español."
+          ],
+          "concept": "saber.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-027",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "She knows the answer.",
+          "hint": "",
+          "es": [
+            "Ella sabe la respuesta.",
+            "sabe la respuesta."
+          ],
+          "concept": "saber.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-028",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "We know how to cook.",
+          "hint": "",
+          "es": [
+            "Sabemos cocinar."
+          ],
+          "concept": "saber.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-029",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "They know how to study in the city.",
+          "hint": "",
+          "es": [
+            "Ellos saben estudiar en la ciudad.",
+            "saben estudiar en la ciudad."
+          ],
+          "concept": "saber.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-030",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "He knows how to work on the project.",
+          "hint": "",
+          "es": [
+            "Él sabe trabajar en el proyecto.",
+            "sabe trabajar en el proyecto."
+          ],
+          "concept": "saber.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-031",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "I am going to study today.",
+          "hint": "",
+          "es": [
+            "Voy a estudiar hoy."
+          ],
+          "concept": "ir.a.infinitive",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-032",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "You are going to read at home.",
+          "hint": "",
+          "es": [
+            "Vas a leer en casa."
+          ],
+          "concept": "ir.a.infinitive",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-033",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "She is going to work on Saturday.",
+          "hint": "",
+          "es": [
+            "Ella va a trabajar el sábado.",
+            "va a trabajar el sábado."
+          ],
+          "concept": "ir.a.infinitive",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-034",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "We are going to cook together.",
+          "hint": "",
+          "es": [
+            "Vamos a cocinar juntos."
+          ],
+          "concept": "ir.a.infinitive",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-035",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "They are going to visit the market.",
+          "hint": "",
+          "es": [
+            "Ellos van a visitar el mercado.",
+            "van a visitar el mercado."
+          ],
+          "concept": "ir.a.infinitive",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-036",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "He is going to do the exercise.",
+          "hint": "",
+          "es": [
+            "Él va a hacer el ejercicio.",
+            "va a hacer el ejercicio."
+          ],
+          "concept": "ir.a.infinitive",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-037",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "I want to go to the beach.",
+          "hint": "",
+          "es": [
+            "Quiero ir a la playa."
+          ],
+          "concept": "ir.a.infinitive",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-038",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "Can you go to the library?",
+          "hint": "",
+          "es": [
+            "¿Puedes ir a la biblioteca?"
+          ],
+          "concept": "poder.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-039",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "We can make a plan for Sunday.",
+          "hint": "",
+          "es": [
+            "Podemos hacer un plan para el domingo."
+          ],
+          "concept": "hacer.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.6-040",
+          "level": "A1",
+          "unit": "A1.6",
+          "en": "She wants to go to the beach.",
+          "hint": "",
+          "es": [
+            "Ella quiere ir a la playa.",
+            "quiere ir a la playa."
+          ],
+          "concept": "ir.a.infinitive",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1.7",
+      "title": "Possessives, demonstratives, contractions, and personal a",
+      "concepts_introduced": [
+        "possessives",
+        "demonstratives",
+        "contractions.al_del",
+        "personal.a"
+      ],
+      "new_lemmas": [
+        {
+          "lemma": "mi",
+          "pos": "DET",
+          "gloss": "my"
+        },
+        {
+          "lemma": "tu",
+          "pos": "DET",
+          "gloss": "your (informal singular)"
+        },
+        {
+          "lemma": "su",
+          "pos": "DET",
+          "gloss": "his/her/their"
+        },
+        {
+          "lemma": "nuestro",
+          "pos": "DET",
+          "gloss": "our (masculine singular)"
+        },
+        {
+          "lemma": "esta",
+          "pos": "DET",
+          "gloss": "this (feminine)"
+        },
+        {
+          "lemma": "este",
+          "pos": "DET",
+          "gloss": "this (masculine)"
+        },
+        {
+          "lemma": "estos",
+          "pos": "DET",
+          "gloss": "these (masculine)"
+        },
+        {
+          "lemma": "estas",
+          "pos": "DET",
+          "gloss": "these (feminine)"
+        },
+        {
+          "lemma": "ese",
+          "pos": "DET",
+          "gloss": "that (masculine)"
+        },
+        {
+          "lemma": "esa",
+          "pos": "DET",
+          "gloss": "that (feminine)"
+        },
+        {
+          "lemma": "esos",
+          "pos": "DET",
+          "gloss": "those (masculine)"
+        },
+        {
+          "lemma": "esas",
+          "pos": "DET",
+          "gloss": "those (feminine)"
+        },
+        {
+          "lemma": "al",
+          "pos": "ADP",
+          "gloss": "to the (a + el)"
+        },
+        {
+          "lemma": "del",
+          "pos": "ADP",
+          "gloss": "of/from the (de + el)"
+        },
+        {
+          "lemma": "abuelo",
+          "pos": "NOUN",
+          "gloss": "grandfather",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "abuela",
+          "pos": "NOUN",
+          "gloss": "grandmother",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "primo",
+          "pos": "NOUN",
+          "gloss": "male cousin",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "prima",
+          "pos": "NOUN",
+          "gloss": "female cousin",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "vecino",
+          "pos": "NOUN",
+          "gloss": "neighbor",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "vecina",
+          "pos": "NOUN",
+          "gloss": "neighbor",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "hijo",
+          "pos": "NOUN",
+          "gloss": "son",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "hija",
+          "pos": "NOUN",
+          "gloss": "daughter",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "papá",
+          "pos": "NOUN",
+          "gloss": "dad",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "mamá",
+          "pos": "NOUN",
+          "gloss": "mom",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "mochila",
+          "pos": "NOUN",
+          "gloss": "backpack",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "reloj",
+          "pos": "NOUN",
+          "gloss": "clock/watch",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "foto",
+          "pos": "NOUN",
+          "gloss": "photo",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "regalo",
+          "pos": "NOUN",
+          "gloss": "gift",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "bicicleta",
+          "pos": "NOUN",
+          "gloss": "bicycle",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "doctor",
+          "pos": "NOUN",
+          "gloss": "doctor",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "México",
+          "pos": "PROPN",
+          "gloss": "Mexico"
+        },
+        {
+          "lemma": "Ana",
+          "pos": "PROPN",
+          "gloss": "Ana"
+        },
+        {
+          "lemma": "Luis",
+          "pos": "PROPN",
+          "gloss": "Luis"
+        },
+        {
+          "lemma": "Pedro",
+          "pos": "PROPN",
+          "gloss": "Pedro"
+        },
+        {
+          "lemma": "Sofía",
+          "pos": "PROPN",
+          "gloss": "Sofía"
+        }
+      ],
+      "concept_rules": {
+        "possessives": {
+          "rule_short": "Short possessives such as mi, tu, su, and nuestro precede the noun and agree in number, with nuestro also agreeing in gender."
+        },
+        "demonstratives": {
+          "rule_short": "Demonstratives such as este, esta, estos, and estas agree with the noun and identify something by distance."
+        },
+        "contractions.al_del": {
+          "rule_short": "Contract a + el to al and de + el to del, but do not contract before names or feminine nouns."
+        },
+        "personal.a": {
+          "rule_short": "Place personal a before a specific human direct object, including a person’s name."
+        }
+      },
+      "sentences": [
+        {
+          "id": "A1.7-001",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "My book is on the table.",
+          "hint": "",
+          "es": [
+            "Mi libro está sobre la mesa."
+          ],
+          "concept": "possessives",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-002",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "Your (singular) sister is at school.",
+          "hint": "",
+          "es": [
+            "Tu hermana está en la escuela."
+          ],
+          "concept": "possessives",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-003",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "His house is small.",
+          "hint": "",
+          "es": [
+            "Su casa es pequeña."
+          ],
+          "concept": "possessives",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-004",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "Our friend is kind.",
+          "hint": "",
+          "es": [
+            "Nuestro amigo es amable."
+          ],
+          "concept": "possessives",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-005",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "My backpack is in the room.",
+          "hint": "",
+          "es": [
+            "Mi mochila está en la habitación."
+          ],
+          "concept": "possessives",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-006",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "Your (singular) telephone is new.",
+          "hint": "",
+          "es": [
+            "Tu teléfono es nuevo."
+          ],
+          "concept": "possessives",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-007",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "Her father is a doctor.",
+          "hint": "",
+          "es": [
+            "Su papá es médico."
+          ],
+          "concept": "possessives",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-008",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "Our bicycle is in the yard.",
+          "hint": "",
+          "es": [
+            "Nuestra bicicleta está en el patio."
+          ],
+          "concept": "possessives",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-009",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "This book is new.",
+          "hint": "",
+          "es": [
+            "Este libro es nuevo."
+          ],
+          "concept": "demonstratives",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-010",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "This chair is comfortable.",
+          "hint": "",
+          "es": [
+            "Esta silla es cómoda."
+          ],
+          "concept": "demonstratives",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-011",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "These notebooks are green.",
+          "hint": "",
+          "es": [
+            "Estos cuadernos son verdes."
+          ],
+          "concept": "demonstratives",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-012",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "These keys are in the bag.",
+          "hint": "",
+          "es": [
+            "Estas llaves están en la bolsa."
+          ],
+          "concept": "demonstratives",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-013",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "That dog is calm.",
+          "hint": "",
+          "es": [
+            "Ese perro es tranquilo."
+          ],
+          "concept": "demonstratives",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-014",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "That house is beautiful.",
+          "hint": "",
+          "es": [
+            "Esa casa es hermosa."
+          ],
+          "concept": "demonstratives",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-015",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "Those books are useful.",
+          "hint": "",
+          "es": [
+            "Esos libros son útiles."
+          ],
+          "concept": "demonstratives",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-016",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "Those chairs are black.",
+          "hint": "",
+          "es": [
+            "Esas sillas son negras."
+          ],
+          "concept": "demonstratives",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-017",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "I go to the park with my grandfather.",
+          "hint": "",
+          "es": [
+            "Voy al parque con mi abuelo."
+          ],
+          "concept": "contractions.al_del",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-018",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "She goes to the restaurant.",
+          "hint": "",
+          "es": [
+            "Ella va al restaurante.",
+            "va al restaurante."
+          ],
+          "concept": "contractions.al_del",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-019",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "We walk to the market.",
+          "hint": "",
+          "es": [
+            "Caminamos al mercado."
+          ],
+          "concept": "contractions.al_del",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-020",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "The boy comes from the school.",
+          "hint": "",
+          "es": [
+            "El niño viene de la escuela."
+          ],
+          "concept": "contractions.al_del",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-021",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "My friend comes from the park.",
+          "hint": "",
+          "es": [
+            "Mi amigo viene del parque."
+          ],
+          "concept": "contractions.al_del",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-022",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "The bicycle is next to the car.",
+          "hint": "",
+          "es": [
+            "La bicicleta está junto al carro."
+          ],
+          "concept": "possessives",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-023",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "I call Ana.",
+          "hint": "",
+          "es": [
+            "Llamo a Ana."
+          ],
+          "concept": "personal.a",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-024",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "She visits her grandmother.",
+          "hint": "",
+          "es": [
+            "Ella visita a su abuela.",
+            "visita a su abuela."
+          ],
+          "concept": "personal.a",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-025",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "We help the neighbor.",
+          "hint": "",
+          "es": [
+            "Ayudamos al vecino."
+          ],
+          "concept": "personal.a",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-026",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "You (singular) call your cousin.",
+          "hint": "",
+          "es": [
+            "Llamas a tu primo."
+          ],
+          "concept": "personal.a",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-027",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "They visit Luis.",
+          "hint": "",
+          "es": [
+            "Ellos visitan a Luis.",
+            "visitan a Luis."
+          ],
+          "concept": "personal.a",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-028",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "He looks for his daughter.",
+          "hint": "",
+          "es": [
+            "Él busca a su hija.",
+            "busca a su hija."
+          ],
+          "concept": "personal.a",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-029",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "I help Pedro at school.",
+          "hint": "",
+          "es": [
+            "Ayudo a Pedro en la escuela."
+          ],
+          "concept": "personal.a",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-030",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "She calls her mother.",
+          "hint": "",
+          "es": [
+            "Ella llama a su mamá.",
+            "llama a su mamá."
+          ],
+          "concept": "personal.a",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-031",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "The gift is for my friend.",
+          "hint": "",
+          "es": [
+            "El regalo es para mi amigo."
+          ],
+          "concept": "possessives",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-032",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "That photo is from Mexico.",
+          "hint": "",
+          "es": [
+            "Esa foto es de México."
+          ],
+          "concept": "contractions.al_del",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-033",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "The clock is from the teacher.",
+          "hint": "",
+          "es": [
+            "El reloj es del maestro."
+          ],
+          "concept": "contractions.al_del",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-034",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "Our grandfather is in the garden.",
+          "hint": "",
+          "es": [
+            "Nuestro abuelo está en el jardín."
+          ],
+          "concept": "possessives",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-035",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "These gifts are for our children.",
+          "hint": "",
+          "es": [
+            "Estos regalos son para nuestros hijos."
+          ],
+          "concept": "demonstratives",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-036",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "That woman is my neighbor.",
+          "hint": "",
+          "es": [
+            "Esa mujer es mi vecina."
+          ],
+          "concept": "demonstratives",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-037",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "I go to the doctor with my mother.",
+          "hint": "",
+          "es": [
+            "Voy al médico con mi mamá."
+          ],
+          "concept": "contractions.al_del",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-038",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "The letter is from my cousin.",
+          "hint": "",
+          "es": [
+            "La carta es de mi prima."
+          ],
+          "concept": "possessives",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-039",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "I help Sofía at the school.",
+          "hint": "",
+          "es": [
+            "Ayudo a Sofía en la escuela."
+          ],
+          "concept": "personal.a",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.7-040",
+          "level": "A1",
+          "unit": "A1.7",
+          "en": "Those students call the teacher.",
+          "hint": "",
+          "es": [
+            "Esos estudiantes llaman al maestro."
+          ],
+          "concept": "demonstratives",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1.8",
+      "title": "Time, routines, reflexives, and gustar",
+      "concepts_introduced": [
+        "time.date",
+        "reflexive.daily",
+        "gustar.present"
+      ],
+      "new_lemmas": [
+        {
+          "lemma": "gustar",
+          "pos": "VERB",
+          "gloss": "to like/please"
+        },
+        {
+          "lemma": "levantarse",
+          "pos": "VERB",
+          "gloss": "to get up"
+        },
+        {
+          "lemma": "bañarse",
+          "pos": "VERB",
+          "gloss": "to bathe/take a bath"
+        },
+        {
+          "lemma": "ducharse",
+          "pos": "VERB",
+          "gloss": "to shower"
+        },
+        {
+          "lemma": "lavarse",
+          "pos": "VERB",
+          "gloss": "to wash oneself"
+        },
+        {
+          "lemma": "cepillarse",
+          "pos": "VERB",
+          "gloss": "to brush oneself"
+        },
+        {
+          "lemma": "hora",
+          "pos": "NOUN",
+          "gloss": "hour/time",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "mañana",
+          "pos": "NOUN",
+          "gloss": "morning",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "tarde",
+          "pos": "NOUN",
+          "gloss": "afternoon/evening",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "noche",
+          "pos": "NOUN",
+          "gloss": "night",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "mediodía",
+          "pos": "NOUN",
+          "gloss": "noon",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "medianoche",
+          "pos": "NOUN",
+          "gloss": "midnight",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "lunes",
+          "pos": "NOUN",
+          "gloss": "Monday",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "martes",
+          "pos": "NOUN",
+          "gloss": "Tuesday",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "miércoles",
+          "pos": "NOUN",
+          "gloss": "Wednesday",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "jueves",
+          "pos": "NOUN",
+          "gloss": "Thursday",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "viernes",
+          "pos": "NOUN",
+          "gloss": "Friday",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "enero",
+          "pos": "NOUN",
+          "gloss": "January",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "febrero",
+          "pos": "NOUN",
+          "gloss": "February",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "marzo",
+          "pos": "NOUN",
+          "gloss": "March",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "abril",
+          "pos": "NOUN",
+          "gloss": "April",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "mayo",
+          "pos": "NOUN",
+          "gloss": "May",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "junio",
+          "pos": "NOUN",
+          "gloss": "June",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "julio",
+          "pos": "NOUN",
+          "gloss": "July",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "agosto",
+          "pos": "NOUN",
+          "gloss": "August",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "septiembre",
+          "pos": "NOUN",
+          "gloss": "September",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "octubre",
+          "pos": "NOUN",
+          "gloss": "October",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "noviembre",
+          "pos": "NOUN",
+          "gloss": "November",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "diciembre",
+          "pos": "NOUN",
+          "gloss": "December",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "me",
+          "pos": "PRON",
+          "gloss": "to/for me"
+        },
+        {
+          "lemma": "te",
+          "pos": "PRON",
+          "gloss": "to/for you"
+        },
+        {
+          "lemma": "le",
+          "pos": "PRON",
+          "gloss": "to/for him/her"
+        },
+        {
+          "lemma": "les",
+          "pos": "PRON",
+          "gloss": "to/for them"
+        },
+        {
+          "lemma": "se",
+          "pos": "PRON",
+          "gloss": "reflexive pronoun"
+        },
+        {
+          "lemma": "nos",
+          "pos": "PRON",
+          "gloss": "to/for us"
+        },
+        {
+          "lemma": "mano",
+          "pos": "NOUN",
+          "gloss": "hand",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "diente",
+          "pos": "NOUN",
+          "gloss": "tooth",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "temprano",
+          "pos": "ADV",
+          "gloss": "early"
+        },
+        {
+          "lemma": "reunión",
+          "pos": "NOUN",
+          "gloss": "meeting",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "primero",
+          "pos": "NUM",
+          "gloss": "first"
+        }
+      ],
+      "concept_rules": {
+        "time.date": {
+          "rule_short": "Tell clock time with es la una or son las plus the hour; use en with months and el with weekdays."
+        },
+        "reflexive.daily": {
+          "rule_short": "Daily reflexive verbs use a matching pronoun before the conjugated verb, such as me levanto or se viste."
+        },
+        "gustar.present": {
+          "rule_short": "With gustar, the liked thing is the grammatical subject, so use gusta for one thing or an infinitive and gustan for plural things."
+        }
+      },
+      "sentences": [
+        {
+          "id": "A1.8-001",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "I get up at seven.",
+          "hint": "",
+          "es": [
+            "Me levanto a las siete."
+          ],
+          "concept": "reflexive.daily",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-002",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "You get up at six.",
+          "hint": "",
+          "es": [
+            "Te levantas a las seis."
+          ],
+          "concept": "reflexive.daily",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-003",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "She takes a shower in the morning.",
+          "hint": "",
+          "es": [
+            "Ella se ducha por la mañana.",
+            "se ducha por la mañana."
+          ],
+          "concept": "reflexive.daily",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-004",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "We wash at eight.",
+          "hint": "",
+          "es": [
+            "Nos lavamos a las ocho."
+          ],
+          "concept": "reflexive.daily",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-005",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "They shower at ten.",
+          "hint": "",
+          "es": [
+            "Ellos se duchan a las diez.",
+            "se duchan a las diez."
+          ],
+          "concept": "reflexive.daily",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-006",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "He washes his hands.",
+          "hint": "",
+          "es": [
+            "Él se lava las manos.",
+            "se lava las manos."
+          ],
+          "concept": "reflexive.daily",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-007",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "I brush my teeth at night.",
+          "hint": "",
+          "es": [
+            "Me cepillo los dientes por la noche."
+          ],
+          "concept": "reflexive.daily",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-008",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "You bathe in the afternoon.",
+          "hint": "",
+          "es": [
+            "Te bañas por la tarde."
+          ],
+          "concept": "reflexive.daily",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-009",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "She gets up early on Monday.",
+          "hint": "",
+          "es": [
+            "Ella se levanta temprano el lunes.",
+            "se levanta temprano el lunes."
+          ],
+          "concept": "reflexive.daily",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-010",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "We get up at six in the morning.",
+          "hint": "",
+          "es": [
+            "Nos levantamos a las seis de la mañana."
+          ],
+          "concept": "reflexive.daily",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-011",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "They wash at seven.",
+          "hint": "",
+          "es": [
+            "Ellos se lavan a las siete.",
+            "se lavan a las siete."
+          ],
+          "concept": "reflexive.daily",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-012",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "He showers at midnight.",
+          "hint": "",
+          "es": [
+            "Él se ducha a medianoche.",
+            "se ducha a medianoche."
+          ],
+          "concept": "reflexive.daily",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-013",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "I like coffee.",
+          "hint": "",
+          "es": [
+            "Me gusta el café."
+          ],
+          "concept": "gustar.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-014",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "You like music.",
+          "hint": "",
+          "es": [
+            "Te gusta la música."
+          ],
+          "concept": "gustar.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-015",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "She likes books.",
+          "hint": "",
+          "es": [
+            "A ella le gustan los libros.",
+            "le gustan los libros."
+          ],
+          "concept": "gustar.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-016",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "We like the park.",
+          "hint": "",
+          "es": [
+            "Nos gusta el parque."
+          ],
+          "concept": "gustar.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-017",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "They like movies.",
+          "hint": "",
+          "es": [
+            "A ellos les gustan las películas.",
+            "les gustan las películas."
+          ],
+          "concept": "gustar.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-018",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "He likes to read.",
+          "hint": "",
+          "es": [
+            "A él le gusta leer.",
+            "le gusta leer."
+          ],
+          "concept": "gustar.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-019",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "I like to cook.",
+          "hint": "",
+          "es": [
+            "Me gusta cocinar."
+          ],
+          "concept": "gustar.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-020",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "You like tea.",
+          "hint": "",
+          "es": [
+            "Te gusta el té."
+          ],
+          "concept": "gustar.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-021",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "She likes songs.",
+          "hint": "",
+          "es": [
+            "A ella le gustan las canciones.",
+            "le gustan las canciones."
+          ],
+          "concept": "gustar.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-022",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "We like to walk on Sunday.",
+          "hint": "",
+          "es": [
+            "Nos gusta caminar el domingo."
+          ],
+          "concept": "gustar.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-023",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "They like the school.",
+          "hint": "",
+          "es": [
+            "A ellos les gusta la escuela.",
+            "les gusta la escuela."
+          ],
+          "concept": "gustar.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-024",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "He likes sports.",
+          "hint": "",
+          "es": [
+            "A él le gustan los deportes.",
+            "le gustan los deportes."
+          ],
+          "concept": "gustar.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-025",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "It is one o’clock.",
+          "hint": "",
+          "es": [
+            "Es la una."
+          ],
+          "concept": "time.date",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-026",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "It is two o’clock.",
+          "hint": "",
+          "es": [
+            "Son las dos."
+          ],
+          "concept": "time.date",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-027",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "It is half past three.",
+          "hint": "",
+          "es": [
+            "Son las tres y media."
+          ],
+          "concept": "time.date",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-028",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "It is five in the afternoon.",
+          "hint": "",
+          "es": [
+            "Son las cinco de la tarde."
+          ],
+          "concept": "time.date",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-029",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "The class is at nine in the morning.",
+          "hint": "",
+          "es": [
+            "La clase es a las nueve de la mañana."
+          ],
+          "concept": "time.date",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-030",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "Today is Monday.",
+          "hint": "",
+          "es": [
+            "Hoy es lunes."
+          ],
+          "concept": "time.date",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-031",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "My birthday is in April.",
+          "hint": "",
+          "es": [
+            "Mi cumpleaños es en abril."
+          ],
+          "concept": "time.date",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-032",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "The party is on Saturday.",
+          "hint": "",
+          "es": [
+            "La fiesta es el sábado."
+          ],
+          "concept": "time.date",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-033",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "It is noon.",
+          "hint": "",
+          "es": [
+            "Es mediodía."
+          ],
+          "concept": "time.date",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-034",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "It is midnight.",
+          "hint": "",
+          "es": [
+            "Es medianoche."
+          ],
+          "concept": "time.date",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-035",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "We shower at night.",
+          "hint": "",
+          "es": [
+            "Nos duchamos por la noche."
+          ],
+          "concept": "reflexive.daily",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-036",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "I wash in the afternoon.",
+          "hint": "",
+          "es": [
+            "Me lavo por la tarde."
+          ],
+          "concept": "reflexive.daily",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-037",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "She likes tea and coffee.",
+          "hint": "",
+          "es": [
+            "A ella le gustan el té y el café.",
+            "le gustan el té y el café."
+          ],
+          "concept": "gustar.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-038",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "You like to study Spanish.",
+          "hint": "",
+          "es": [
+            "Te gusta estudiar español."
+          ],
+          "concept": "gustar.present",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-039",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "Today is the first of May.",
+          "hint": "",
+          "es": [
+            "Hoy es el primero de mayo."
+          ],
+          "concept": "time.date",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        },
+        {
+          "id": "A1.8-040",
+          "level": "A1",
+          "unit": "A1.8",
+          "en": "The meeting is at four.",
+          "hint": "",
+          "es": [
+            "La reunión es a las cuatro."
+          ],
+          "concept": "time.date",
+          "rule_overrides": {},
+          "source": "authored",
+          "review": {
+            "status": "pending_machine_checks",
+            "checks": [
+              "authoring_schema"
+            ],
+            "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+          }
+        }
+      ]
+    }
+  ]
+}

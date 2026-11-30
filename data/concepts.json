@@ -1,0 +1,440 @@
+{
+  "absolute.gerund": {
+    "rule_short": "Use the absolute gerund form in the grammatical context shown by the English sentence."
+  },
+  "absolute.participle": {
+    "rule_short": "Use the absolute participle form in the grammatical context shown by the English sentence."
+  },
+  "adj.agreement.gender": {
+    "rule_short": "An adjective describing a noun agrees with it in grammatical gender."
+  },
+  "adj.agreement.number": {
+    "rule_short": "An adjective describing a noun agrees with it in number."
+  },
+  "adj.position": {
+    "rule_short": "A descriptive adjective commonly follows the noun when it identifies which one."
+  },
+  "age.tener": {
+    "rule_short": "Express a person’s age with tener followed by a number and años."
+  },
+  "article.gender": {
+    "rule_short": "Choose the article that matches the noun's grammatical gender."
+  },
+  "cleft.es_lo_que": {
+    "rule_short": "Use the cleft es lo que form in the grammatical context shown by the English sentence."
+  },
+  "cohesion.connectors": {
+    "rule_short": "Use the cohesion connectors form in the grammatical context shown by the English sentence."
+  },
+  "cohesion.discourse": {
+    "rule_short": "Use the cohesion discourse form in the grammatical context shown by the English sentence."
+  },
+  "cohesion.reference": {
+    "rule_short": "Use the cohesion reference form in the grammatical context shown by the English sentence."
+  },
+  "collocations.idioms": {
+    "rule_short": "Use the collocations idioms form in the grammatical context shown by the English sentence."
+  },
+  "comparatives": {
+    "rule_short": "Use the comparatives form in the grammatical context shown by the English sentence."
+  },
+  "concessive.structures": {
+    "rule_short": "Use the concessive structures form in the grammatical context shown by the English sentence."
+  },
+  "conditional.mixed": {
+    "rule_short": "Use the conditional mixed form in the grammatical context shown by the English sentence."
+  },
+  "conditional.past_counterfactual": {
+    "rule_short": "Use the conditional past counterfactual form in the grammatical context shown by the English sentence."
+  },
+  "conditional.si.real": {
+    "rule_short": "Use the conditional si real form in the grammatical context shown by the English sentence."
+  },
+  "conditional.si.unlikely": {
+    "rule_short": "Use the conditional si unlikely form in the grammatical context shown by the English sentence."
+  },
+  "conditional.si.unreal": {
+    "rule_short": "Use the conditional si unreal form in the grammatical context shown by the English sentence."
+  },
+  "conditional.simple": {
+    "rule_short": "Use the conditional simple form in the grammatical context shown by the English sentence."
+  },
+  "connectors.common": {
+    "rule_short": "Use the connectors common form in the grammatical context shown by the English sentence."
+  },
+  "connectors.discourse": {
+    "rule_short": "Use the connectors discourse form in the grammatical context shown by the English sentence."
+  },
+  "conocer.vs.saber": {
+    "rule_short": "Use the conocer vs saber form in the grammatical context shown by the English sentence."
+  },
+  "contractions.al_del": {
+    "rule_short": "Contract a + el to al and de + el to del, but do not contract before names or feminine nouns."
+  },
+  "demonstratives": {
+    "rule_short": "Demonstratives such as este, esta, estos, and estas agree with the noun and identify something by distance."
+  },
+  "estar.location": {
+    "rule_short": "Use **estar** to say where a person or thing is located."
+  },
+  "estar.state": {
+    "rule_short": "Use present-tense **estar** for a temporary state or condition."
+  },
+  "frequency.adverbs": {
+    "rule_short": "Use the frequency adverbs form in the grammatical context shown by the English sentence."
+  },
+  "future.simple": {
+    "rule_short": "Use the future simple form in the grammatical context shown by the English sentence."
+  },
+  "future_subjunctive.recognition": {
+    "rule_short": "Use the future subjunctive recognition form in the grammatical context shown by the English sentence."
+  },
+  "gerund.construction": {
+    "rule_short": "Use the gerund construction form in the grammatical context shown by the English sentence."
+  },
+  "gustar.present": {
+    "rule_short": "With gustar, the liked thing is the grammatical subject, so use gusta for one thing or an infinitive and gustan for plural things."
+  },
+  "haber.hay": {
+    "rule_short": "Use the invariable form hay to say that something exists or is present."
+  },
+  "hacer.present": {
+    "rule_short": "Present-tense hacer is hago, haces, hace, hacemos, or hacen."
+  },
+  "idiomatic.translation": {
+    "rule_short": "Use the idiomatic translation form in the grammatical context shown by the English sentence."
+  },
+  "idioms.advanced": {
+    "rule_short": "Use the idioms advanced form in the grammatical context shown by the English sentence."
+  },
+  "imperative.tu": {
+    "rule_short": "Use the imperative tu form in the grammatical context shown by the English sentence."
+  },
+  "imperative.usted": {
+    "rule_short": "Use the imperative usted form in the grammatical context shown by the English sentence."
+  },
+  "imperfect.regular": {
+    "rule_short": "Use the imperfect regular form in the grammatical context shown by the English sentence."
+  },
+  "imperfect.ser_ir_ver": {
+    "rule_short": "Use the imperfect ser ir ver form in the grammatical context shown by the English sentence."
+  },
+  "impersonal.se": {
+    "rule_short": "Use the impersonal se form in the grammatical context shown by the English sentence."
+  },
+  "ir.a.infinitive": {
+    "rule_short": "Use a conjugated form of ir, followed by a and an infinitive, for a planned action."
+  },
+  "ir.present": {
+    "rule_short": "Present-tense ir is voy, vas, va, vamos, or van according to the subject."
+  },
+  "left_dislocation.clitics": {
+    "rule_short": "Use the left dislocation clitics form in the grammatical context shown by the English sentence."
+  },
+  "lexical.near_synonyms": {
+    "rule_short": "Use the lexical near synonyms form in the grammatical context shown by the English sentence."
+  },
+  "lexical.precision": {
+    "rule_short": "Use the lexical precision form in the grammatical context shown by the English sentence."
+  },
+  "literary.recognition": {
+    "rule_short": "Use the literary recognition form in the grammatical context shown by the English sentence."
+  },
+  "lo.adjective": {
+    "rule_short": "Use the lo adjective form in the grammatical context shown by the English sentence."
+  },
+  "narration.past": {
+    "rule_short": "Use the narration past form in the grammatical context shown by the English sentence."
+  },
+  "negation.no": {
+    "rule_short": "Place **no** immediately before the conjugated verb to make a basic negative."
+  },
+  "nominalization": {
+    "rule_short": "Use the nominalization form in the grammatical context shown by the English sentence."
+  },
+  "noun.plural": {
+    "rule_short": "Most nouns ending in a vowel form the plural with **-s**; many consonant endings take **-es**."
+  },
+  "null.subject": {
+    "rule_short": "A Spanish verb can stand without an expressed subject pronoun when context identifies the subject."
+  },
+  "numbers.0_100": {
+    "rule_short": "Spanish number words from cero to cien identify quantities, prices, and counts."
+  },
+  "object.direct": {
+    "rule_short": "Use the object direct form in the grammatical context shown by the English sentence."
+  },
+  "object.double.se_lo": {
+    "rule_short": "Use the object double se lo form in the grammatical context shown by the English sentence."
+  },
+  "object.indirect": {
+    "rule_short": "Use the object indirect form in the grammatical context shown by the English sentence."
+  },
+  "participial.construction": {
+    "rule_short": "Use the participial construction form in the grammatical context shown by the English sentence."
+  },
+  "passive.se": {
+    "rule_short": "Use the passive se form in the grammatical context shown by the English sentence."
+  },
+  "passive.ser": {
+    "rule_short": "Use the passive ser form in the grammatical context shown by the English sentence."
+  },
+  "past.preterite_imperfect": {
+    "rule_short": "Use the past preterite imperfect form in the grammatical context shown by the English sentence."
+  },
+  "periphrasis.acabar_de": {
+    "rule_short": "Use the periphrasis acabar de form in the grammatical context shown by the English sentence."
+  },
+  "periphrasis.estar_gerund": {
+    "rule_short": "Use the periphrasis estar gerund form in the grammatical context shown by the English sentence."
+  },
+  "periphrasis.llevar": {
+    "rule_short": "Use the periphrasis llevar form in the grammatical context shown by the English sentence."
+  },
+  "periphrasis.seguir": {
+    "rule_short": "Use the periphrasis seguir form in the grammatical context shown by the English sentence."
+  },
+  "periphrasis.volver_a": {
+    "rule_short": "Use the periphrasis volver a form in the grammatical context shown by the English sentence."
+  },
+  "personal.a": {
+    "rule_short": "Place personal a before a specific human direct object, including a person’s name."
+  },
+  "pluperfect.indicative": {
+    "rule_short": "Use the pluperfect indicative form in the grammatical context shown by the English sentence."
+  },
+  "poder.present": {
+    "rule_short": "Use poder plus an infinitive to say someone can do something."
+  },
+  "por.vs.para.basic": {
+    "rule_short": "Use the por vs para basic form in the grammatical context shown by the English sentence."
+  },
+  "possessives": {
+    "rule_short": "Short possessives such as mi, tu, su, and nuestro precede the noun and agree in number, with nuestro also agreeing in gender."
+  },
+  "pragmatics.irony": {
+    "rule_short": "Use the pragmatics irony form in the grammatical context shown by the English sentence."
+  },
+  "pragmatics.nuance": {
+    "rule_short": "Use the pragmatics nuance form in the grammatical context shown by the English sentence."
+  },
+  "pragmatics.understatement": {
+    "rule_short": "Use the pragmatics understatement form in the grammatical context shown by the English sentence."
+  },
+  "present.ar.regular": {
+    "rule_short": "Regular **-ar** verbs use the present endings **-o, -as, -a, -amos, -an**."
+  },
+  "present.er_ir.regular": {
+    "rule_short": "Regular **-er** and **-ir** verbs use their present-tense person endings."
+  },
+  "present_perfect": {
+    "rule_short": "Use the present perfect form in the grammatical context shown by the English sentence."
+  },
+  "preterite.irregular.hacer": {
+    "rule_short": "Use the preterite irregular hacer form in the grammatical context shown by the English sentence."
+  },
+  "preterite.irregular.other": {
+    "rule_short": "Use the preterite irregular other form in the grammatical context shown by the English sentence."
+  },
+  "preterite.irregular.ser_ir": {
+    "rule_short": "Use the preterite irregular ser ir form in the grammatical context shown by the English sentence."
+  },
+  "preterite.regular.ar": {
+    "rule_short": "Use the preterite regular ar form in the grammatical context shown by the English sentence."
+  },
+  "preterite.regular.er_ir": {
+    "rule_short": "Use the preterite regular er ir form in the grammatical context shown by the English sentence."
+  },
+  "pronoun.placement.gerund": {
+    "rule_short": "Use the pronoun placement gerund form in the grammatical context shown by the English sentence."
+  },
+  "pronoun.placement.imperative": {
+    "rule_short": "Use the pronoun placement imperative form in the grammatical context shown by the English sentence."
+  },
+  "pronoun.placement.infinitive": {
+    "rule_short": "Use the pronoun placement infinitive form in the grammatical context shown by the English sentence."
+  },
+  "pronoun.position.present": {
+    "rule_short": "Use the pronoun position present form in the grammatical context shown by the English sentence."
+  },
+  "proverbs": {
+    "rule_short": "Use the proverbs form in the grammatical context shown by the English sentence."
+  },
+  "querer.present": {
+    "rule_short": "Present-tense querer means to want and is followed by a noun or an infinitive."
+  },
+  "question.words": {
+    "rule_short": "Spanish question words carry written accents in direct questions."
+  },
+  "question.yes_no": {
+    "rule_short": "A spoken yes-or-no question can use the same word order as a statement with question intonation."
+  },
+  "reflexive.daily": {
+    "rule_short": "Daily reflexive verbs use a matching pronoun before the conjugated verb, such as me levanto or se viste."
+  },
+  "reflexive.expanded": {
+    "rule_short": "Use the reflexive expanded form in the grammatical context shown by the English sentence."
+  },
+  "register.academic": {
+    "rule_short": "Use the register academic form in the grammatical context shown by the English sentence."
+  },
+  "register.concession": {
+    "rule_short": "Use the register concession form in the grammatical context shown by the English sentence."
+  },
+  "register.formal_informal": {
+    "rule_short": "Use the register formal informal form in the grammatical context shown by the English sentence."
+  },
+  "register.hedging": {
+    "rule_short": "Use the register hedging form in the grammatical context shown by the English sentence."
+  },
+  "register.shift": {
+    "rule_short": "Use the register shift form in the grammatical context shown by the English sentence."
+  },
+  "relative.donde": {
+    "rule_short": "Use the relative donde form in the grammatical context shown by the English sentence."
+  },
+  "relative.el_cual": {
+    "rule_short": "Use the relative el cual form in the grammatical context shown by the English sentence."
+  },
+  "relative.lo_que": {
+    "rule_short": "Use the relative lo que form in the grammatical context shown by the English sentence."
+  },
+  "relative.que": {
+    "rule_short": "Use the relative que form in the grammatical context shown by the English sentence."
+  },
+  "relative.quien": {
+    "rule_short": "Use the relative quien form in the grammatical context shown by the English sentence."
+  },
+  "relative.subjunctive": {
+    "rule_short": "Use the relative subjunctive form in the grammatical context shown by the English sentence."
+  },
+  "reported.basic": {
+    "rule_short": "Use the reported basic form in the grammatical context shown by the English sentence."
+  },
+  "reported.full": {
+    "rule_short": "Use the reported full form in the grammatical context shown by the English sentence."
+  },
+  "reported.tense_shift": {
+    "rule_short": "Use the reported tense shift form in the grammatical context shown by the English sentence."
+  },
+  "saber.present": {
+    "rule_short": "Use saber for knowledge of facts or skills, with an infinitive for knowing how to do something."
+  },
+  "ser.estar.contrast": {
+    "rule_short": "Use **ser** for identity or characteristic and **estar** for location or a temporary state."
+  },
+  "ser.estar.nuance": {
+    "rule_short": "Use the ser estar nuance form in the grammatical context shown by the English sentence."
+  },
+  "ser.present.characteristic": {
+    "rule_short": "Use **ser** for a characteristic presented as part of identity rather than a temporary state."
+  },
+  "ser.present.identity": {
+    "rule_short": "Use present-tense **ser** to identify a person or say what someone is."
+  },
+  "stem_change.e_i": {
+    "rule_short": "Use the stem change e i form in the grammatical context shown by the English sentence."
+  },
+  "stem_change.e_ie": {
+    "rule_short": "Use the stem change e ie form in the grammatical context shown by the English sentence."
+  },
+  "stem_change.o_ue": {
+    "rule_short": "Use the stem change o ue form in the grammatical context shown by the English sentence."
+  },
+  "subj.adverbial.a_menos_que": {
+    "rule_short": "Use the subj adverbial a menos que form in the grammatical context shown by the English sentence."
+  },
+  "subj.adverbial.antes_de_que": {
+    "rule_short": "Use the subj adverbial antes de que form in the grammatical context shown by the English sentence."
+  },
+  "subj.adverbial.aunque": {
+    "rule_short": "Use the subj adverbial aunque form in the grammatical context shown by the English sentence."
+  },
+  "subj.adverbial.cuando": {
+    "rule_short": "Use the subj adverbial cuando form in the grammatical context shown by the English sentence."
+  },
+  "subj.adverbial.purpose": {
+    "rule_short": "Use the subj adverbial purpose form in the grammatical context shown by the English sentence."
+  },
+  "subj.como_si": {
+    "rule_short": "Use the subj como si form in the grammatical context shown by the English sentence."
+  },
+  "subj.cualquiera_que": {
+    "rule_short": "Use the subj cualquiera que form in the grammatical context shown by the English sentence."
+  },
+  "subj.imperfect.forms": {
+    "rule_short": "Use the subj imperfect forms form in the grammatical context shown by the English sentence."
+  },
+  "subj.imperfect.uses": {
+    "rule_short": "Use the subj imperfect uses form in the grammatical context shown by the English sentence."
+  },
+  "subj.ojala": {
+    "rule_short": "Use the subj ojala form in the grammatical context shown by the English sentence."
+  },
+  "subj.pluperfect": {
+    "rule_short": "Use the subj pluperfect form in the grammatical context shown by the English sentence."
+  },
+  "subj.por_mas_que": {
+    "rule_short": "Use the subj por mas que form in the grammatical context shown by the English sentence."
+  },
+  "subj.present.denial": {
+    "rule_short": "Use the subj present denial form in the grammatical context shown by the English sentence."
+  },
+  "subj.present.doubt": {
+    "rule_short": "Use the subj present doubt form in the grammatical context shown by the English sentence."
+  },
+  "subj.present.emotion": {
+    "rule_short": "Use the subj present emotion form in the grammatical context shown by the English sentence."
+  },
+  "subj.present.impersonal": {
+    "rule_short": "Use the subj present impersonal form in the grammatical context shown by the English sentence."
+  },
+  "subj.present.request": {
+    "rule_short": "Use the subj present request form in the grammatical context shown by the English sentence."
+  },
+  "subj.present.wish": {
+    "rule_short": "Use the subj present wish form in the grammatical context shown by the English sentence."
+  },
+  "subj.present_perfect": {
+    "rule_short": "Use the subj present perfect form in the grammatical context shown by the English sentence."
+  },
+  "subj.quiza": {
+    "rule_short": "Use the subj quiza form in the grammatical context shown by the English sentence."
+  },
+  "subj.sequence": {
+    "rule_short": "Use the subj sequence form in the grammatical context shown by the English sentence."
+  },
+  "subject.pronoun": {
+    "rule_short": "Spanish subject pronouns are often omitted when the verb ending makes the subject clear."
+  },
+  "superlatives": {
+    "rule_short": "Use the superlatives form in the grammatical context shown by the English sentence."
+  },
+  "syntax.multiclause": {
+    "rule_short": "Use the syntax multiclause form in the grammatical context shown by the English sentence."
+  },
+  "syntax.sentence_combining": {
+    "rule_short": "Use the syntax sentence combining form in the grammatical context shown by the English sentence."
+  },
+  "tener.present": {
+    "rule_short": "Present-tense tener means “to have” and changes irregularly: tengo, tienes, tiene, tenemos, and tienen."
+  },
+  "tener.que": {
+    "rule_short": "Use tener que followed by an infinitive to express an obligation."
+  },
+  "time.date": {
+    "rule_short": "Tell clock time with es la una or son las plus the hour; use en with months and el with weekdays."
+  },
+  "topicalization": {
+    "rule_short": "Use the topicalization form in the grammatical context shown by the English sentence."
+  },
+  "usted.ustedes": {
+    "rule_short": "Use the usted ustedes form in the grammatical context shown by the English sentence."
+  },
+  "variation.regional": {
+    "rule_short": "Use the variation regional form in the grammatical context shown by the English sentence."
+  },
+  "word_order.stylistic": {
+    "rule_short": "Use the word order stylistic form in the grammatical context shown by the English sentence."
+  }
+}

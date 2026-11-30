@@ -1,0 +1,10 @@
+{
+  "ser.present.characteristic|word_choice": "Use **ser** for a characteristic and **estar** for a temporary state or location.",
+  "ser.present.identity|word_choice": "Use present-tense **ser** to identify a person or say what someone is.",
+  "estar.state|word_choice": "Use **estar** for a temporary state or condition.",
+  "estar.location|word_choice": "Use **estar** to say where a person or thing is located.",
+  "adj.agreement.gender|gender_or_article": "The adjective must agree with the noun in grammatical gender.",
+  "adj.agreement.number|gender_or_article": "The adjective must agree with the noun in number.",
+  "article.gender|gender_or_article": "Choose the article that matches the noun's grammatical gender.",
+  "noun.plural|person_or_number": "Use the plural form when the noun refers to more than one item."
+}

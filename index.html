@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2ea">
+  <meta name="description" content="Spanish composition drills organized by CEFR level, built for calm, deliberate practice.">
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./app/styles.css">
+  <title>Español por Composición</title>
+</head>
+<body>
+  <header class="site-head">
+    <a class="wordmark" href="#home" aria-label="Español por Composición home"><span class="mark" aria-hidden="true">á</span><span>Español por<br>Composición</span></a>
+    <div class="head-actions"><span class="variety">Variety: Latin American</span><button class="quiet-button" id="settings-open" type="button">Settings</button></div>
+  </header>
+  <main id="app" tabindex="-1" aria-live="polite"></main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./app/main.js"></script>
+  <script>
+    if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+      window.addEventListener('load', () => navigator.serviceWorker.register('./service-worker.js').catch(() => {}));
+    }
+  </script>
+</body>
+</html>

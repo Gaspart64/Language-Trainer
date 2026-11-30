@@ -1,0 +1,12 @@
+# Verification summary
+
+Total curriculum units outlined: 44
+Total sentences present: 80
+Unique IDs: 80/80
+Content schema/gate issues found: 0
+
+## Counts by unit
+
+- A1.1 (A1): 40 sentences; quota 40; populated
+- A1.2 (A1): 40 sentences; quota 40; populated
+- A1.3 (A1): 0 sentences; quota 40; not populated
