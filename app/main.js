@@ -2,6 +2,7 @@ import { check } from './checker.js';
 import { normalizeCurriculum } from './content.js';
 import { loadState, saveState, completionRate, isUnitUnlocked, recordCompletion, recordError, recordCleanQueueSuccess, exportState, importState } from './state.js';
 import { buildWordHints, buildExplanationRows } from './learning-aids.js';
+import { escapeHtml, inlineMarkup, diffHtml, ruleLineHtml } from './render.js';
 
 const app = document.querySelector('#app');
 const toast = document.querySelector('#toast');
@@ -16,7 +17,7 @@ let answerState = null;
 let placementMode = false;
 
 const save = () => saveState(state);
-const safe = (text) => String(text ?? '').replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+const safe = escapeHtml;
 const showToast = (message) => { toast.textContent = message; toast.classList.add('visible'); setTimeout(() => toast.classList.remove('visible'), 2600); };
 const unitMeta = (unitId) => curriculum.find((u) => u.id === unitId);
 
@@ -151,8 +152,10 @@ function chooseNext() {
   answerState = null;
   const queueItem = state.queue.find((item) => item.dueAt <= Date.now() && state.seenOrder.length >= (item.afterCount || 0));
   if (queueItem) {
-    const pool = sentences.filter((item) => item.id !== queueItem.sentenceId && item.concept === queueItem.concept && item.id !== state.seenOrder.at(-1));
-    current = pool.length ? pool[0] : null;
+    // Repete variants respect the review-visibility settings and prefer a sentence not seen recently.
+    const visibleIds = new Set(visibleSentences().map((item) => item.id));
+    const pool = sentences.filter((item) => visibleIds.has(item.id) && item.id !== queueItem.sentenceId && item.concept === queueItem.concept && item.id !== state.seenOrder.at(-1));
+    current = pool.find((item) => !state.seenOrder.slice(-10).includes(item.id)) || pool[0] || null;
     if (current) { renderDrill(); return; }
   }
   if (!active || active.index >= active.list.length) {
@@ -246,16 +249,12 @@ function submitAnswer(answer) {
 }
 
 function feedbackHtml({ answer, result, shown }) {
-  if (result.tooFar && !result.correct) return `<p class="compare-label">Compare with:</p><p class="compare-answer">${safe(result.comparison)}</p>${ruleHtml(result)}${softHtml(result)}${explanationHtml(result)}`;
-  const diff = result.diffTokens.map((part) => {
-    if (part.type === 'equal') return `<span>${safe(part.typed)}</span>`;
-    if (part.type === 'accent') return `<span class="accent-soft" title="Accent difference">${safe(part.typed)}</span>`;
-    if (part.type === 'substitution') return `<span class="wrong-word"><s>${safe(part.typed)}</s></span> <span class="right-word">${safe(part.expected)}</span>`;
-    if (part.type === 'insertion') return `<span class="wrong-word"><s>${safe(part.typed)}</s></span>`;
-    return `<span class="right-word">${safe(part.expected)}</span>`;
-  }).join(' ');
+  // When the answer is too far from any accepted answer there is no reliable word-by-word diff, so show the
+  // full answer; the explanation list below already carries the main rule, so no separate rule line is added.
+  if (result.tooFar && !result.correct) return `<p class="compare-label">Compare with:</p><p class="compare-answer">${safe(result.comparison)}</p>${softHtml(result)}${explanationHtml(result)}`;
+  const diff = diffHtml(result.diffTokens);
   if (result.correct) return `<p class="correct-line">Correct.${result.softIssues.length ? ` <span class="soft-note">${result.softIssues.map((issue) => safe(issue.message)).join(' ')}</span>` : ''}</p>${softHtml(result)}${explanationHtml(result)}`;
-  return `<p class="diff-line">${diff}</p>${ruleHtml(result)}${shown ? `<p class="compare-label">Answer:</p><p class="compare-answer">${safe(result.comparison)}</p>` : ''}${softHtml(result)}${explanationHtml(result)}<button class="text-link more-link" id="more-rule">More</button><div class="more-rule" hidden>${safe(current.rule_short || concepts[result.concept]?.rule_short || 'Review this form and try it in a new sentence.')}</div>`;
+  return `<p class="diff-line">${diff}</p>${ruleHtml(result)}${shown ? `<p class="compare-label">Answer:</p><p class="compare-answer">${safe(result.comparison)}</p>` : ''}${softHtml(result)}${explanationHtml(result)}<button class="text-link more-link" id="more-rule">More</button><div class="more-rule" hidden>${inlineMarkup(current.rule_short || concepts[result.concept]?.rule_short || 'Review this form and try it in a new sentence.')}</div>`;
 }
 
 function hintsHtml(sentence) {
@@ -276,12 +275,12 @@ function explanationHtml(result) {
         : !row.from && row.to ? `<em>add</em> ${right}`
           : `${wrong} <em>remove</em>`
       : safe(row.change);
-    return `<li><strong class="explain-change">${change}</strong><p>${safe(row.text)}</p></li>`;
+    return `<li><strong class="explain-change">${change}</strong><p>${inlineMarkup(row.text)}</p></li>`;
   }).join('');
   return `<details class="explanation-disclosure" ${result.correct ? '' : 'open'}><summary>${result.correct ? 'Explain the sentence' : 'Explain each correction'}</summary><ol>${items}</ol></details>`;
 }
 
-function ruleHtml(result) { return result.rule ? `<p class="rule-line"><span>${safe(result.diffTokens.find((p) => p.type === 'substitution')?.typed || '')} ] ${safe(result.diffTokens.find((p) => p.type === 'substitution')?.expected || '')}:</span> ${safe(result.rule)}</p>` : ''; }
+function ruleHtml(result) { return ruleLineHtml(result); }
 function softHtml(result) { return result.softIssues.length ? `<p class="soft-note">${result.softIssues.map((item) => safe(item.message)).join(' ')}</p>` : ''; }
 
 function download(name, content, type) {

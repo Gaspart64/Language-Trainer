@@ -10,7 +10,7 @@ Serve the project root over HTTP (service workers do not run from `file://`):
 python3 -m http.server 3000
 ```
 
-Open `http://localhost:3000`. Run the app tests with `node --test tests/*.test.js`; create the static output with `python3 tools/build.py` (output: `dist/`). The PWA shell and JSON data are cached by a versioned service worker. To publish a content update, increment `CACHE` in `service-worker.js`.
+Open `http://localhost:3000`. Run the app tests with `node --test tests/*.test.js`; create the static output with `python3 tools/build.py` (output: `dist/`). The service worker is network-first, so a new deploy shows up on the next online visit with no version bump (bump `CACHE` only to purge old caches after deleting files). Run `python3 tools/annotation_tools.py check` after editing sentences; `verify_content.py` runs it too.
 
 ## Current content status
 

@@ -87,8 +87,8 @@ function punctuationIssues(answer, accepted) {
 function categorizeError(diffTokens) {
   const first = diffTokens.find((item) => item.type !== 'equal' && item.type !== 'accent');
   if (!first) return null;
-  if (first.type === 'insertion') return 'extra_word';
-  if (first.type === 'deletion') return 'missing_word';
+  if (first.type === 'insertion') return 'missing_word'; // expected word absent from the typed answer
+  if (first.type === 'deletion') return 'extra_word'; // typed answer contains a word that is not expected
   const wrong = exactKey(first.typed);
   const right = exactKey(first.expected);
   if (['el', 'la', 'los', 'las', 'un', 'una', 'unos', 'unas'].includes(wrong) || ['el', 'la', 'los', 'las', 'un', 'una', 'unos', 'unas'].includes(right)) return 'gender_or_article';
