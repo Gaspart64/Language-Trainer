@@ -22,8 +22,27 @@ const save = () => saveState(state);
 const safe = escapeHtml;
 const showToast = (message) => { toast.textContent = message; toast.classList.add('visible'); setTimeout(() => toast.classList.remove('visible'), 2600); };
 const unitMeta = (unitId) => curriculum.find((u) => u.id === unitId);
+const moonThemeIcon = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M11.8 10.9A5.6 5.6 0 0 1 5.1 4.2a5.7 5.7 0 1 0 6.7 6.7Z"/></svg>';
+const sunThemeIcon = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="8" cy="8" r="3.1"/><path d="M8 1.2v1.9M8 12.9v1.9M1.2 8h1.9M12.9 8h1.9M3.2 3.2l1.35 1.35M11.45 11.45l1.35 1.35M3.2 12.8l1.35-1.35M11.45 4.55l1.35-1.35" stroke-linecap="round"/></svg>';
+
+function applyTheme(theme, persist = true) {
+  state.settings.theme = theme === 'night' ? 'night' : 'day';
+  const isNight = state.settings.theme === 'night';
+  document.documentElement.dataset.theme = state.settings.theme;
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', isNight ? '#17140f' : '#f5f2ea');
+  const button = document.querySelector('#theme');
+  if (button) {
+    const label = `Switch to ${isNight ? 'day' : 'night'} colours`;
+    button.innerHTML = isNight ? sunThemeIcon : moonThemeIcon;
+    button.setAttribute('aria-label', label);
+    button.title = label;
+  }
+  if (persist) save();
+}
 
 async function boot() {
+  applyTheme(state.settings.theme, false);
+  document.querySelector('#theme')?.addEventListener('click', () => applyTheme(state.settings.theme === 'night' ? 'day' : 'night'));
   try {
     const [curriculumData, sentenceData, conceptData, errorRuleData] = await Promise.all([
       fetch('./data/curriculum.json').then((r) => r.json()),
@@ -56,7 +75,6 @@ function renderHome() {
   active = null;
   placementMode = false;
   explanationOpen = false;
-  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', '#f5f2ea');
   const levels = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
   const cards = levels.map((level) => {
     const units = curriculum.filter((unit) => unit.level === level);
@@ -118,14 +136,14 @@ function renderSettings() {
   size.addEventListener('change', () => { state.settings.fontSize = Number(size.value); document.documentElement.style.setProperty('--prompt-scale', state.settings.fontSize); save(); });
   document.querySelector('#export-progress').addEventListener('click', () => download('esdrills-progress.json', exportState(state), 'application/json'));
   document.querySelector('#import-progress').addEventListener('change', async (event) => {
-    try { state = importState(await event.target.files[0].text()); save(); showToast('Progress imported.'); renderHome(); } catch (e) { showToast(e.message); }
+    try { state = importState(await event.target.files[0].text()); applyTheme(state.settings.theme, false); save(); showToast('Progress imported.'); renderHome(); } catch (e) { showToast(e.message); }
   });
   document.querySelector('#export-proposals').addEventListener('click', () => exportRows('valid-answers.csv', ['sentence_id', 'answer', 'created_at'], state.validProposals.map((x) => [x.sentenceId, x.answer, x.createdAt])));
   document.querySelector('#export-reports').addEventListener('click', () => exportRows('problem-reports.csv', ['sentence_id', 'note', 'created_at'], state.problemReports.map((x) => [x.sentenceId, x.note, x.createdAt])));
   document.querySelector('#import-review').addEventListener('change', importReviewFile);
   document.querySelector('#reset-progress').addEventListener('click', () => {
     if (confirm('Reset all local progress, settings, queues, and tutor notes?')) {
-      localStorage.removeItem('esdrills-progress-v1'); state = loadState(); renderHome();
+      localStorage.removeItem('esdrills-progress-v1'); state = loadState(); applyTheme(state.settings.theme, false); renderHome();
     }
   });
 }
@@ -199,7 +217,6 @@ function renderDrill() {
       <div class="drill-actions"><button class="text-link" id="show-answer">Show answer</button><button class="text-link" id="report-problem">Report a problem</button>${answerState ? '<button class="text-link" id="explain-answer" type="button">Explain</button>' : ''}${answerState && !answerState.result.correct ? '<button class="text-link" id="valid-answer">My answer is also valid</button>' : ''}<button class="primary-button next-button" id="next" ${answerState ? '' : 'hidden'}>${placementMode ? 'Next placement item' : 'Next'} →</button></div>
       </article><div class="drill-foot"><span>${placementMode ? `Placement ${active.index} / ${active.list.length}` : `${safe(current.level)} · ${safe(current.unit)}`}</span><span>${sentences.filter((s) => s.unit === current.unit).length} sentences in unit</span></div>
   </section>${explanationOpen && answerState ? explanationScreenHtml(answerState) : ''}`;
-  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', explanationOpen ? '#171612' : '#f5f2ea');
   const input = document.querySelector('#answer-input');
   document.querySelector('#drill-home').addEventListener('click', renderHome);
   document.querySelector('#answer-form').addEventListener('submit', (event) => { event.preventDefault(); if (!answerState) submitAnswer(input.value); else chooseNext(); });

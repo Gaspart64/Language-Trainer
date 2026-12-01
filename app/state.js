@@ -4,7 +4,7 @@ export function initialState() {
   return {
     completed: {},
     queue: [],
-    settings: { unlockAll: false, showUnreviewed: true, approvedOnly: false, strictAccents: false, fontSize: 1 },
+    settings: { unlockAll: false, showUnreviewed: true, approvedOnly: false, strictAccents: false, fontSize: 1, theme: 'day' },
     validProposals: [],
     problemReports: [],
     seenOrder: [],
