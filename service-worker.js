@@ -4,7 +4,7 @@
 const CACHE = 'esdrills-v5';
 const CORE = [
   './', './index.html', './manifest.webmanifest', './service-worker.js',
-  './app/main.js', './app/checker.js', './app/content.js', './app/state.js', './app/learning-aids.js', './app/render.js', './app/styles.css',
+  './app/main.js', './app/checker.js', './app/content.js', './app/state.js', './app/learning-aids.js', './app/render.js', './app/explanation-view.js', './app/styles.css',
   './icons/icon.svg',
   './data/curriculum.json', './data/concepts.json', './data/sentences.json', './data/error_rules.json',
 ];

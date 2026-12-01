@@ -3,6 +3,7 @@ import { normalizeCurriculum } from './content.js';
 import { loadState, saveState, completionRate, isUnitUnlocked, recordCompletion, recordError, recordCleanQueueSuccess, exportState, importState } from './state.js';
 import { buildWordHints, buildExplanationRows } from './learning-aids.js';
 import { escapeHtml, inlineMarkup, diffHtml, ruleLineHtml } from './render.js';
+import { correctedAnswerHtml } from './explanation-view.js';
 
 const app = document.querySelector('#app');
 const toast = document.querySelector('#toast');
@@ -15,6 +16,7 @@ let active = null;
 let current = null;
 let answerState = null;
 let placementMode = false;
+let explanationOpen = false;
 
 const save = () => saveState(state);
 const safe = escapeHtml;
@@ -53,6 +55,8 @@ function visibleSentences(unitId = null) {
 function renderHome() {
   active = null;
   placementMode = false;
+  explanationOpen = false;
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', '#f5f2ea');
   const levels = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
   const cards = levels.map((level) => {
     const units = curriculum.filter((unit) => unit.level === level);
@@ -150,6 +154,7 @@ function startPlacement() {
 
 function chooseNext() {
   answerState = null;
+  explanationOpen = false;
   const queueItem = state.queue.find((item) => item.dueAt <= Date.now() && state.seenOrder.length >= (item.afterCount || 0));
   if (queueItem) {
     // Repete variants respect the review-visibility settings and prefer a sentence not seen recently.
@@ -191,9 +196,10 @@ function renderDrill() {
       <form id="answer-form" class="answer-form" autocomplete="off"><label class="sr-only" for="answer-input">Spanish translation</label><input id="answer-input" name="answer" class="answer-input" autocapitalize="sentences" spellcheck="false" aria-describedby="feedback" ${answerState ? 'disabled' : ''}><button class="enter-button ${answerState && !answerState.result.correct ? 'wrong' : ''}" type="submit" aria-label="Submit answer">↵</button></form>
       <div class="accent-bar" aria-label="Spanish characters">${['á','é','í','ó','ú','ü','ñ','¿','¡'].map((char) => `<button type="button" data-char="${char}" aria-label="Insert ${char}">${char}</button>`).join('')}</div>
       <div id="feedback" class="feedback" aria-live="polite">${answerState ? feedbackHtml(answerState) : ''}</div>
-      <div class="drill-actions"><button class="text-link" id="show-answer">Show answer</button><button class="text-link" id="report-problem">Report a problem</button>${answerState && !answerState.result.correct ? '<button class="text-link" id="valid-answer">My answer is also valid</button>' : ''}<button class="primary-button next-button" id="next" ${answerState ? '' : 'hidden'}>${placementMode ? 'Next placement item' : 'Next'} →</button></div>
-    </article><div class="drill-foot"><span>${placementMode ? `Placement ${active.index} / ${active.list.length}` : `${safe(current.level)} · ${safe(current.unit)}`}</span><span>${sentences.filter((s) => s.unit === current.unit).length} sentences in unit</span></div>
-  </section>`;
+      <div class="drill-actions"><button class="text-link" id="show-answer">Show answer</button><button class="text-link" id="report-problem">Report a problem</button>${answerState ? '<button class="text-link" id="explain-answer" type="button">Explain</button>' : ''}${answerState && !answerState.result.correct ? '<button class="text-link" id="valid-answer">My answer is also valid</button>' : ''}<button class="primary-button next-button" id="next" ${answerState ? '' : 'hidden'}>${placementMode ? 'Next placement item' : 'Next'} →</button></div>
+      </article><div class="drill-foot"><span>${placementMode ? `Placement ${active.index} / ${active.list.length}` : `${safe(current.level)} · ${safe(current.unit)}`}</span><span>${sentences.filter((s) => s.unit === current.unit).length} sentences in unit</span></div>
+  </section>${explanationOpen && answerState ? explanationScreenHtml(answerState) : ''}`;
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', explanationOpen ? '#171612' : '#f5f2ea');
   const input = document.querySelector('#answer-input');
   document.querySelector('#drill-home').addEventListener('click', renderHome);
   document.querySelector('#answer-form').addEventListener('submit', (event) => { event.preventDefault(); if (!answerState) submitAnswer(input.value); else chooseNext(); });
@@ -202,6 +208,18 @@ function renderDrill() {
     detail.hidden = !detail.hidden;
   });
   document.querySelector('#next').addEventListener('click', chooseNext);
+  document.querySelector('#explain-answer')?.addEventListener('click', () => {
+    explanationOpen = true;
+    renderDrill();
+    document.querySelector('#close-explanation')?.focus();
+  });
+  document.querySelector('#close-explanation')?.addEventListener('click', () => {
+    explanationOpen = false;
+    renderDrill();
+    document.querySelector('#explain-answer')?.focus();
+  });
+  document.querySelector('#explanation-next')?.addEventListener('click', chooseNext);
+  document.querySelector('#explanation-flag')?.addEventListener('click', reportProblem);
   document.querySelector('#show-answer').addEventListener('click', () => {
     if (!answerState) {
       const result = check('', current, { concepts, errorRules, strictAccents: state.settings.strictAccents });
@@ -210,8 +228,7 @@ function renderDrill() {
     }
   });
   document.querySelector('#report-problem').addEventListener('click', () => {
-    const note = prompt('What seems wrong with this sentence?');
-    if (note?.trim()) { state.problemReports.push({ sentenceId: current.id, note: note.trim(), createdAt: new Date().toISOString() }); save(); showToast('Problem report saved locally.'); }
+    reportProblem();
   });
   document.querySelector('#valid-answer')?.addEventListener('click', () => {
     state.validProposals.push({ sentenceId: current.id, answer: answerState.answer, createdAt: new Date().toISOString() }); save(); showToast('Proposal saved for your tutor.');
@@ -249,12 +266,11 @@ function submitAnswer(answer) {
 }
 
 function feedbackHtml({ answer, result, shown }) {
-  // When the answer is too far from any accepted answer there is no reliable word-by-word diff, so show the
-  // full answer; the explanation list below already carries the main rule, so no separate rule line is added.
-  if (result.tooFar && !result.correct) return `<p class="compare-label">Compare with:</p><p class="compare-answer">${safe(result.comparison)}</p>${softHtml(result)}${explanationHtml(result)}`;
+  // When the answer is too far from any accepted answer there is no reliable word-by-word diff, so show the full answer.
+  if (result.tooFar && !result.correct) return `<p class="compare-label">Compare with:</p><p class="compare-answer">${safe(result.comparison)}</p>${softHtml(result)}`;
   const diff = diffHtml(result.diffTokens);
-  if (result.correct) return `<p class="correct-line">Correct.${result.softIssues.length ? ` <span class="soft-note">${result.softIssues.map((issue) => safe(issue.message)).join(' ')}</span>` : ''}</p>${softHtml(result)}${explanationHtml(result)}`;
-  return `<p class="diff-line">${diff}</p>${ruleHtml(result)}${shown ? `<p class="compare-label">Answer:</p><p class="compare-answer">${safe(result.comparison)}</p>` : ''}${softHtml(result)}${explanationHtml(result)}<button class="text-link more-link" id="more-rule">More</button><div class="more-rule" hidden>${inlineMarkup(current.rule_short || concepts[result.concept]?.rule_short || 'Review this form and try it in a new sentence.')}</div>`;
+  if (result.correct) return `<p class="correct-line">Correct.${result.softIssues.length ? ` <span class="soft-note">${result.softIssues.map((issue) => safe(issue.message)).join(' ')}</span>` : ''}</p>${softHtml(result)}`;
+  return `<p class="diff-line">${diff}</p>${ruleHtml(result)}${shown ? `<p class="compare-label">Answer:</p><p class="compare-answer">${safe(result.comparison)}</p>` : ''}${softHtml(result)}<button class="text-link more-link" id="more-rule">More</button><div class="more-rule" hidden>${inlineMarkup(current.rule_short || concepts[result.concept]?.rule_short || 'Review this form and try it in a new sentence.')}</div>`;
 }
 
 function hintsHtml(sentence) {
@@ -263,10 +279,13 @@ function hintsHtml(sentence) {
   return `<details class="hint-disclosure"><summary>Hints</summary><p class="disclosure-note">Clues show English meanings and Spanish words or lemmas; choose the forms and word order yourself.</p>${rows ? `<ol class="word-hints">${rows}</ol>` : '<p class="disclosure-note">Word clues are not available for this sentence yet.</p>'}</details>`;
 }
 
-function explanationHtml(result) {
+function explanationScreenHtml({ result }) {
   const rows = buildExplanationRows(current, result, concepts, errorRules, curriculum);
-  if (!rows.length) return '';
-  const items = rows.map((row) => {
+  const fallback = result.correct
+    ? { kind: 'note', change: 'Accepted translation', text: 'Your response matches an accepted Spanish translation; there are no corrections to review.' }
+    : { kind: 'note', change: 'Review answer', text: 'The checker could not identify a specific correction for this response.' };
+  const displayedRows = rows.length ? rows : [fallback];
+  const items = displayedRows.map((row) => {
     const wrong = row.from ? `<span class="explain-wrong"><s>${safe(row.from)}</s></span>` : '';
     const right = row.to ? `<span class="explain-right">${safe(row.to)}</span>` : '';
     const arrow = ' <span class="explain-arrow" aria-hidden="true">→</span> ';
@@ -277,7 +296,20 @@ function explanationHtml(result) {
       : safe(row.change);
     return `<li><strong class="explain-change">${change}</strong><p>${inlineMarkup(row.text)}</p></li>`;
   }).join('');
-  return `<details class="explanation-disclosure" ${result.correct ? '' : 'open'}><summary>${result.correct ? 'Explain the sentence' : 'Explain each correction'}</summary><ol>${items}</ol></details>`;
+  const meta = unitMeta(current.unit);
+  const unitTitle = meta?.title || `Unit ${current.unit}`;
+  const progress = active ? `${Math.min(active.index, active.list.length)} / ${active.list.length}` : '';
+  const compareLabel = result.tooFar ? '<p class="explanation-compare-label">Model answer</p>' : '';
+  return `<section class="explanation-overlay" role="dialog" aria-modal="true" aria-labelledby="explanation-title">
+    <div class="explanation-topbar"><button class="explanation-close" id="close-explanation" type="button" aria-label="Close explanation">×</button><span class="explanation-chapter">${safe(unitTitle).toLocaleUpperCase('en')}</span><span class="explanation-progress">${safe(progress)}</span></div>
+    <div class="explanation-content"><h2 class="sr-only" id="explanation-title">Answer explanation</h2><p class="explanation-source">Español por Composición · ${safe(current.level)} · Unit ${safe(current.unit)}</p><p class="explanation-prompt">${safe(current.en)}</p>${compareLabel}<p class="explanation-answer" lang="es">${correctedAnswerHtml(result, answerState?.answer || '')}</p><ol class="explanation-rows">${items}</ol></div>
+    <div class="explanation-footer"><button class="explanation-flag" id="explanation-flag" type="button">Flag question</button><button class="explanation-next" id="explanation-next" type="button">Next <span aria-hidden="true">↵</span></button></div>
+  </section>`;
+}
+
+function reportProblem() {
+  const note = prompt('What seems wrong with this sentence?');
+  if (note?.trim()) { state.problemReports.push({ sentenceId: current.id, note: note.trim(), createdAt: new Date().toISOString() }); save(); showToast('Problem report saved locally.'); }
 }
 
 function ruleHtml(result) { return ruleLineHtml(result); }
@@ -326,6 +358,19 @@ async function importReviewFile(event) {
 }
 
 document.addEventListener('keydown', (event) => {
+  if (explanationOpen && event.key === 'Tab') {
+    const controls = [...document.querySelectorAll('.explanation-overlay button:not([disabled])')];
+    const first = controls[0];
+    const last = controls.at(-1);
+    if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last?.focus(); }
+    else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first?.focus(); }
+  }
+  if (event.key === 'Escape' && explanationOpen) {
+    explanationOpen = false;
+    renderDrill();
+    document.querySelector('#explain-answer')?.focus();
+    return;
+  }
   if (event.key === 'Escape' && active) renderHome();
   if (event.key === 'Enter' && answerState && active && !event.target.closest('button')) {
     event.preventDefault();
