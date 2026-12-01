@@ -31,7 +31,7 @@
 - [ ] `tools/apply_review.py` plus in-app reviewer import: APPROVE → `human_approved`; FIX → apply correction and rerun pipeline, flag if it fails; REJECT → remove and backfill quota; log decisions to `reports/review_log.csv`. Only the import step can set `human_approved`. Ship with no human-approved items; show machine/human status and approval percentages per unit/level; offer approved-only mode.
 
 ## Offline delivery, tests, and repository
-- [ ] Service worker caches app assets/data using a versioned cache; local progress persists offline. Include a correct web app manifest and `public/manus-routes.json`.
+- [ ] Service worker caches app assets/data using a versioned cache; local progress persists offline. Include a correct web app manifest. (Manus route file removed: not needed for static hosting.)
 - [ ] Save green test output to `reports/`. Verify every accepted translation, ≥80 checker cases, and vocabulary/concept gate. Create `reports/verification_summary.md` with passed/rejected/disputed counts per unit and level and explicit automated-check boundaries.
 - [ ] Deliver `README.md`, `CREDITS.md`, `index.html`, `app/`, `data/`, `tools/`, `review/`, `reports/`, `tests/`, and a downloadable full-repository ZIP. Give the public URL only if publication succeeds and is public; otherwise state the exact visibility step or blocker.
 - [ ] Final handoff lists what was automatically verified and what was not, uncertain content/rules, quota shortfalls and why, and the exact next human-review step.

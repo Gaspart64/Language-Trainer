@@ -1,7 +1,10 @@
-const CACHE = 'esdrills-v4';
+// Network-first: while online, every visit fetches the newest files (and refreshes the cache), so a new deploy
+// shows up without anyone bumping a version number. When offline, the cached copies are used.
+// Bump CACHE only to force old caches to be deleted (e.g. after removing files).
+const CACHE = 'esdrills-v5';
 const CORE = [
   './', './index.html', './manifest.webmanifest', './service-worker.js',
-  './app/main.js', './app/checker.js', './app/content.js', './app/state.js', './app/learning-aids.js', './app/styles.css',
+  './app/main.js', './app/checker.js', './app/content.js', './app/state.js', './app/learning-aids.js', './app/render.js', './app/styles.css',
   './icons/icon.svg',
   './data/curriculum.json', './data/concepts.json', './data/sentences.json', './data/error_rules.json',
 ];
@@ -12,12 +15,21 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((key) => key !== CACHE).map((key) => caches.delete(key)))).then(() => self.clients.claim()));
 });
 self.addEventListener('fetch', (event) => {
-  if (event.request.method !== 'GET' || new URL(event.request.url).origin !== self.location.origin) return;
-  event.respondWith(caches.match(event.request).then((cached) => cached || fetch(event.request).then((response) => {
-    if (response.ok) {
-      const copy = response.clone();
-      caches.open(CACHE).then((cache) => cache.put(event.request, copy));
-    }
-    return response;
-  }).catch(() => caches.match('./index.html'))));
+  const request = event.request;
+  if (request.method !== 'GET' || new URL(request.url).origin !== self.location.origin) return;
+  event.respondWith(
+    fetch(request).then((response) => {
+      if (response.ok) {
+        const copy = response.clone();
+        caches.open(CACHE).then((cache) => cache.put(request, copy));
+      }
+      return response;
+    }).catch(() => caches.match(request).then((cached) => {
+      if (cached) return cached;
+      // Only page navigations may fall back to the app shell; a missing data/script file must stay an error
+      // instead of silently returning HTML.
+      if (request.mode === 'navigate') return caches.match('./index.html');
+      return Response.error();
+    })),
+  );
 });

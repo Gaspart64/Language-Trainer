@@ -17,7 +17,8 @@ def make_row(item):
     concept=item.get('concept') or ''
     status=item.get('review',{}).get('status','pending_machine_checks')
     checked=';'.join(item.get('review',{}).get('checks',[]))
-    return [item['id'],item.get('level',''),item.get('unit',''),item.get('en',''),item.get('hint',''),(item.get('es') or [''])[0],'; '.join((item.get('es') or [])[1:]),concept,item.get('rule_overrides',{}).get((item.get('tokens') or [{}])[0].get('form',''),item.get('rule_short') or concepts.get(concept,{}).get('rule_short','')),checked,'yes' if status=='disputed' else 'no','','','']
+    rule_text=lambda v: str(v).replace('**','')
+    return [item['id'],item.get('level',''),item.get('unit',''),item.get('en',''),item.get('hint',''),(item.get('es') or [''])[0],'; '.join((item.get('es') or [])[1:]),concept,rule_text(item.get('rule_overrides',{}).get((item.get('tokens') or [{}])[0].get('form',''),item.get('rule_short') or concepts.get(concept,{}).get('rule_short',''))),checked,'yes' if status=='disputed' else 'no','','','']
 
 rows=[make_row(item) for item in sentences]
 unit_order={u['id']:i for i,u in enumerate(curriculum['units'])}

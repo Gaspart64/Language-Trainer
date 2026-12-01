@@ -16,7 +16,7 @@ Curriculum structure follows the 44-unit outline in the user brief, using the In
 - `review/`: tutor instructions, full and priority CSV/XLSX review sheets.
 - `reports/`: verification summary, automated test output, rejected candidates, and review log.
 - `tests/`: unit tests for normalization, variants, accent handling, token diff, error categories, queue behavior, and shipped-data gates.
-- `public/`: app manifest, icons, service worker and `/manus-routes.json`.
+- `public/`: app manifest, icons and service worker.
 - `README.md`, `CREDITS.md`: run/build/add-unit/review instructions and source attribution.
 
 ## Design

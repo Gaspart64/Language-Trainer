@@ -20,8 +20,14 @@ function tokenGloss(token, curriculum) {
 
 export function buildWordHints(sentence, curriculum = []) {
   const glossary = glossaryFor(curriculum);
+  let previousMultiword = null;
   return (sentence?.tokens || []).flatMap((token) => {
     const lemma = normalize(token.lemma || token.form || '');
+    // A multiword lemma (e.g. "por qué") is attached to each of its words; show it once.
+    if (/\s/.test(lemma)) {
+      if (previousMultiword === lemma) return [];
+      previousMultiword = lemma;
+    } else previousMultiword = null;
     const form = normalize(token.form || '');
     let gloss = glossary.get(lemma) || glossary.get(form);
     if (!gloss) return [];

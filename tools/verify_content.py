@@ -65,6 +65,10 @@ for level in curr['levels']:
 lines+=['','## Checks not completed','']+['- '+x for x in external]+['','## Issues']
 lines += (['- '+x for x in found_issues] if found_issues else ['- None found in the local structural checks.'])
 lines += ['', 'Local structural checks are not evidence of correct, natural Spanish. Sentence review statuses remain as stored; this tool does not promote items to `machine_checked` or `human_approved`.']
+import importlib.util as _ilu
+_spec=_ilu.spec_from_file_location('annotation_tools', Path(__file__).with_name('annotation_tools.py')); _at=_ilu.module_from_spec(_spec); _spec.loader.exec_module(_at)
+for _sid,_form,_msg in _at.check(curr,sentences):
+    found_issues.append(f"{_sid}: annotation ({_form}) {_msg}")
 (REPORTS/'verification_summary.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
 with (REPORTS/'rejected.csv').open('w', newline='', encoding='utf-8') as handle:
     writer = csv.writer(handle)

@@ -4803,7 +4803,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -4838,9 +4838,9 @@
     "tokens": [
       {
         "form": "Estudias",
-        "lemma": "estudias",
-        "pos": "PROPN",
-        "feats": "",
+        "lemma": "estudiar",
+        "pos": "VERB",
+        "feats": "Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin",
         "concept": "present.ar.regular"
       },
       {
@@ -4890,7 +4890,7 @@
     "tokens": [
       {
         "form": "Ella",
-        "lemma": "él",
+        "lemma": "ella",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs",
         "concept": null
@@ -4913,7 +4913,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -4993,7 +4993,7 @@
     "tokens": [
       {
         "form": "Ellos",
-        "lemma": "él",
+        "lemma": "ellos",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Masc|Number=Plur|Person=3|PronType=Prs",
         "concept": null
@@ -5044,9 +5044,9 @@
     "tokens": [
       {
         "form": "Canto",
-        "lemma": "canto",
-        "pos": "PROPN",
-        "feats": "",
+        "lemma": "cantar",
+        "pos": "VERB",
+        "feats": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin",
         "concept": "present.ar.regular"
       },
       {
@@ -5060,7 +5060,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -5095,9 +5095,9 @@
     "tokens": [
       {
         "form": "Caminas",
-        "lemma": "caminas",
-        "pos": "PROPN",
-        "feats": "",
+        "lemma": "caminar",
+        "pos": "VERB",
+        "feats": "Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin",
         "concept": "present.ar.regular"
       },
       {
@@ -5111,7 +5111,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -5200,7 +5200,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -5236,7 +5236,7 @@
     "tokens": [
       {
         "form": "Ella",
-        "lemma": "él",
+        "lemma": "ella",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs",
         "concept": null
@@ -5252,7 +5252,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -5325,7 +5325,7 @@
     "tokens": [
       {
         "form": "Ellos",
-        "lemma": "él",
+        "lemma": "ellos",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Masc|Number=Plur|Person=3|PronType=Prs",
         "concept": null
@@ -5348,7 +5348,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -5392,7 +5392,7 @@
         "form": "un",
         "lemma": "uno",
         "pos": "DET",
-        "feats": "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -5408,10 +5408,10 @@
     "id": "A1.3-014",
     "level": "A1",
     "unit": "A1.3",
-    "en": "I use the telephone.",
+    "en": "I use the notebook.",
     "hint": "",
     "es": [
-      "Uso el teléfono."
+      "Uso el cuaderno."
     ],
     "concept": "present.ar.regular",
     "rule_overrides": {},
@@ -5422,26 +5422,26 @@
         "authoring_schema",
         "spacy_es_core_news_md_token_annotation"
       ],
-      "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+      "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed. Sentence replaced because the original used vocabulary or grammar from a later unit; not native-speaker verified."
     },
     "tokens": [
       {
         "form": "Uso",
-        "lemma": "uso",
-        "pos": "PROPN",
-        "feats": "",
+        "lemma": "usar",
+        "pos": "VERB",
+        "feats": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin",
         "concept": "present.ar.regular"
       },
       {
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
-        "form": "teléfono",
-        "lemma": "teléfono",
+        "form": "cuaderno",
+        "lemma": "cuaderno",
         "pos": "NOUN",
         "feats": "Gender=Masc|Number=Sing",
         "concept": null
@@ -5480,7 +5480,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -5496,11 +5496,11 @@
     "id": "A1.3-016",
     "level": "A1",
     "unit": "A1.3",
-    "en": "He calls his sister.",
+    "en": "He prepares the food.",
     "hint": "",
     "es": [
-      "Él llama a su hermana.",
-      "llama a su hermana."
+      "Él prepara la comida.",
+      "prepara la comida."
     ],
     "concept": "present.ar.regular",
     "rule_overrides": {},
@@ -5511,40 +5511,33 @@
         "authoring_schema",
         "spacy_es_core_news_md_token_annotation"
       ],
-      "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+      "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed. Sentence replaced because the original used vocabulary or grammar from a later unit; not native-speaker verified."
     },
     "tokens": [
       {
         "form": "Él",
         "lemma": "él",
         "pos": "PRON",
-        "feats": "Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs",
+        "feats": "Number=Sing",
         "concept": null
       },
       {
-        "form": "llama",
-        "lemma": "llamar",
+        "form": "prepara",
+        "lemma": "preparar",
         "pos": "VERB",
         "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin",
         "concept": "present.ar.regular"
       },
       {
-        "form": "a",
-        "lemma": "a",
-        "pos": "ADP",
-        "feats": "",
-        "concept": null
-      },
-      {
-        "form": "su",
-        "lemma": "su",
+        "form": "la",
+        "lemma": "el",
         "pos": "DET",
-        "feats": "Number=Sing|Person=3|Poss=Yes|PronType=Prs",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
-        "form": "hermana",
-        "lemma": "hermana",
+        "form": "comida",
+        "lemma": "comida",
         "pos": "NOUN",
         "feats": "Gender=Fem|Number=Sing",
         "concept": null
@@ -5575,7 +5568,7 @@
     "tokens": [
       {
         "form": "Ella",
-        "lemma": "él",
+        "lemma": "ella",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs",
         "concept": null
@@ -5591,7 +5584,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -5626,9 +5619,9 @@
     "tokens": [
       {
         "form": "Practico",
-        "lemma": "practico",
-        "pos": "ADJ",
-        "feats": "Gender=Masc|Number=Sing",
+        "lemma": "practicar",
+        "pos": "VERB",
+        "feats": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin",
         "concept": "present.ar.regular"
       },
       {
@@ -5647,7 +5640,7 @@
       },
       {
         "form": "María",
-        "lemma": "maría",
+        "lemma": "María",
         "pos": "PROPN",
         "feats": "",
         "concept": null
@@ -5686,7 +5679,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -5737,7 +5730,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -5773,7 +5766,7 @@
     "tokens": [
       {
         "form": "Ellos",
-        "lemma": "él",
+        "lemma": "ellos",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Masc|Number=Plur|Person=3|PronType=Prs",
         "concept": null
@@ -5796,7 +5789,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -5831,16 +5824,16 @@
     "tokens": [
       {
         "form": "Dibujo",
-        "lemma": "dibujo",
-        "pos": "PROPN",
-        "feats": "",
+        "lemma": "dibujar",
+        "pos": "VERB",
+        "feats": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin",
         "concept": "present.ar.regular"
       },
       {
         "form": "una",
         "lemma": "uno",
         "pos": "DET",
-        "feats": "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -5883,7 +5876,7 @@
     "tokens": [
       {
         "form": "Ella",
-        "lemma": "él",
+        "lemma": "ella",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs",
         "concept": null
@@ -5943,7 +5936,7 @@
         "form": "los",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Plur|PronType=Art",
+        "feats": "Gender=Masc|Number=Plur",
         "concept": null
       },
       {
@@ -5959,10 +5952,10 @@
     "id": "A1.3-025",
     "level": "A1",
     "unit": "A1.3",
-    "en": "I travel with my brother.",
+    "en": "I travel with María.",
     "hint": "",
     "es": [
-      "Viajo con mi hermano."
+      "Viajo con María."
     ],
     "concept": "present.ar.regular",
     "rule_overrides": {},
@@ -5973,7 +5966,7 @@
         "authoring_schema",
         "spacy_es_core_news_md_token_annotation"
       ],
-      "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+      "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed. Sentence replaced because the original used vocabulary or grammar from a later unit; not native-speaker verified."
     },
     "tokens": [
       {
@@ -5991,17 +5984,10 @@
         "concept": null
       },
       {
-        "form": "mi",
-        "lemma": "mi",
-        "pos": "DET",
-        "feats": "Number=Sing|Number[psor]=Sing|Person=1|Poss=Yes|PronType=Prs",
-        "concept": null
-      },
-      {
-        "form": "hermano",
-        "lemma": "hermano",
-        "pos": "NOUN",
-        "feats": "Gender=Masc|Number=Sing",
+        "form": "María",
+        "lemma": "María",
+        "pos": "PROPN",
+        "feats": "",
         "concept": null
       }
     ]
@@ -6074,7 +6060,7 @@
     "tokens": [
       {
         "form": "Ella",
-        "lemma": "él",
+        "lemma": "ella",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs",
         "concept": null
@@ -6132,9 +6118,9 @@
       },
       {
         "form": "cocinamos",
-        "lemma": "cocinamos",
+        "lemma": "cocinar",
         "pos": "VERB",
-        "feats": "Mood=Ind|Number=Plur|Person=1|Tense=Fut|VerbForm=Fin",
+        "feats": "Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin",
         "concept": "negation.no"
       },
       {
@@ -6192,7 +6178,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -6228,7 +6214,7 @@
     "tokens": [
       {
         "form": "Ellos",
-        "lemma": "él",
+        "lemma": "ellos",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Masc|Number=Plur|Person=3|PronType=Prs",
         "concept": null
@@ -6258,7 +6244,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -6314,9 +6300,9 @@
       },
       {
         "form": "canto",
-        "lemma": "canto",
-        "pos": "ADJ",
-        "feats": "Gender=Masc|Number=Sing",
+        "lemma": "cantar",
+        "pos": "VERB",
+        "feats": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin",
         "concept": null
       }
     ]
@@ -6344,9 +6330,9 @@
     "tokens": [
       {
         "form": "Estudio",
-        "lemma": "estudio",
-        "pos": "PROPN",
-        "feats": "",
+        "lemma": "estudiar",
+        "pos": "VERB",
+        "feats": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin",
         "concept": null
       },
       {
@@ -6395,9 +6381,9 @@
       },
       {
         "form": "descansas",
-        "lemma": "descansa",
-        "pos": "ADJ",
-        "feats": "Gender=Fem|Number=Plur",
+        "lemma": "descansar",
+        "pos": "VERB",
+        "feats": "Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin",
         "concept": null
       },
       {
@@ -6440,16 +6426,16 @@
     "tokens": [
       {
         "form": "Ella",
-        "lemma": "él",
+        "lemma": "ella",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs",
         "concept": null
       },
       {
         "form": "cocina",
-        "lemma": "cocina",
-        "pos": "PROPN",
-        "feats": "",
+        "lemma": "cocinar",
+        "pos": "VERB",
+        "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin",
         "concept": null
       },
       {
@@ -6514,7 +6500,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -6549,9 +6535,9 @@
     "tokens": [
       {
         "form": "Dibujan",
-        "lemma": "dibujan",
-        "pos": "PROPN",
-        "feats": "",
+        "lemma": "dibujar",
+        "pos": "VERB",
+        "feats": "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin",
         "concept": null
       },
       {
@@ -6601,9 +6587,9 @@
       },
       {
         "form": "ayudo",
-        "lemma": "ayudo",
+        "lemma": "ayudar",
         "pos": "VERB",
-        "feats": "Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin",
+        "feats": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin",
         "concept": "subject.pronoun"
       },
       {
@@ -6617,7 +6603,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -6660,9 +6646,9 @@
       },
       {
         "form": "conversas",
-        "lemma": "conversa",
-        "pos": "ADJ",
-        "feats": "Gender=Fem|Number=Plur",
+        "lemma": "conversar",
+        "pos": "VERB",
+        "feats": "Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin",
         "concept": null
       },
       {
@@ -6676,7 +6662,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -6726,7 +6712,7 @@
       },
       {
         "form": "ella",
-        "lemma": "él",
+        "lemma": "ella",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs",
         "concept": null
@@ -6764,16 +6750,16 @@
     "tokens": [
       {
         "form": "Nosotros",
-        "lemma": "yo",
+        "lemma": "nosotros",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Masc|Number=Plur|Person=1|PronType=Prs",
         "concept": null
       },
       {
         "form": "cocinamos",
-        "lemma": "cocinamos",
+        "lemma": "cocinar",
         "pos": "VERB",
-        "feats": "Mood=Ind|Number=Plur|Person=1|Tense=Fut|VerbForm=Fin",
+        "feats": "Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin",
         "concept": "subject.pronoun"
       },
       {
@@ -6785,7 +6771,7 @@
       },
       {
         "form": "ellos",
-        "lemma": "él",
+        "lemma": "ellos",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Masc|Number=Plur|Person=3|PronType=Prs",
         "concept": null
@@ -6822,9 +6808,9 @@
     "tokens": [
       {
         "form": "Como",
-        "lemma": "como",
-        "pos": "SCONJ",
-        "feats": "",
+        "lemma": "comer",
+        "pos": "VERB",
+        "feats": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin",
         "concept": "present.er_ir.regular"
       },
       {
@@ -6873,9 +6859,9 @@
     "tokens": [
       {
         "form": "Bebes",
-        "lemma": "bebes",
-        "pos": "PROPN",
-        "feats": "",
+        "lemma": "beber",
+        "pos": "VERB",
+        "feats": "Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin",
         "concept": "present.er_ir.regular"
       },
       {
@@ -6887,9 +6873,9 @@
       },
       {
         "form": "fría",
-        "lemma": "fría",
-        "pos": "NOUN",
-        "feats": "",
+        "lemma": "frío",
+        "pos": "ADJ",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       }
     ]
@@ -6918,7 +6904,7 @@
     "tokens": [
       {
         "form": "Ella",
-        "lemma": "él",
+        "lemma": "ella",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs",
         "concept": null
@@ -6934,7 +6920,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -6992,7 +6978,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -7008,11 +6994,11 @@
     "id": "A1.4-005",
     "level": "A1",
     "unit": "A1.4",
-    "en": "They sell fruit at the market.",
+    "en": "They sell fruit at the store.",
     "hint": "",
     "es": [
-      "Ellos venden fruta en el mercado.",
-      "venden fruta en el mercado."
+      "Ellos venden fruta en la tienda.",
+      "venden fruta en la tienda."
     ],
     "concept": "present.er_ir.regular",
     "rule_overrides": {},
@@ -7023,14 +7009,14 @@
         "authoring_schema",
         "spacy_es_core_news_md_token_annotation"
       ],
-      "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+      "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed. Sentence replaced because the original used vocabulary or grammar from a later unit; not native-speaker verified."
     },
     "tokens": [
       {
         "form": "Ellos",
-        "lemma": "él",
+        "lemma": "ellos",
         "pos": "PRON",
-        "feats": "Case=Acc,Nom|Gender=Masc|Number=Plur|Person=3|PronType=Prs",
+        "feats": "Number=Plur",
         "concept": null
       },
       {
@@ -7055,17 +7041,17 @@
         "concept": null
       },
       {
-        "form": "el",
+        "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
-        "form": "mercado",
-        "lemma": "mercado",
+        "form": "tienda",
+        "lemma": "tienda",
         "pos": "NOUN",
-        "feats": "Gender=Masc|Number=Sing",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       }
     ]
@@ -7074,11 +7060,11 @@
     "id": "A1.4-006",
     "level": "A1",
     "unit": "A1.4",
-    "en": "He runs in the park.",
+    "en": "He runs in the garden.",
     "hint": "",
     "es": [
-      "Él corre en el parque.",
-      "corre en el parque."
+      "Él corre en el jardín.",
+      "corre en el jardín."
     ],
     "concept": "present.er_ir.regular",
     "rule_overrides": {},
@@ -7089,14 +7075,14 @@
         "authoring_schema",
         "spacy_es_core_news_md_token_annotation"
       ],
-      "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+      "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed. Sentence replaced because the original used vocabulary or grammar from a later unit; not native-speaker verified."
     },
     "tokens": [
       {
         "form": "Él",
         "lemma": "él",
         "pos": "PRON",
-        "feats": "Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs",
+        "feats": "Number=Sing",
         "concept": null
       },
       {
@@ -7117,12 +7103,12 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
-        "form": "parque",
-        "lemma": "parque",
+        "form": "jardín",
+        "lemma": "jardín",
         "pos": "NOUN",
         "feats": "Gender=Masc|Number=Sing",
         "concept": null
@@ -7152,16 +7138,16 @@
     "tokens": [
       {
         "form": "Abro",
-        "lemma": "abro",
+        "lemma": "abrir",
         "pos": "VERB",
-        "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin",
+        "feats": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin",
         "concept": "present.er_ir.regular"
       },
       {
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -7196,9 +7182,9 @@
     "tokens": [
       {
         "form": "Vives",
-        "lemma": "vives",
-        "pos": "PROPN",
-        "feats": "",
+        "lemma": "vivir",
+        "pos": "VERB",
+        "feats": "Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin",
         "concept": "present.er_ir.regular"
       },
       {
@@ -7210,7 +7196,7 @@
       },
       {
         "form": "México",
-        "lemma": "méxico",
+        "lemma": "México",
         "pos": "PROPN",
         "feats": "",
         "concept": null
@@ -7241,7 +7227,7 @@
     "tokens": [
       {
         "form": "Ella",
-        "lemma": "él",
+        "lemma": "ella",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs",
         "concept": null
@@ -7257,7 +7243,7 @@
         "form": "una",
         "lemma": "uno",
         "pos": "DET",
-        "feats": "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -7330,7 +7316,7 @@
     "tokens": [
       {
         "form": "Ellos",
-        "lemma": "él",
+        "lemma": "ellos",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Masc|Number=Plur|Person=3|PronType=Prs",
         "concept": null
@@ -7346,7 +7332,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -7381,9 +7367,9 @@
     "tokens": [
       {
         "form": "Decido",
-        "lemma": "decido",
-        "pos": "ADJ",
-        "feats": "Gender=Masc|Number=Sing|VerbForm=Part",
+        "lemma": "decidir",
+        "pos": "VERB",
+        "feats": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin",
         "concept": "present.er_ir.regular"
       },
       {
@@ -7399,10 +7385,10 @@
     "id": "A1.4-013",
     "level": "A1",
     "unit": "A1.4",
-    "en": "You run in the park.",
+    "en": "You run in the garden.",
     "hint": "",
     "es": [
-      "Corres en el parque."
+      "Corres en el jardín."
     ],
     "concept": "present.er_ir.regular",
     "rule_overrides": {},
@@ -7413,14 +7399,14 @@
         "authoring_schema",
         "spacy_es_core_news_md_token_annotation"
       ],
-      "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed."
+      "notes": "Authored draft; not yet linguistically machine-checked or human-reviewed. Sentence replaced because the original used vocabulary or grammar from a later unit; not native-speaker verified."
     },
     "tokens": [
       {
         "form": "Corres",
-        "lemma": "corres",
-        "pos": "PROPN",
-        "feats": "",
+        "lemma": "correr",
+        "pos": "VERB",
+        "feats": "Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin",
         "concept": "present.er_ir.regular"
       },
       {
@@ -7434,12 +7420,12 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
-        "form": "parque",
-        "lemma": "parque",
+        "form": "jardín",
+        "lemma": "jardín",
         "pos": "NOUN",
         "feats": "Gender=Masc|Number=Sing",
         "concept": null
@@ -7470,7 +7456,7 @@
     "tokens": [
       {
         "form": "Ella",
-        "lemma": "él",
+        "lemma": "ella",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs",
         "concept": null
@@ -7493,7 +7479,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -7537,7 +7523,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -7572,9 +7558,9 @@
     "tokens": [
       {
         "form": "Comes",
-        "lemma": "comes",
-        "pos": "PROPN",
-        "feats": "",
+        "lemma": "comer",
+        "pos": "VERB",
+        "feats": "Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin",
         "concept": "question.yes_no"
       },
       {
@@ -7609,16 +7595,16 @@
     "tokens": [
       {
         "form": "Ana",
-        "lemma": "ana",
+        "lemma": "Ana",
         "pos": "PROPN",
         "feats": "",
         "concept": "question.yes_no"
       },
       {
         "form": "bebe",
-        "lemma": "bebe",
-        "pos": "PROPN",
-        "feats": "",
+        "lemma": "beber",
+        "pos": "VERB",
+        "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin",
         "concept": null
       },
       {
@@ -7653,7 +7639,7 @@
     "tokens": [
       {
         "form": "Ellos",
-        "lemma": "él",
+        "lemma": "ellos",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Masc|Number=Plur|Person=3|PronType=Prs",
         "concept": null
@@ -7727,7 +7713,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -7771,7 +7757,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -7836,7 +7822,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -7886,7 +7872,7 @@
       },
       {
         "form": "ella",
-        "lemma": "él",
+        "lemma": "ella",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs",
         "concept": null
@@ -7932,7 +7918,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -8018,7 +8004,7 @@
       },
       {
         "form": "ellos",
-        "lemma": "él",
+        "lemma": "ellos",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Masc|Number=Plur|Person=3|PronType=Prs",
         "concept": null
@@ -8055,16 +8041,16 @@
       },
       {
         "form": "bebes",
-        "lemma": "bebes",
+        "lemma": "beber",
         "pos": "VERB",
-        "feats": "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin",
+        "feats": "Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin",
         "concept": "question.words"
       },
       {
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -8099,9 +8085,9 @@
     "tokens": [
       {
         "form": "Cuánta",
-        "lemma": "cuánta",
+        "lemma": "cuánto",
         "pos": "DET",
-        "feats": "Gender=Fem|Number=Sing|Number[psor]=Plur|Person=1|Poss=Yes|PronType=Prs",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": "question.words"
       },
       {
@@ -8113,9 +8099,9 @@
       },
       {
         "form": "bebes",
-        "lemma": "bebes",
-        "pos": "PROPN",
-        "feats": "",
+        "lemma": "beber",
+        "pos": "VERB",
+        "feats": "Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin",
         "concept": null
       }
     ]
@@ -8144,14 +8130,14 @@
     "tokens": [
       {
         "form": "Por",
-        "lemma": "por",
+        "lemma": "por qué",
         "pos": "ADP",
         "feats": "",
         "concept": null
       },
       {
         "form": "qué",
-        "lemma": "qué",
+        "lemma": "por qué",
         "pos": "PRON",
         "feats": "Number=Sing|PronType=Int,Rel",
         "concept": null
@@ -8195,9 +8181,9 @@
     "tokens": [
       {
         "form": "Escribes",
-        "lemma": "escribes",
+        "lemma": "escribir",
         "pos": "VERB",
-        "feats": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin",
+        "feats": "Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin",
         "concept": "question.yes_no"
       },
       {
@@ -8239,7 +8225,7 @@
     "tokens": [
       {
         "form": "María",
-        "lemma": "maría",
+        "lemma": "María",
         "pos": "PROPN",
         "feats": "",
         "concept": null
@@ -8255,7 +8241,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -8292,7 +8278,7 @@
         "form": "Los",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Plur|PronType=Art",
+        "feats": "Gender=Masc|Number=Plur",
         "concept": null
       },
       {
@@ -8348,9 +8334,9 @@
       },
       {
         "form": "asiste",
-        "lemma": "asiste",
+        "lemma": "asistir",
         "pos": "VERB",
-        "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin",
+        "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin",
         "concept": "question.words"
       },
       {
@@ -8364,7 +8350,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -8406,9 +8392,9 @@
       },
       {
         "form": "escribes",
-        "lemma": "escribes",
+        "lemma": "escribir",
         "pos": "VERB",
-        "feats": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin",
+        "feats": "Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin",
         "concept": "question.words"
       },
       {
@@ -8422,7 +8408,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -8471,7 +8457,7 @@
       },
       {
         "form": "María",
-        "lemma": "maría",
+        "lemma": "María",
         "pos": "PROPN",
         "feats": "",
         "concept": null
@@ -8517,7 +8503,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -8559,16 +8545,16 @@
       },
       {
         "form": "describes",
-        "lemma": "describser",
+        "lemma": "describir",
         "pos": "VERB",
-        "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin",
+        "feats": "Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin",
         "concept": "question.words"
       },
       {
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -8605,7 +8591,7 @@
         "form": "El",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -8633,7 +8619,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -8668,9 +8654,9 @@
     "tokens": [
       {
         "form": "Bebes",
-        "lemma": "bebes",
-        "pos": "PROPN",
-        "feats": "",
+        "lemma": "beber",
+        "pos": "VERB",
+        "feats": "Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin",
         "concept": "question.yes_no"
       },
       {
@@ -8749,7 +8735,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -8784,14 +8770,14 @@
     "tokens": [
       {
         "form": "Por",
-        "lemma": "por",
+        "lemma": "por qué",
         "pos": "ADP",
         "feats": "",
         "concept": null
       },
       {
         "form": "qué",
-        "lemma": "qué",
+        "lemma": "por qué",
         "pos": "PRON",
         "feats": "Number=Sing|PronType=Int,Rel",
         "concept": null
@@ -8807,7 +8793,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -8851,7 +8837,7 @@
         "form": "un",
         "lemma": "uno",
         "pos": "DET",
-        "feats": "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -8931,7 +8917,7 @@
     "tokens": [
       {
         "form": "Ella",
-        "lemma": "él",
+        "lemma": "ella",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs",
         "concept": null
@@ -9027,7 +9013,7 @@
     "tokens": [
       {
         "form": "Ellos",
-        "lemma": "él",
+        "lemma": "ellos",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Masc|Number=Plur|Person=3|PronType=Prs",
         "concept": null
@@ -9227,7 +9213,7 @@
         "form": "una",
         "lemma": "uno",
         "pos": "DET",
-        "feats": "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -9299,7 +9285,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -9364,7 +9350,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -9408,7 +9394,7 @@
         "form": "un",
         "lemma": "uno",
         "pos": "DET",
-        "feats": "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -9429,7 +9415,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -9494,7 +9480,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -9559,7 +9545,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -9728,7 +9714,7 @@
         "form": "La",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -9786,7 +9772,7 @@
         "form": "El",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -9887,7 +9873,7 @@
     "tokens": [
       {
         "form": "Ellos",
-        "lemma": "él",
+        "lemma": "ellos",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Masc|Number=Plur|Person=3|PronType=Prs",
         "concept": null
@@ -10107,7 +10093,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -10216,7 +10202,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -10332,7 +10318,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -10381,9 +10367,9 @@
       },
       {
         "form": "pesos",
-        "lemma": "pesos",
+        "lemma": "peso",
         "pos": "NOUN",
-        "feats": "NumForm=Digit",
+        "feats": "Gender=Masc|Number=Plur",
         "concept": null
       }
     ]
@@ -10558,7 +10544,7 @@
     "tokens": [
       {
         "form": "Ella",
-        "lemma": "él",
+        "lemma": "ella",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs",
         "concept": null
@@ -10697,7 +10683,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -10763,7 +10749,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -10821,7 +10807,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -10886,7 +10872,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -10951,7 +10937,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -11002,7 +10988,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -11044,9 +11030,9 @@
     "tokens": [
       {
         "form": "Vas",
-        "lemma": "vas",
-        "pos": "NOUN",
-        "feats": "Gender=Masc",
+        "lemma": "ir",
+        "pos": "VERB",
+        "feats": "Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin",
         "concept": "ir.present"
       },
       {
@@ -11060,7 +11046,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -11096,7 +11082,7 @@
     "tokens": [
       {
         "form": "Ella",
-        "lemma": "él",
+        "lemma": "ella",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs",
         "concept": null
@@ -11119,7 +11105,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -11170,7 +11156,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -11206,7 +11192,7 @@
     "tokens": [
       {
         "form": "Ellos",
-        "lemma": "él",
+        "lemma": "ellos",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Masc|Number=Plur|Person=3|PronType=Prs",
         "concept": null
@@ -11229,7 +11215,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -11288,7 +11274,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -11332,7 +11318,7 @@
         "form": "un",
         "lemma": "uno",
         "pos": "DET",
-        "feats": "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -11376,7 +11362,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -11412,7 +11398,7 @@
     "tokens": [
       {
         "form": "Ella",
-        "lemma": "él",
+        "lemma": "ella",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs",
         "concept": null
@@ -11428,7 +11414,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -11472,7 +11458,7 @@
         "form": "un",
         "lemma": "uno",
         "pos": "DET",
-        "feats": "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -11508,7 +11494,7 @@
     "tokens": [
       {
         "form": "Ellos",
-        "lemma": "él",
+        "lemma": "ellos",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Masc|Number=Plur|Person=3|PronType=Prs",
         "concept": null
@@ -11524,7 +11510,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -11536,9 +11522,9 @@
       },
       {
         "form": "juntos",
-        "lemma": "junto",
-        "pos": "ADJ",
-        "feats": "Gender=Masc|Number=Plur",
+        "lemma": "juntos",
+        "pos": "ADV",
+        "feats": "",
         "concept": null
       }
     ]
@@ -11583,7 +11569,7 @@
         "form": "un",
         "lemma": "uno",
         "pos": "DET",
-        "feats": "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -11634,7 +11620,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -11692,7 +11678,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -11728,7 +11714,7 @@
     "tokens": [
       {
         "form": "Ella",
-        "lemma": "él",
+        "lemma": "ella",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs",
         "concept": null
@@ -11795,7 +11781,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -11831,7 +11817,7 @@
     "tokens": [
       {
         "form": "Ellos",
-        "lemma": "él",
+        "lemma": "ellos",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Masc|Number=Plur|Person=3|PronType=Prs",
         "concept": null
@@ -11861,7 +11847,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -11964,7 +11950,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -11999,9 +11985,9 @@
     "tokens": [
       {
         "form": "Quieres",
-        "lemma": "quieres",
+        "lemma": "querer",
         "pos": "VERB",
-        "feats": "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin",
+        "feats": "Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin",
         "concept": "querer.present"
       },
       {
@@ -12022,7 +12008,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -12058,7 +12044,7 @@
     "tokens": [
       {
         "form": "Ella",
-        "lemma": "él",
+        "lemma": "ella",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs",
         "concept": null
@@ -12081,7 +12067,7 @@
         "form": "un",
         "lemma": "uno",
         "pos": "DET",
-        "feats": "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -12132,7 +12118,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -12168,7 +12154,7 @@
     "tokens": [
       {
         "form": "Ellos",
-        "lemma": "él",
+        "lemma": "ellos",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Masc|Number=Plur|Person=3|PronType=Prs",
         "concept": null
@@ -12191,7 +12177,7 @@
         "form": "un",
         "lemma": "uno",
         "pos": "DET",
-        "feats": "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -12257,7 +12243,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -12301,7 +12287,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -12336,9 +12322,9 @@
     "tokens": [
       {
         "form": "Sabes",
-        "lemma": "sabes",
-        "pos": "PROPN",
-        "feats": "",
+        "lemma": "saber",
+        "pos": "VERB",
+        "feats": "Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin",
         "concept": "saber.present"
       },
       {
@@ -12374,7 +12360,7 @@
     "tokens": [
       {
         "form": "Ella",
-        "lemma": "él",
+        "lemma": "ella",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs",
         "concept": null
@@ -12390,7 +12376,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -12463,7 +12449,7 @@
     "tokens": [
       {
         "form": "Ellos",
-        "lemma": "él",
+        "lemma": "ellos",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Masc|Number=Plur|Person=3|PronType=Prs",
         "concept": null
@@ -12493,7 +12479,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -12559,7 +12545,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -12645,9 +12631,9 @@
     "tokens": [
       {
         "form": "Vas",
-        "lemma": "vas",
+        "lemma": "ir",
         "pos": "AUX",
-        "feats": "VerbForm=Inf",
+        "feats": "Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin",
         "concept": "ir.a.infinitive"
       },
       {
@@ -12704,7 +12690,7 @@
     "tokens": [
       {
         "form": "Ella",
-        "lemma": "él",
+        "lemma": "ella",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs",
         "concept": null
@@ -12734,7 +12720,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -12790,9 +12776,9 @@
       },
       {
         "form": "juntos",
-        "lemma": "junto",
-        "pos": "ADJ",
-        "feats": "Gender=Masc|Number=Plur",
+        "lemma": "juntos",
+        "pos": "ADV",
+        "feats": "",
         "concept": null
       }
     ]
@@ -12821,7 +12807,7 @@
     "tokens": [
       {
         "form": "Ellos",
-        "lemma": "él",
+        "lemma": "ellos",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Masc|Number=Plur|Person=3|PronType=Prs",
         "concept": null
@@ -12851,7 +12837,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -12917,7 +12903,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -12975,7 +12961,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -13033,7 +13019,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -13084,7 +13070,7 @@
         "form": "un",
         "lemma": "uno",
         "pos": "DET",
-        "feats": "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -13105,7 +13091,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -13141,7 +13127,7 @@
     "tokens": [
       {
         "form": "Ella",
-        "lemma": "él",
+        "lemma": "ella",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs",
         "concept": null
@@ -13171,7 +13157,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -13236,7 +13222,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -13301,7 +13287,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -13468,7 +13454,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -13635,7 +13621,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -13721,7 +13707,7 @@
     "tokens": [
       {
         "form": "Esta",
-        "lemma": "este",
+        "lemma": "esta",
         "pos": "DET",
         "feats": "Gender=Fem|Number=Sing|PronType=Dem",
         "concept": null
@@ -13772,7 +13758,7 @@
     "tokens": [
       {
         "form": "Estos",
-        "lemma": "este",
+        "lemma": "estos",
         "pos": "DET",
         "feats": "Gender=Masc|Number=Plur|PronType=Dem",
         "concept": null
@@ -13823,7 +13809,7 @@
     "tokens": [
       {
         "form": "Estas",
-        "lemma": "este",
+        "lemma": "estas",
         "pos": "DET",
         "feats": "Gender=Fem|Number=Plur|PronType=Dem",
         "concept": null
@@ -13853,7 +13839,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -13939,7 +13925,7 @@
     "tokens": [
       {
         "form": "Esa",
-        "lemma": "ese",
+        "lemma": "esa",
         "pos": "DET",
         "feats": "Gender=Fem|Number=Sing|PronType=Dem",
         "concept": null
@@ -13990,7 +13976,7 @@
     "tokens": [
       {
         "form": "Esos",
-        "lemma": "ese",
+        "lemma": "esos",
         "pos": "DET",
         "feats": "Gender=Masc|Number=Plur|PronType=Dem",
         "concept": null
@@ -14041,7 +14027,7 @@
     "tokens": [
       {
         "form": "Esas",
-        "lemma": "ese",
+        "lemma": "esas",
         "pos": "DET",
         "feats": "Gender=Fem|Number=Plur|PronType=Dem",
         "concept": null
@@ -14158,7 +14144,7 @@
     "tokens": [
       {
         "form": "Ella",
-        "lemma": "él",
+        "lemma": "ella",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs",
         "concept": null
@@ -14255,7 +14241,7 @@
         "form": "El",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -14283,7 +14269,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -14362,7 +14348,7 @@
     "es": [
       "La bicicleta está junto al carro."
     ],
-    "concept": "possessives",
+    "concept": "contractions.al_del",
     "rule_overrides": {},
     "source": "authored",
     "review": {
@@ -14378,7 +14364,7 @@
         "form": "La",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -14398,8 +14384,8 @@
       {
         "form": "junto",
         "lemma": "junto",
-        "pos": "ADJ",
-        "feats": "Gender=Masc|Number=Sing",
+        "pos": "ADV",
+        "feats": "",
         "concept": null
       },
       {
@@ -14455,7 +14441,7 @@
       },
       {
         "form": "Ana",
-        "lemma": "ana",
+        "lemma": "Ana",
         "pos": "PROPN",
         "feats": "",
         "concept": null
@@ -14486,7 +14472,7 @@
     "tokens": [
       {
         "form": "Ella",
-        "lemma": "él",
+        "lemma": "ella",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs",
         "concept": null
@@ -14588,9 +14574,9 @@
     "tokens": [
       {
         "form": "Llamas",
-        "lemma": "llamas",
-        "pos": "PROPN",
-        "feats": "",
+        "lemma": "llamar",
+        "pos": "VERB",
+        "feats": "Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin",
         "concept": "personal.a"
       },
       {
@@ -14640,7 +14626,7 @@
     "tokens": [
       {
         "form": "Ellos",
-        "lemma": "él",
+        "lemma": "ellos",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Masc|Number=Plur|Person=3|PronType=Prs",
         "concept": null
@@ -14661,7 +14647,7 @@
       },
       {
         "form": "Luis",
-        "lemma": "luis",
+        "lemma": "Luis",
         "pos": "PROPN",
         "feats": "",
         "concept": null
@@ -14764,7 +14750,7 @@
       },
       {
         "form": "Pedro",
-        "lemma": "pedro",
+        "lemma": "Pedro",
         "pos": "PROPN",
         "feats": "",
         "concept": null
@@ -14780,7 +14766,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -14816,7 +14802,7 @@
     "tokens": [
       {
         "form": "Ella",
-        "lemma": "él",
+        "lemma": "ella",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs",
         "concept": null
@@ -14876,7 +14862,7 @@
         "form": "El",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -14939,7 +14925,7 @@
     "tokens": [
       {
         "form": "Esa",
-        "lemma": "ese",
+        "lemma": "esa",
         "pos": "DET",
         "feats": "Gender=Fem|Number=Sing|PronType=Dem",
         "concept": null
@@ -14967,7 +14953,7 @@
       },
       {
         "form": "México",
-        "lemma": "méxico",
+        "lemma": "México",
         "pos": "PROPN",
         "feats": "",
         "concept": null
@@ -14999,7 +14985,7 @@
         "form": "El",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -15085,7 +15071,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -15120,7 +15106,7 @@
     "tokens": [
       {
         "form": "Estos",
-        "lemma": "este",
+        "lemma": "estos",
         "pos": "DET",
         "feats": "Gender=Masc|Number=Plur|PronType=Dem",
         "concept": null
@@ -15185,7 +15171,7 @@
     "tokens": [
       {
         "form": "Esa",
-        "lemma": "ese",
+        "lemma": "esa",
         "pos": "DET",
         "feats": "Gender=Fem|Number=Sing|PronType=Dem",
         "concept": null
@@ -15310,7 +15296,7 @@
         "form": "La",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -15387,7 +15373,7 @@
       },
       {
         "form": "Sofía",
-        "lemma": "sofía",
+        "lemma": "Sofía",
         "pos": "PROPN",
         "feats": "",
         "concept": null
@@ -15403,7 +15389,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -15438,7 +15424,7 @@
     "tokens": [
       {
         "form": "Esos",
-        "lemma": "ese",
+        "lemma": "esos",
         "pos": "DET",
         "feats": "Gender=Masc|Number=Plur|PronType=Dem",
         "concept": null
@@ -15496,16 +15482,16 @@
     "tokens": [
       {
         "form": "Me",
-        "lemma": "yo",
+        "lemma": "me",
         "pos": "PRON",
         "feats": "Case=Dat|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs",
         "concept": null
       },
       {
         "form": "levanto",
-        "lemma": "levanto",
+        "lemma": "levantarse",
         "pos": "VERB",
-        "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin",
+        "feats": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin",
         "concept": "reflexive.daily"
       },
       {
@@ -15519,7 +15505,7 @@
         "form": "las",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Plur|PronType=Art",
+        "feats": "Gender=Fem|Number=Plur",
         "concept": null
       },
       {
@@ -15554,14 +15540,14 @@
     "tokens": [
       {
         "form": "Te",
-        "lemma": "tú",
+        "lemma": "te",
         "pos": "PRON",
         "feats": "Case=Acc|Number=Sing|Person=2|PrepCase=Npr|PronType=Prs",
         "concept": null
       },
       {
         "form": "levantas",
-        "lemma": "levantar",
+        "lemma": "levantarse",
         "pos": "VERB",
         "feats": "Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin",
         "concept": "reflexive.daily"
@@ -15577,7 +15563,7 @@
         "form": "las",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Plur|PronType=Art",
+        "feats": "Gender=Fem|Number=Plur",
         "concept": null
       },
       {
@@ -15613,21 +15599,21 @@
     "tokens": [
       {
         "form": "Ella",
-        "lemma": "él",
+        "lemma": "ella",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs",
         "concept": null
       },
       {
         "form": "se",
-        "lemma": "él",
+        "lemma": "se",
         "pos": "PRON",
         "feats": "Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes",
         "concept": null
       },
       {
         "form": "ducha",
-        "lemma": "duchaber",
+        "lemma": "ducharse",
         "pos": "VERB",
         "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin",
         "concept": "reflexive.daily"
@@ -15643,7 +15629,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -15678,14 +15664,14 @@
     "tokens": [
       {
         "form": "Nos",
-        "lemma": "yo",
+        "lemma": "nos",
         "pos": "PRON",
         "feats": "Case=Acc|Number=Plur|Person=1|PrepCase=Npr|PronType=Prs|Reflex=Yes",
         "concept": null
       },
       {
         "form": "lavamos",
-        "lemma": "lavar",
+        "lemma": "lavarse",
         "pos": "VERB",
         "feats": "Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin",
         "concept": "reflexive.daily"
@@ -15701,14 +15687,14 @@
         "form": "las",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Plur|PronType=Art",
+        "feats": "Gender=Fem|Number=Plur",
         "concept": null
       },
       {
         "form": "ocho",
         "lemma": "ocho",
-        "pos": "NOUN",
-        "feats": "Gender=Fem|Number=Plur",
+        "pos": "NUM",
+        "feats": "NumType=Card",
         "concept": null
       }
     ]
@@ -15737,23 +15723,23 @@
     "tokens": [
       {
         "form": "Ellos",
-        "lemma": "él",
+        "lemma": "ellos",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Masc|Number=Plur|Person=3|PronType=Prs",
         "concept": null
       },
       {
         "form": "se",
-        "lemma": "él",
+        "lemma": "se",
         "pos": "PRON",
         "feats": "Case=Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes",
         "concept": null
       },
       {
         "form": "duchan",
-        "lemma": "duchan",
+        "lemma": "ducharse",
         "pos": "VERB",
-        "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin",
+        "feats": "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin",
         "concept": "reflexive.daily"
       },
       {
@@ -15767,14 +15753,14 @@
         "form": "las",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Plur|PronType=Art",
+        "feats": "Gender=Fem|Number=Plur",
         "concept": null
       },
       {
         "form": "diez",
         "lemma": "diez",
-        "pos": "NOUN",
-        "feats": "Gender=Fem|Number=Plur",
+        "pos": "NUM",
+        "feats": "NumType=Card",
         "concept": null
       }
     ]
@@ -15810,14 +15796,14 @@
       },
       {
         "form": "se",
-        "lemma": "él",
+        "lemma": "se",
         "pos": "PRON",
         "feats": "Case=Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes",
         "concept": null
       },
       {
         "form": "lava",
-        "lemma": "lavar",
+        "lemma": "lavarse",
         "pos": "VERB",
         "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin",
         "concept": "reflexive.daily"
@@ -15826,7 +15812,7 @@
         "form": "las",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Plur|PronType=Art",
+        "feats": "Gender=Fem|Number=Plur",
         "concept": null
       },
       {
@@ -15861,14 +15847,14 @@
     "tokens": [
       {
         "form": "Me",
-        "lemma": "yo",
+        "lemma": "me",
         "pos": "PRON",
         "feats": "Case=Dat|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs|Reflex=Yes",
         "concept": null
       },
       {
         "form": "cepillo",
-        "lemma": "cepillar",
+        "lemma": "cepillarse",
         "pos": "VERB",
         "feats": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin",
         "concept": "reflexive.daily"
@@ -15877,7 +15863,7 @@
         "form": "los",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Plur|PronType=Art",
+        "feats": "Gender=Masc|Number=Plur",
         "concept": null
       },
       {
@@ -15898,7 +15884,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -15933,16 +15919,16 @@
     "tokens": [
       {
         "form": "Te",
-        "lemma": "tú",
+        "lemma": "te",
         "pos": "PRON",
         "feats": "Case=Acc|Number=Sing|Person=2|PrepCase=Npr|PronType=Prs|Reflex=Yes",
         "concept": "reflexive.daily"
       },
       {
         "form": "bañas",
-        "lemma": "baña",
-        "pos": "NOUN",
-        "feats": "Gender=Fem|Number=Plur",
+        "lemma": "bañarse",
+        "pos": "VERB",
+        "feats": "Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin",
         "concept": null
       },
       {
@@ -15956,7 +15942,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -15992,21 +15978,21 @@
     "tokens": [
       {
         "form": "Ella",
-        "lemma": "él",
+        "lemma": "ella",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs",
         "concept": null
       },
       {
         "form": "se",
-        "lemma": "él",
+        "lemma": "se",
         "pos": "PRON",
         "feats": "Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes",
         "concept": null
       },
       {
         "form": "levanta",
-        "lemma": "levantar",
+        "lemma": "levantarse",
         "pos": "VERB",
         "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin",
         "concept": "reflexive.daily"
@@ -16022,7 +16008,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -16057,14 +16043,14 @@
     "tokens": [
       {
         "form": "Nos",
-        "lemma": "yo",
+        "lemma": "nos",
         "pos": "PRON",
         "feats": "Case=Acc|Number=Plur|Person=1|PrepCase=Npr|PronType=Prs|Reflex=Yes",
         "concept": null
       },
       {
         "form": "levantamos",
-        "lemma": "levantar",
+        "lemma": "levantarse",
         "pos": "VERB",
         "feats": "Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin",
         "concept": "reflexive.daily"
@@ -16080,7 +16066,7 @@
         "form": "las",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Plur|PronType=Art",
+        "feats": "Gender=Fem|Number=Plur",
         "concept": null
       },
       {
@@ -16101,7 +16087,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -16137,21 +16123,21 @@
     "tokens": [
       {
         "form": "Ellos",
-        "lemma": "él",
+        "lemma": "ellos",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Masc|Number=Plur|Person=3|PronType=Prs",
         "concept": null
       },
       {
         "form": "se",
-        "lemma": "él",
+        "lemma": "se",
         "pos": "PRON",
         "feats": "Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes",
         "concept": null
       },
       {
         "form": "lavan",
-        "lemma": "lavar",
+        "lemma": "lavarse",
         "pos": "VERB",
         "feats": "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin",
         "concept": "reflexive.daily"
@@ -16167,7 +16153,7 @@
         "form": "las",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Plur|PronType=Art",
+        "feats": "Gender=Fem|Number=Plur",
         "concept": null
       },
       {
@@ -16210,14 +16196,14 @@
       },
       {
         "form": "se",
-        "lemma": "él",
+        "lemma": "se",
         "pos": "PRON",
         "feats": "Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes",
         "concept": null
       },
       {
         "form": "ducha",
-        "lemma": "duchaber",
+        "lemma": "ducharse",
         "pos": "VERB",
         "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin",
         "concept": "reflexive.daily"
@@ -16261,7 +16247,7 @@
     "tokens": [
       {
         "form": "Me",
-        "lemma": "yo",
+        "lemma": "me",
         "pos": "PRON",
         "feats": "Case=Dat|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs",
         "concept": null
@@ -16277,7 +16263,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -16312,7 +16298,7 @@
     "tokens": [
       {
         "form": "Te",
-        "lemma": "tú",
+        "lemma": "te",
         "pos": "PRON",
         "feats": "Case=Dat|Number=Sing|Person=2|PrepCase=Npr|PronType=Prs",
         "concept": null
@@ -16328,7 +16314,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -16371,14 +16357,14 @@
       },
       {
         "form": "ella",
-        "lemma": "él",
+        "lemma": "ella",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs",
         "concept": null
       },
       {
         "form": "le",
-        "lemma": "él",
+        "lemma": "le",
         "pos": "PRON",
         "feats": "Case=Dat|Number=Sing|Person=3|PronType=Prs",
         "concept": null
@@ -16394,7 +16380,7 @@
         "form": "los",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Plur|PronType=Art",
+        "feats": "Gender=Masc|Number=Plur",
         "concept": null
       },
       {
@@ -16429,7 +16415,7 @@
     "tokens": [
       {
         "form": "Nos",
-        "lemma": "yo",
+        "lemma": "nos",
         "pos": "PRON",
         "feats": "Case=Dat|Number=Plur|Person=1|PrepCase=Npr|PronType=Prs",
         "concept": null
@@ -16445,7 +16431,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -16488,14 +16474,14 @@
       },
       {
         "form": "ellos",
-        "lemma": "él",
+        "lemma": "ellos",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Masc|Number=Plur|Person=3|PronType=Prs",
         "concept": null
       },
       {
         "form": "les",
-        "lemma": "él",
+        "lemma": "les",
         "pos": "PRON",
         "feats": "Case=Dat|Number=Plur|Person=3|PronType=Prs",
         "concept": null
@@ -16511,7 +16497,7 @@
         "form": "las",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Plur|PronType=Art",
+        "feats": "Gender=Fem|Number=Plur",
         "concept": null
       },
       {
@@ -16561,7 +16547,7 @@
       },
       {
         "form": "le",
-        "lemma": "él",
+        "lemma": "le",
         "pos": "PRON",
         "feats": "Case=Dat|Number=Sing|Person=3|PronType=Prs",
         "concept": null
@@ -16605,7 +16591,7 @@
     "tokens": [
       {
         "form": "Me",
-        "lemma": "yo",
+        "lemma": "me",
         "pos": "PRON",
         "feats": "Case=Dat|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs",
         "concept": null
@@ -16649,7 +16635,7 @@
     "tokens": [
       {
         "form": "Te",
-        "lemma": "tú",
+        "lemma": "te",
         "pos": "PRON",
         "feats": "Case=Dat|Number=Sing|Person=2|PrepCase=Npr|PronType=Prs",
         "concept": null
@@ -16665,7 +16651,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -16708,14 +16694,14 @@
       },
       {
         "form": "ella",
-        "lemma": "él",
+        "lemma": "ella",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs",
         "concept": null
       },
       {
         "form": "le",
-        "lemma": "él",
+        "lemma": "le",
         "pos": "PRON",
         "feats": "Case=Dat|Number=Sing|Person=3|PronType=Prs",
         "concept": null
@@ -16731,7 +16717,7 @@
         "form": "las",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Plur|PronType=Art",
+        "feats": "Gender=Fem|Number=Plur",
         "concept": null
       },
       {
@@ -16766,7 +16752,7 @@
     "tokens": [
       {
         "form": "Nos",
-        "lemma": "yo",
+        "lemma": "nos",
         "pos": "PRON",
         "feats": "Case=Dat|Number=Plur|Person=1|PrepCase=Npr|PronType=Prs",
         "concept": null
@@ -16789,7 +16775,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -16832,14 +16818,14 @@
       },
       {
         "form": "ellos",
-        "lemma": "él",
+        "lemma": "ellos",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Masc|Number=Plur|Person=3|PronType=Prs",
         "concept": null
       },
       {
         "form": "les",
-        "lemma": "él",
+        "lemma": "les",
         "pos": "PRON",
         "feats": "Case=Dat|Number=Plur|Person=3|PronType=Prs",
         "concept": null
@@ -16855,7 +16841,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -16905,7 +16891,7 @@
       },
       {
         "form": "le",
-        "lemma": "él",
+        "lemma": "le",
         "pos": "PRON",
         "feats": "Case=Dat|Number=Sing|Person=3|PronType=Prs",
         "concept": null
@@ -16921,7 +16907,7 @@
         "form": "los",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Plur|PronType=Art",
+        "feats": "Gender=Masc|Number=Plur",
         "concept": null
       },
       {
@@ -16965,7 +16951,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -17009,7 +16995,7 @@
         "form": "las",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Plur|PronType=Art",
+        "feats": "Gender=Fem|Number=Plur",
         "concept": null
       },
       {
@@ -17053,7 +17039,7 @@
         "form": "las",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Plur|PronType=Art",
+        "feats": "Gender=Fem|Number=Plur",
         "concept": null
       },
       {
@@ -17073,8 +17059,8 @@
       {
         "form": "media",
         "lemma": "medio",
-        "pos": "NUM",
-        "feats": "Gender=Fem|NumType=Card|Number=Sing",
+        "pos": "ADJ",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       }
     ]
@@ -17111,7 +17097,7 @@
         "form": "las",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Plur|PronType=Art",
+        "feats": "Gender=Fem|Number=Plur",
         "concept": null
       },
       {
@@ -17132,7 +17118,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -17169,7 +17155,7 @@
         "form": "La",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -17197,7 +17183,7 @@
         "form": "las",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Plur|PronType=Art",
+        "feats": "Gender=Fem|Number=Plur",
         "concept": null
       },
       {
@@ -17218,7 +17204,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -17357,7 +17343,7 @@
         "form": "La",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -17378,7 +17364,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -17487,14 +17473,14 @@
     "tokens": [
       {
         "form": "Nos",
-        "lemma": "yo",
+        "lemma": "nos",
         "pos": "PRON",
         "feats": "Case=Acc|Number=Plur|Person=1|PrepCase=Npr|PronType=Prs|Reflex=Yes",
         "concept": null
       },
       {
         "form": "duchamos",
-        "lemma": "duchar",
+        "lemma": "ducharse",
         "pos": "VERB",
         "feats": "Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin",
         "concept": "reflexive.daily"
@@ -17510,7 +17496,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -17545,14 +17531,14 @@
     "tokens": [
       {
         "form": "Me",
-        "lemma": "yo",
+        "lemma": "me",
         "pos": "PRON",
         "feats": "Case=Acc|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs|Reflex=Yes",
         "concept": null
       },
       {
         "form": "lavo",
-        "lemma": "lavar",
+        "lemma": "lavarse",
         "pos": "VERB",
         "feats": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin",
         "concept": "reflexive.daily"
@@ -17568,7 +17554,7 @@
         "form": "la",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -17611,14 +17597,14 @@
       },
       {
         "form": "ella",
-        "lemma": "él",
+        "lemma": "ella",
         "pos": "PRON",
         "feats": "Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs",
         "concept": null
       },
       {
         "form": "le",
-        "lemma": "él",
+        "lemma": "le",
         "pos": "PRON",
         "feats": "Case=Dat|Number=Sing|Person=3|PronType=Prs",
         "concept": null
@@ -17634,7 +17620,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -17655,7 +17641,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -17690,7 +17676,7 @@
     "tokens": [
       {
         "form": "Te",
-        "lemma": "tú",
+        "lemma": "te",
         "pos": "PRON",
         "feats": "Case=Dat|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs",
         "concept": null
@@ -17757,7 +17743,7 @@
         "form": "el",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art",
+        "feats": "Gender=Masc|Number=Sing",
         "concept": null
       },
       {
@@ -17808,7 +17794,7 @@
         "form": "La",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art",
+        "feats": "Gender=Fem|Number=Sing",
         "concept": null
       },
       {
@@ -17836,7 +17822,7 @@
         "form": "las",
         "lemma": "el",
         "pos": "DET",
-        "feats": "Definite=Def|Gender=Fem|Number=Plur|PronType=Art",
+        "feats": "Gender=Fem|Number=Plur",
         "concept": null
       },
       {

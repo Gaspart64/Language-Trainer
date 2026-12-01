@@ -1257,6 +1257,17 @@
           "lemma": "o",
           "pos": "CCONJ",
           "gloss": "or"
+        },
+        {
+          "lemma": "México",
+          "pos": "PROPN",
+          "gloss": "Mexico"
+        },
+        {
+          "lemma": "Ana",
+          "pos": "PROPN",
+          "gender": "Fem",
+          "gloss": "Ana"
         }
       ],
       "concept_rules": {
@@ -2305,6 +2316,11 @@
           "lemma": "para",
           "pos": "ADP",
           "gloss": "for"
+        },
+        {
+          "lemma": "aquí",
+          "pos": "ADV",
+          "gloss": "here"
         }
       ],
       "concept_rules": {
@@ -4345,6 +4361,11 @@
           "lemma": "Sofía",
           "pos": "PROPN",
           "gloss": "Sofía"
+        },
+        {
+          "lemma": "junto",
+          "pos": "ADV",
+          "gloss": "next to (junto a)"
         }
       ],
       "concept_rules": {
@@ -5403,6 +5424,21 @@
           "lemma": "primero",
           "pos": "NUM",
           "gloss": "first"
+        },
+        {
+          "lemma": "por",
+          "pos": "ADP",
+          "gloss": "in / during (por la mañana, por la tarde, por la noche)"
+        },
+        {
+          "lemma": "medio",
+          "pos": "ADJ",
+          "gloss": "half (as in \"y media\")"
+        },
+        {
+          "lemma": "cumpleaños",
+          "pos": "NOUN",
+          "gloss": "birthday"
         }
       ],
       "concept_rules": {
