@@ -325,3 +325,5 @@ No sentence was approved or promoted by this tool; replaced sentences are marked
 | token | A1.8-039 | el | el/DET/Definite=Def/Gender=Masc/Number=Sing/PronType=Art -> el/DET/Gender=Masc/Number=Sing |
 | token | A1.8-040 | La | el/DET/Definite=Def/Gender=Fem/Number=Sing/PronType=Art -> el/DET/Gender=Fem/Number=Sing |
 | token | A1.8-040 | las | el/DET/Definite=Def/Gender=Fem/Number=Plur/PronType=Art -> el/DET/Gender=Fem/Number=Plur |
+| curriculum | A1.7 | México | duplicate vocabulary entry removed (introduced earlier) |
+| curriculum | A1.7 | Ana | duplicate vocabulary entry removed (introduced earlier) |

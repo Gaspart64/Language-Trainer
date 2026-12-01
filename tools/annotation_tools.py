@@ -20,6 +20,9 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import a2_lexicon  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data'
 LOG = ROOT / 'reports' / 'annotation_repair_log.md'
@@ -41,6 +44,7 @@ OWN_LEMMA = {'ella', 'ellos', 'nosotros', 'me', 'te', 'se', 'nos', 'le', 'les', 
 ARTICLES = {'el': ('Masc', 'Sing'), 'la': ('Fem', 'Sing'), 'los': ('Masc', 'Plur'), 'las': ('Fem', 'Plur'),
             'un': ('Masc', 'Sing'), 'una': ('Fem', 'Sing'), 'unos': ('Masc', 'Plur'), 'unas': ('Fem', 'Plur')}
 PROPER = {'maría': 'María', 'ana': 'Ana', 'luis': 'Luis', 'pedro': 'Pedro', 'sofía': 'Sofía', 'méxico': 'México'}
+FEM_EL_NOUNS = {'agua'}  # feminine nouns that take el before a stressed a: el agua
 NOT_VERBS = {('A1.6-011', 'trabajo')}  # "el trabajo" is the noun, not "I work"
 
 # Vocabulary the A1 sentences already use but the unit lists never introduced.
@@ -127,6 +131,37 @@ def pick_candidate(candidates, previous_forms, existing_lemma):
     return pool[0] if len(pool) == 1 else None
 
 
+def token_kind(token):
+    feats = str(token['feats'] or '')
+    if 'VerbForm=Inf' in feats:
+        return 'inf'
+    if 'VerbForm=Part' in feats:
+        return 'part'
+    if 'Mood=Imp' in feats:
+        return 'imp'
+    if 'Tense=Past' in feats or re.search(r'(?:^|\|)Past(?:\||$)', feats):
+        return 'pret'
+    if 'Tense=Imp' in feats:
+        return 'imperf'
+    if 'Tense=Pres' in feats or re.search(r'(?:^|\|)Pres(?:\||$)', feats):
+        return 'pres'
+    return 'inf' if is_infinitive(token) else 'unknown'
+
+
+def candidate_matches(token, cand):
+    if cand['lemma'] != token['lemma'] or cand['pos'] not in ('VERB', 'AUX'):
+        return False
+    parts = cand['tag'].split(':')
+    kind = token_kind(token)
+    if parts[1] != kind:
+        return False
+    if kind in ('inf', 'part'):
+        return True
+    _, _, person, _ = read_feats(token['feats'])
+    _, number, _, _ = read_feats(token['feats'])
+    return (person, number) == (parts[2][0], 'Sing' if parts[2][1] == 'S' else 'Plur')
+
+
 def load():
     curriculum = json.loads((DATA / 'curriculum.json').read_text(encoding='utf-8'))
     sentences = json.loads((DATA / 'sentences.json').read_text(encoding='utf-8'))
@@ -143,6 +178,7 @@ def check(curriculum, sentences):
     """Return a list of (sentence id, token form, problem) tuples."""
     units = curriculum['units']
     table = build_form_table(units)
+    lexicon = a2_lexicon.Lexicon(curriculum)
     unit_index = {u['id']: i for i, u in enumerate(units)}
     problems = []
     for s in sentences:
@@ -155,15 +191,16 @@ def check(curriculum, sentences):
         for i, t in enumerate(tokens):
             form = t['form'].lower()
             gender, number, person, present = read_feats(t['feats'])
-            if t['pos'] in ('VERB', 'AUX') and not is_infinitive(t):
-                has_finite = True
-                expected = verb_expectation(s, i, table)
-                if expected is None and form in table:
-                    problems.append((s['id'], t['form'], 'ambiguous verb form'))
-                elif expected is not None:
-                    lemma, p, n = expected
-                    if t['lemma'] != lemma or person != p or number != n or not present:
-                        problems.append((s['id'], t['form'], f"verb analysis {t['lemma']}/{person}/{number} should be {lemma}/{p}/{n} present"))
+            candidates = lexicon.analyses(form)
+            if t['pos'] in ('VERB', 'AUX'):
+                kind = token_kind(t)
+                if kind in ('pres', 'pret', 'imperf', 'imp'):
+                    has_finite = True
+                if not any(candidate_matches(t, c) for c in candidates):
+                    wanted = ', '.join(c['tag'] for c in candidates) or 'no known verb form'
+                    problems.append((s['id'], t['form'], f"verb analysis {t['lemma']}/{kind} does not match any known form ({wanted})"))
+            elif any(c['pos'] == t['pos'] and c['lemma'] == t['lemma'] for c in candidates):
+                pass  # the lexicon knows this exact analysis (e.g. "como" as a conjunction, "ayuda" as a noun)
             elif form in table and (s['id'], form) not in NOT_VERBS and t['pos'] in ('PROPN', 'ADJ', 'NOUN', 'SCONJ', 'NUM', 'X'):
                 problems.append((s['id'], t['form'], f"tagged {t['pos']} but is a present-tense form of {table[form][0][0]}"))
             if t['pos'] == 'PROPN' and form in PROPER and t['lemma'] != PROPER[form]:
@@ -174,7 +211,7 @@ def check(curriculum, sentences):
                 problems.append((s['id'], t['form'], f'article features {gender}/{number} should be {ARTICLES[form]}'))
             if form in ARTICLES and t['pos'] == 'DET' and i + 1 < len(tokens) and tokens[i + 1]['pos'] == 'NOUN':
                 noun_gender, noun_number, _, _ = read_feats(tokens[i + 1]['feats'])
-                if noun_gender and noun_gender != ARTICLES[form][0]:
+                if noun_gender and noun_gender != ARTICLES[form][0] and tokens[i + 1]['lemma'] not in FEM_EL_NOUNS:
                     problems.append((s['id'], tokens[i + 1]['form'], f"noun gender {noun_gender} conflicts with article {t['form']}"))
             if t['pos'] == 'ADJ':
                 expected_gn = ('Masc', 'Plur') if form.endswith('os') else ('Fem', 'Plur') if form.endswith('as') else ('Masc', 'Sing') if form.endswith('o') else ('Fem', 'Sing') if form.endswith('a') else None
@@ -200,6 +237,16 @@ def repair(curriculum, sentences):
             if item['lemma'] not in have and not any(item['lemma'] in {x['lemma'] for x in u['new_lemmas']} for u in units[:units.index(unit_by_id[unit_id]) + 1]):
                 unit_by_id[unit_id]['new_lemmas'].append(dict(item))
                 changes.append(('curriculum', unit_id, item['lemma'], f"added to the unit's vocabulary ({item['gloss']})"))
+    first_seen = set()
+    for unit in units:  # a lemma is introduced once, in the earliest unit that lists it
+        kept = []
+        for item in unit['new_lemmas']:
+            if item['lemma'] in first_seen:
+                changes.append(('curriculum', unit['id'], item['lemma'], 'duplicate vocabulary entry removed (introduced earlier)'))
+            else:
+                first_seen.add(item['lemma'])
+                kept.append(item)
+        unit['new_lemmas'] = kept
     table = build_form_table(units)
     by_id = {s['id']: s for s in sentences}
     for sid, new in REPLACEMENTS.items():
@@ -230,6 +277,8 @@ def repair(curriculum, sentences):
                 changes.append(('sentence', sid, key, f'{by_id[sid].get(key)} -> {value}'))
                 by_id[sid][key] = value
     for s in sentences:
+        if s['level'] != 'A1':
+            continue
         for i, t in enumerate(s['tokens']):
             form = t['form'].lower()
             before = (t['lemma'], t['pos'], t['feats'])
@@ -262,12 +311,14 @@ def repair(curriculum, sentences):
 
 def write_log(changes):
     LOG.parent.mkdir(exist_ok=True)
+    old = [l for l in LOG.read_text(encoding='utf-8').splitlines() if l.startswith('| ') and not l.startswith('| Kind')] if LOG.exists() else []
+    rows = [f'| {kind} | {item} | {str(detail).replace("|", "/")} | {str(change).replace("|", "/")} |' for kind, item, detail, change in changes]
+    rows = old + [r for r in rows if r not in old]
     lines = ['# Annotation repair log', '',
              'Generated by `python3 tools/annotation_tools.py repair`. These are corrections to word-level tags, vocabulary lists and a few replaced sentences.',
              'No sentence was approved or promoted by this tool; replaced sentences are marked as needing native-speaker review.', '',
              '| Kind | Item | Detail | Change |', '|---|---|---|---|']
-    for kind, item, detail, change in changes:
-        lines.append(f'| {kind} | {item} | {str(detail).replace("|", "/")} | {str(change).replace("|", "/")} |')
+    lines.extend(rows)
     LOG.write_text('\n'.join(lines) + '\n', encoding='utf-8')
 
 

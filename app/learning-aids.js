@@ -45,7 +45,11 @@ function compatibleConcept(token, concept) {
   if (concept.startsWith('noun.')) return pos === 'NOUN';
   if (concept.startsWith('adj.')) return pos === 'ADJ';
   if (concept.startsWith('negation.')) return ['ADV', 'PART'].includes(pos);
-  if (/^(ser|estar|present|preterite|imperfect|future|conditional|subjunctive|imperative|tener|ir|gustar|verb|stem_change)\./.test(concept)) return ['VERB', 'AUX'].includes(pos);
+  if (/^(ser|estar|present|preterite|imperfect|future|conditional|subjunctive|imperative|tener|ir|gustar|verb|stem_change|reflexive|conocer|past|usted)\./.test(concept) || concept === 'present_perfect') return ['VERB', 'AUX', 'PRON'].includes(pos) && (['VERB', 'AUX'].includes(pos) || /^usted\./.test(concept));
+  if (/^(object|pronoun)\./.test(concept)) return pos === 'PRON';
+  if (concept === 'frequency.adverbs') return pos === 'ADV' || pos === 'NOUN';
+  if (concept === 'comparatives' || concept === 'superlatives') return ['ADV', 'ADJ'].includes(pos);
+  if (concept === 'por.vs.para.basic') return pos === 'ADP';
   return false;
 }
 

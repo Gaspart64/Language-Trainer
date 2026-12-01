@@ -12,6 +12,8 @@ python3 -m http.server 3000
 
 Open `http://localhost:3000`. Run the app tests with `node --test tests/*.test.js`; create the static output with `python3 tools/build.py` (output: `dist/`). The service worker is network-first, so a new deploy shows up on the next online visit with no version bump (bump `CACHE` only to purge old caches after deleting files). Run `python3 tools/annotation_tools.py check` after editing sentences; `verify_content.py` runs it too.
 
+**A2 content (8 units, 320 drills)** is generated, not hand-tagged: edit `tools/a2_sentences.py` (sentences, alternates, hints, vocabulary) and run `python3 tools/build_a2.py`. Every word form is produced from its lemma by `tools/a2_lexicon.py` (stem changes, preterite, imperfect, participles, commands), so tags cannot drift; the build refuses unknown or ambiguous words and vocabulary from later units. All A2 drills are `pending_machine_checks`: the Spanish has had an automated grammar/tense review but no native-speaker review. Start with `review/review_sheet_priority.csv`.
+
 ## Current content status
 
 The repository contains the full 44-unit CEFR outline and 320 authored sentences across A1.1–A1.8 (40 per A1 unit). A2–C2 remain unpopulated, leaving 1,040 drills below the 1,360 minimum. The 240 added A1.3–A1.8 records are drafts marked `pending_machine_checks`; the local verifier currently flags 72 cumulative-vocabulary exceptions. No item is human-approved, and no content should be treated as fully machine-checked or tutor-approved.

@@ -36,7 +36,7 @@
     "rule_short": "Use the collocations idioms form in the grammatical context shown by the English sentence."
   },
   "comparatives": {
-    "rule_short": "Use the comparatives form in the grammatical context shown by the English sentence."
+    "rule_short": "Compare with **más / menos + adjective + que** and equality with **tan + adjective + como**. Irregular: mejor, peor, mayor, menor."
   },
   "concessive.structures": {
     "rule_short": "Use the concessive structures form in the grammatical context shown by the English sentence."
@@ -66,7 +66,7 @@
     "rule_short": "Use the connectors discourse form in the grammatical context shown by the English sentence."
   },
   "conocer.vs.saber": {
-    "rule_short": "Use the conocer vs saber form in the grammatical context shown by the English sentence."
+    "rule_short": "Use **conocer** for people and places you are familiar with (with personal **a** before a person) and **saber** for facts, answers and skills."
   },
   "contractions.al_del": {
     "rule_short": "Contract a + el to al and de + el to del, but do not contract before names or feminine nouns."
@@ -81,7 +81,7 @@
     "rule_short": "Use present-tense **estar** for a temporary state or condition."
   },
   "frequency.adverbs": {
-    "rule_short": "Use the frequency adverbs form in the grammatical context shown by the English sentence."
+    "rule_short": "Frequency words (**siempre**, **nunca**, **normalmente**, **a veces**) go before the verb; **nunca** already makes the sentence negative, so do not add **no**."
   },
   "future.simple": {
     "rule_short": "Use the future simple form in the grammatical context shown by the English sentence."
@@ -108,16 +108,16 @@
     "rule_short": "Use the idioms advanced form in the grammatical context shown by the English sentence."
   },
   "imperative.tu": {
-    "rule_short": "Use the imperative tu form in the grammatical context shown by the English sentence."
+    "rule_short": "The affirmative **tú** command usually equals the él form of the present (habla, come, abre). Irregular: di, haz, ve, pon, sal, ten, ven, sé."
   },
   "imperative.usted": {
-    "rule_short": "Use the imperative usted form in the grammatical context shown by the English sentence."
+    "rule_short": "The **usted** command uses the \"opposite\" vowel: -ar verbs take **-e** (hable), -er and -ir verbs take **-a** (coma, escriba); add **-n** for ustedes."
   },
   "imperfect.regular": {
-    "rule_short": "Use the imperfect regular form in the grammatical context shown by the English sentence."
+    "rule_short": "The imperfect describes habits and background in the past: -aba, -abas, -aba, -ábamos, -aban for -ar verbs; -ía, -ías, -ía, -íamos, -ían for -er and -ir verbs."
   },
   "imperfect.ser_ir_ver": {
-    "rule_short": "Use the imperfect ser ir ver form in the grammatical context shown by the English sentence."
+    "rule_short": "Only three verbs are irregular in the imperfect: **ser** (era), **ir** (iba) and **ver** (veía)."
   },
   "impersonal.se": {
     "rule_short": "Use the impersonal se form in the grammatical context shown by the English sentence."
@@ -162,13 +162,13 @@
     "rule_short": "Spanish number words from cero to cien identify quantities, prices, and counts."
   },
   "object.direct": {
-    "rule_short": "Use the object direct form in the grammatical context shown by the English sentence."
+    "rule_short": "Direct object pronouns (lo, la, los, las, me, te, nos) replace the thing or person receiving the action and agree with it in gender and number."
   },
   "object.double.se_lo": {
     "rule_short": "Use the object double se lo form in the grammatical context shown by the English sentence."
   },
   "object.indirect": {
-    "rule_short": "Use the object indirect form in the grammatical context shown by the English sentence."
+    "rule_short": "Indirect object pronouns (me, te, le, nos, les) say to or for whom something is done: **le** doy el libro = I give him/her the book."
   },
   "participial.construction": {
     "rule_short": "Use the participial construction form in the grammatical context shown by the English sentence."
@@ -180,7 +180,7 @@
     "rule_short": "Use the passive ser form in the grammatical context shown by the English sentence."
   },
   "past.preterite_imperfect": {
-    "rule_short": "Use the past preterite imperfect form in the grammatical context shown by the English sentence."
+    "rule_short": "Use the imperfect for background, habits and actions in progress, and the preterite for completed events that interrupt or follow them."
   },
   "periphrasis.acabar_de": {
     "rule_short": "Use the periphrasis acabar de form in the grammatical context shown by the English sentence."
@@ -207,7 +207,7 @@
     "rule_short": "Use poder plus an infinitive to say someone can do something."
   },
   "por.vs.para.basic": {
-    "rule_short": "Use the por vs para basic form in the grammatical context shown by the English sentence."
+    "rule_short": "Use **para** for purpose, recipient and deadline; use **por** for cause, exchange, duration and movement through a place."
   },
   "possessives": {
     "rule_short": "Short possessives such as mi, tu, su, and nuestro precede the noun and agree in number, with nuestro also agreeing in gender."
@@ -228,22 +228,22 @@
     "rule_short": "Regular **-er** and **-ir** verbs use their present-tense person endings."
   },
   "present_perfect": {
-    "rule_short": "Use the present perfect form in the grammatical context shown by the English sentence."
+    "rule_short": "The present perfect is **haber** (he, has, ha, hemos, han) + past participle (-ado / -ido); irregular participles include hecho, dicho, escrito, visto, puesto, abierto."
   },
   "preterite.irregular.hacer": {
-    "rule_short": "Use the preterite irregular hacer form in the grammatical context shown by the English sentence."
+    "rule_short": "**Hacer** has an irregular preterite stem: hice, hiciste, hizo, hicimos, hicieron."
   },
   "preterite.irregular.other": {
-    "rule_short": "Use the preterite irregular other form in the grammatical context shown by the English sentence."
+    "rule_short": "Many common verbs have irregular preterite stems and no accents (tuve, estuve, pude, puse, vine, dije, traje, di, vi). Some -ir verbs change the stem in él and ellos (durmió, pidieron)."
   },
   "preterite.irregular.ser_ir": {
-    "rule_short": "Use the preterite irregular ser ir form in the grammatical context shown by the English sentence."
+    "rule_short": "**Ser** and **ir** share one preterite: fui, fuiste, fue, fuimos, fueron. Context tells you which verb it is."
   },
   "preterite.regular.ar": {
-    "rule_short": "Use the preterite regular ar form in the grammatical context shown by the English sentence."
+    "rule_short": "Regular **-ar** verbs form the preterite with -é, -aste, -ó, -amos, -aron (hablé, hablaste, habló, hablamos, hablaron)."
   },
   "preterite.regular.er_ir": {
-    "rule_short": "Use the preterite regular er ir form in the grammatical context shown by the English sentence."
+    "rule_short": "Regular **-er / -ir** verbs form the preterite with -í, -iste, -ió, -imos, -ieron (comí, comiste, comió, comimos, comieron)."
   },
   "pronoun.placement.gerund": {
     "rule_short": "Use the pronoun placement gerund form in the grammatical context shown by the English sentence."
@@ -255,7 +255,7 @@
     "rule_short": "Use the pronoun placement infinitive form in the grammatical context shown by the English sentence."
   },
   "pronoun.position.present": {
-    "rule_short": "Use the pronoun position present form in the grammatical context shown by the English sentence."
+    "rule_short": "Object pronouns go directly before the conjugated verb, after **no**: **no lo** veo, **me** llama."
   },
   "proverbs": {
     "rule_short": "Use the proverbs form in the grammatical context shown by the English sentence."
@@ -273,7 +273,7 @@
     "rule_short": "Daily reflexive verbs use a matching pronoun before the conjugated verb, such as me levanto or se viste."
   },
   "reflexive.expanded": {
-    "rule_short": "Use the reflexive expanded form in the grammatical context shown by the English sentence."
+    "rule_short": "Reflexive verbs need a pronoun that matches the subject (me, te, se, nos, se) before the conjugated verb: me despierto, se acuesta."
   },
   "register.academic": {
     "rule_short": "Use the register academic form in the grammatical context shown by the English sentence."
@@ -333,13 +333,13 @@
     "rule_short": "Use present-tense **ser** to identify a person or say what someone is."
   },
   "stem_change.e_i": {
-    "rule_short": "Use the stem change e i form in the grammatical context shown by the English sentence."
+    "rule_short": "In these **-ir** verbs the stressed **e** becomes **i** in yo, tú, él and ellos forms (pido, pides, pide, piden) but not in nosotros (pedimos)."
   },
   "stem_change.e_ie": {
-    "rule_short": "Use the stem change e ie form in the grammatical context shown by the English sentence."
+    "rule_short": "In stem-changing verbs, the stressed **e** becomes **ie** in yo, tú, él and ellos forms (pienso, piensas, piensa, piensan) but not in nosotros (pensamos)."
   },
   "stem_change.o_ue": {
-    "rule_short": "Use the stem change o ue form in the grammatical context shown by the English sentence."
+    "rule_short": "In stem-changing verbs, the stressed **o** becomes **ue** in yo, tú, él and ellos forms (duermo, duermes, duerme, duermen) but not in nosotros (dormimos)."
   },
   "subj.adverbial.a_menos_que": {
     "rule_short": "Use the subj adverbial a menos que form in the grammatical context shown by the English sentence."
@@ -408,7 +408,7 @@
     "rule_short": "Spanish subject pronouns are often omitted when the verb ending makes the subject clear."
   },
   "superlatives": {
-    "rule_short": "Use the superlatives form in the grammatical context shown by the English sentence."
+    "rule_short": "The superlative is **el / la / los / las (+ noun) + más / menos + adjective + de**, and **el mejor / el peor** for best and worst."
   },
   "syntax.multiclause": {
     "rule_short": "Use the syntax multiclause form in the grammatical context shown by the English sentence."
@@ -429,7 +429,7 @@
     "rule_short": "Use the topicalization form in the grammatical context shown by the English sentence."
   },
   "usted.ustedes": {
-    "rule_short": "Use the usted ustedes form in the grammatical context shown by the English sentence."
+    "rule_short": "**Usted** (formal, one person) and **ustedes** (plural, formal or informal) take the same verb forms as él and ellos."
   },
   "variation.regional": {
     "rule_short": "Use the variation regional form in the grammatical context shown by the English sentence."

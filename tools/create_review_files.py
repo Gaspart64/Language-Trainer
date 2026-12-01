@@ -52,13 +52,14 @@ for unit in curriculum['units']:
     group=by_unit.get(unit['id'],[])
     target=4 if unit['level'] in ('A1','A2') else 3
     priority.extend(group[:target])
-# Do not fabricate records to reach 150; add more actual items by unit until the limit.
+# Do not fabricate records to reach 150; add more actual items round-robin across populated units.
 if len(priority)<150:
     chosen={r[0] for r in priority}
-    for row in rows:
-        if row[0] not in chosen:
-            priority.append(row); chosen.add(row[0])
-            if len(priority)>=150: break
+    leftovers=[[r for r in by_unit.get(u['id'],[]) if r[0] not in chosen] for u in curriculum['units']]
+    while len(priority)<150 and any(leftovers):
+        for group in leftovers:
+            if group and len(priority)<150:
+                priority.append(group.pop(0))
 priority=priority[:150]
 write_csv(REVIEW/'review_sheet_priority.csv',priority)
 print(f'Wrote review rows: {len(rows)}; priority rows: {len(priority)} (no synthetic review rows)')
