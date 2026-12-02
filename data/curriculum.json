@@ -1611,16 +1611,6 @@
           "gender": "Masc"
         },
         {
-          "lemma": "México",
-          "pos": "PROPN",
-          "gloss": "Mexico"
-        },
-        {
-          "lemma": "Ana",
-          "pos": "PROPN",
-          "gloss": "Ana"
-        },
-        {
           "lemma": "Luis",
           "pos": "PROPN",
           "gloss": "Luis"
@@ -1905,7 +1895,151 @@
         "stem_change.e_i",
         "conocer.vs.saber"
       ],
-      "new_lemmas": []
+      "new_lemmas": [
+        {
+          "lemma": "pensar",
+          "pos": "VERB",
+          "gloss": "to think"
+        },
+        {
+          "lemma": "lección",
+          "pos": "NOUN",
+          "gloss": "lesson",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "fácil",
+          "pos": "ADJ",
+          "gloss": "easy"
+        },
+        {
+          "lemma": "empezar",
+          "pos": "VERB",
+          "gloss": "to begin, to start"
+        },
+        {
+          "lemma": "entender",
+          "pos": "VERB",
+          "gloss": "to understand"
+        },
+        {
+          "lemma": "pregunta",
+          "pos": "NOUN",
+          "gloss": "question",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "preferir",
+          "pos": "VERB",
+          "gloss": "to prefer"
+        },
+        {
+          "lemma": "cerrar",
+          "pos": "VERB",
+          "gloss": "to close"
+        },
+        {
+          "lemma": "perder",
+          "pos": "VERB",
+          "gloss": "to lose"
+        },
+        {
+          "lemma": "viaje",
+          "pos": "NOUN",
+          "gloss": "trip",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "dormir",
+          "pos": "VERB",
+          "gloss": "to sleep"
+        },
+        {
+          "lemma": "costar",
+          "pos": "VERB",
+          "gloss": "to cost"
+        },
+        {
+          "lemma": "volver",
+          "pos": "VERB",
+          "gloss": "to return, to come back"
+        },
+        {
+          "lemma": "encontrar",
+          "pos": "VERB",
+          "gloss": "to find"
+        },
+        {
+          "lemma": "recordar",
+          "pos": "VERB",
+          "gloss": "to remember"
+        },
+        {
+          "lemma": "almorzar",
+          "pos": "VERB",
+          "gloss": "to have lunch"
+        },
+        {
+          "lemma": "jugar",
+          "pos": "VERB",
+          "gloss": "to play (a game or sport)"
+        },
+        {
+          "lemma": "pedir",
+          "pos": "VERB",
+          "gloss": "to ask for, to order"
+        },
+        {
+          "lemma": "menú",
+          "pos": "NOUN",
+          "gloss": "menu",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "mesero",
+          "pos": "NOUN",
+          "gloss": "waiter",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "servir",
+          "pos": "VERB",
+          "gloss": "to serve"
+        },
+        {
+          "lemma": "repetir",
+          "pos": "VERB",
+          "gloss": "to repeat"
+        },
+        {
+          "lemma": "pescado",
+          "pos": "NOUN",
+          "gloss": "fish (as food)",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "seguir",
+          "pos": "VERB",
+          "gloss": "to follow"
+        },
+        {
+          "lemma": "palabra",
+          "pos": "NOUN",
+          "gloss": "word",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "vez",
+          "pos": "NOUN",
+          "gloss": "time, occasion",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "conocer",
+          "pos": "VERB",
+          "gloss": "to know (a person or place), to be familiar with"
+        }
+      ]
     },
     {
       "id": "A2.2",
@@ -1915,7 +2049,74 @@
         "reflexive.expanded",
         "frequency.adverbs"
       ],
-      "new_lemmas": []
+      "new_lemmas": [
+        {
+          "lemma": "despertarse",
+          "pos": "VERB",
+          "gloss": "to wake up"
+        },
+        {
+          "lemma": "acostarse",
+          "pos": "VERB",
+          "gloss": "to go to bed"
+        },
+        {
+          "lemma": "sentarse",
+          "pos": "VERB",
+          "gloss": "to sit down"
+        },
+        {
+          "lemma": "vestirse",
+          "pos": "VERB",
+          "gloss": "to get dressed"
+        },
+        {
+          "lemma": "rápido",
+          "pos": "ADJ",
+          "gloss": "fast"
+        },
+        {
+          "lemma": "sentirse",
+          "pos": "VERB",
+          "gloss": "to feel"
+        },
+        {
+          "lemma": "divertirse",
+          "pos": "VERB",
+          "gloss": "to have fun"
+        },
+        {
+          "lemma": "llamarse",
+          "pos": "VERB",
+          "gloss": "to be called"
+        },
+        {
+          "lemma": "preocuparse",
+          "pos": "VERB",
+          "gloss": "to worry"
+        },
+        {
+          "lemma": "examen",
+          "pos": "NOUN",
+          "gloss": "exam",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "nunca",
+          "pos": "ADV",
+          "gloss": "never"
+        },
+        {
+          "lemma": "normalmente",
+          "pos": "ADV",
+          "gloss": "usually"
+        },
+        {
+          "lemma": "frecuentemente",
+          "pos": "ADV",
+          "gloss": "often"
+        }
+      ]
     },
     {
       "id": "A2.3",
@@ -1926,7 +2127,58 @@
         "object.indirect",
         "pronoun.position.present"
       ],
-      "new_lemmas": []
+      "new_lemmas": [
+        {
+          "lemma": "lo",
+          "pos": "PRON",
+          "gloss": "him, it (direct object)"
+        },
+        {
+          "lemma": "las",
+          "pos": "PRON",
+          "gloss": "them (feminine, direct object)"
+        },
+        {
+          "lemma": "ver",
+          "pos": "VERB",
+          "gloss": "to see, to watch"
+        },
+        {
+          "lemma": "los",
+          "pos": "PRON",
+          "gloss": "them (masculine, direct object)"
+        },
+        {
+          "lemma": "invitar",
+          "pos": "VERB",
+          "gloss": "to invite"
+        },
+        {
+          "lemma": "dar",
+          "pos": "VERB",
+          "gloss": "to give"
+        },
+        {
+          "lemma": "decir",
+          "pos": "VERB",
+          "gloss": "to say, to tell"
+        },
+        {
+          "lemma": "mandar",
+          "pos": "VERB",
+          "gloss": "to send"
+        },
+        {
+          "lemma": "traer",
+          "pos": "VERB",
+          "gloss": "to bring"
+        },
+        {
+          "lemma": "nada",
+          "pos": "PRON",
+          "gloss": "nothing, anything"
+        }
+      ]
     },
     {
       "id": "A2.4",
@@ -1936,7 +2188,29 @@
         "preterite.regular.ar",
         "preterite.regular.er_ir"
       ],
-      "new_lemmas": []
+      "new_lemmas": [
+        {
+          "lemma": "ayer",
+          "pos": "ADV",
+          "gloss": "yesterday"
+        },
+        {
+          "lemma": "llegar",
+          "pos": "VERB",
+          "gloss": "to arrive"
+        },
+        {
+          "lemma": "cuenta",
+          "pos": "NOUN",
+          "gloss": "bill, check",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "pasado",
+          "pos": "ADJ",
+          "gloss": "last, past"
+        }
+      ]
     },
     {
       "id": "A2.5",
@@ -1947,7 +2221,35 @@
         "preterite.irregular.hacer",
         "preterite.irregular.other"
       ],
-      "new_lemmas": []
+      "new_lemmas": [
+        {
+          "lemma": "largo",
+          "pos": "ADJ",
+          "gloss": "long"
+        },
+        {
+          "lemma": "difícil",
+          "pos": "ADJ",
+          "gloss": "difficult"
+        },
+        {
+          "lemma": "concierto",
+          "pos": "NOUN",
+          "gloss": "concert",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "pastel",
+          "pos": "NOUN",
+          "gloss": "cake",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "poner",
+          "pos": "VERB",
+          "gloss": "to put, to place"
+        }
+      ]
     },
     {
       "id": "A2.6",
@@ -1957,7 +2259,40 @@
         "imperfect.regular",
         "imperfect.ser_ir_ver"
       ],
-      "new_lemmas": []
+      "new_lemmas": [
+        {
+          "lemma": "cuando",
+          "pos": "SCONJ",
+          "gloss": "when"
+        },
+        {
+          "lemma": "muy",
+          "pos": "ADV",
+          "gloss": "very"
+        },
+        {
+          "lemma": "bien",
+          "pos": "ADV",
+          "gloss": "well"
+        },
+        {
+          "lemma": "verdad",
+          "pos": "NOUN",
+          "gloss": "truth",
+          "gender": "Fem"
+        },
+        {
+          "lemma": "verano",
+          "pos": "NOUN",
+          "gloss": "summer",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "llover",
+          "pos": "VERB",
+          "gloss": "to rain"
+        }
+      ]
     },
     {
       "id": "A2.7",
@@ -1968,7 +2303,75 @@
         "comparatives",
         "superlatives"
       ],
-      "new_lemmas": []
+      "new_lemmas": [
+        {
+          "lemma": "mientras",
+          "pos": "SCONJ",
+          "gloss": "while"
+        },
+        {
+          "lemma": "porque",
+          "pos": "SCONJ",
+          "gloss": "because"
+        },
+        {
+          "lemma": "ganar",
+          "pos": "VERB",
+          "gloss": "to win"
+        },
+        {
+          "lemma": "más",
+          "pos": "ADV",
+          "gloss": "more"
+        },
+        {
+          "lemma": "menos",
+          "pos": "ADV",
+          "gloss": "less, fewer"
+        },
+        {
+          "lemma": "tan",
+          "pos": "ADV",
+          "gloss": "as, so"
+        },
+        {
+          "lemma": "como",
+          "pos": "SCONJ",
+          "gloss": "as, like (in comparisons)"
+        },
+        {
+          "lemma": "mayor",
+          "pos": "ADJ",
+          "gloss": "older, oldest"
+        },
+        {
+          "lemma": "mejor",
+          "pos": "ADJ",
+          "gloss": "better, best"
+        },
+        {
+          "lemma": "peor",
+          "pos": "ADJ",
+          "gloss": "worse, worst"
+        },
+        {
+          "lemma": "tren",
+          "pos": "NOUN",
+          "gloss": "train",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "menor",
+          "pos": "ADJ",
+          "gloss": "younger, youngest"
+        },
+        {
+          "lemma": "día",
+          "pos": "NOUN",
+          "gloss": "day",
+          "gender": "Masc"
+        }
+      ]
     },
     {
       "id": "A2.8",
@@ -1981,7 +2384,62 @@
         "usted.ustedes",
         "por.vs.para.basic"
       ],
-      "new_lemmas": []
+      "new_lemmas": [
+        {
+          "lemma": "terminar",
+          "pos": "VERB",
+          "gloss": "to finish"
+        },
+        {
+          "lemma": "despacio",
+          "pos": "ADV",
+          "gloss": "slowly"
+        },
+        {
+          "lemma": "favor",
+          "pos": "NOUN",
+          "gloss": "favor",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "nombre",
+          "pos": "NOUN",
+          "gloss": "name",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "señor",
+          "pos": "NOUN",
+          "gloss": "sir, Mr.",
+          "gender": "Masc"
+        },
+        {
+          "lemma": "usted",
+          "pos": "PRON",
+          "gloss": "you (formal singular)"
+        },
+        {
+          "lemma": "ustedes",
+          "pos": "PRON",
+          "gloss": "you (plural)"
+        },
+        {
+          "lemma": "ti",
+          "pos": "PRON",
+          "gloss": "you (after a preposition)"
+        },
+        {
+          "lemma": "gracias",
+          "pos": "INTJ",
+          "gloss": "thanks"
+        },
+        {
+          "lemma": "ayuda",
+          "pos": "NOUN",
+          "gloss": "help",
+          "gender": "Fem"
+        }
+      ]
     },
     {
       "id": "B1.1",

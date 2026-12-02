@@ -1,9 +1,9 @@
 # Verification summary
 
 Total curriculum units outlined: 44
-Total sentences present: 320
-Total minimum quota: 1360; shortfall: 1040
-Unique IDs: 320/320
+Total sentences present: 640
+Total minimum quota: 1360; shortfall: 720
+Unique IDs: 640/640
 Content schema/gate issues found: 0
 
 ## Counts by unit
@@ -16,14 +16,14 @@ Content schema/gate issues found: 0
 - A1.6 (A1): 40 sentences; quota 40; meets quota
 - A1.7 (A1): 40 sentences; quota 40; meets quota
 - A1.8 (A1): 40 sentences; quota 40; meets quota
-- A2.1 (A2): 0 sentences; quota 40; not populated
-- A2.2 (A2): 0 sentences; quota 40; not populated
-- A2.3 (A2): 0 sentences; quota 40; not populated
-- A2.4 (A2): 0 sentences; quota 40; not populated
-- A2.5 (A2): 0 sentences; quota 40; not populated
-- A2.6 (A2): 0 sentences; quota 40; not populated
-- A2.7 (A2): 0 sentences; quota 40; not populated
-- A2.8 (A2): 0 sentences; quota 40; not populated
+- A2.1 (A2): 40 sentences; quota 40; meets quota
+- A2.2 (A2): 40 sentences; quota 40; meets quota
+- A2.3 (A2): 40 sentences; quota 40; meets quota
+- A2.4 (A2): 40 sentences; quota 40; meets quota
+- A2.5 (A2): 40 sentences; quota 40; meets quota
+- A2.6 (A2): 40 sentences; quota 40; meets quota
+- A2.7 (A2): 40 sentences; quota 40; meets quota
+- A2.8 (A2): 40 sentences; quota 40; meets quota
 - B1.1 (B1): 0 sentences; quota 30; not populated
 - B1.2 (B1): 0 sentences; quota 30; not populated
 - B1.3 (B1): 0 sentences; quota 30; not populated
@@ -56,7 +56,7 @@ Content schema/gate issues found: 0
 ## Counts by level
 
 - A1: 320/320 drills
-- A2: 0/320 drills
+- A2: 320/320 drills
 - B1: 0/240 drills
 - B2: 0/240 drills
 - C1: 0/120 drills
