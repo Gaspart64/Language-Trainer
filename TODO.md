@@ -13,6 +13,9 @@
 - [x] Enrich each detailed correction with a clear reason: meaning and spelling/diacritic changes from available vocabulary, article/adjective agreement and annotated verb forms from token features, and subject omission or word order only when the target sentence and curated rules support it. Group phrase-level insertions where useful, and never invent a grammatical rationale.
 - [x] Use the attached `screenshots.pdf` as interaction reference only; create explanations from the project's own content and rules rather than copying text or example sentences from the cited book.
 
+## Offline interlinear reader
+- [x] Add a header-accessible Spanish reading view for passages up to 1,500 characters. Preserve punctuation and word order; provide an adjustable helper percentage that reveals frequent known English glosses beneath Spanish words; allow a word to be selected for its lemma, gloss, part of speech, morphology, and available alternatives; list revealed words in English. Work offline from bundled course vocabulary, and leave unknown words unglossed rather than inventing definitions.
+
 ## Remaining CEFR curriculum and content
 - [ ] Populate all 44 units in the provided A1–C2 outline. Minimum sentence counts: A1–A2 ≥40 per unit; B1–B2 ≥30 per unit; C1–C2 ≥20 per unit (≥1,360 total). Each unit has title, introduced concept IDs, and new lemmas with POS, gender where relevant, and English gloss. Include short rules (one plain-English sentence, ≤25 words), tables where useful, authored source metadata, token forms/lemmas/POS/features/concepts, hints where helpful, all natural Latin American Spanish alternatives, and rule overrides.
 - [ ] Respect the cumulative vocabulary/concept gate: a unit may use only lemmas and grammar concepts introduced in that unit or earlier. Aim for ~25–40 new lemmas per A1–A2 unit, ~40–60 at B1–B2, and ~60+ at C1–C2. Clearly document departures from PCIC placement.

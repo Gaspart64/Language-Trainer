@@ -4,6 +4,7 @@ import { loadState, saveState, completionRate, isUnitUnlocked, recordCompletion,
 import { buildWordHints, buildExplanationRows } from './learning-aids.js';
 import { escapeHtml, inlineMarkup, diffHtml, ruleLineHtml } from './render.js';
 import { correctedAnswerHtml } from './explanation-view.js';
+import { mountInterlinearReader } from './reader.js';
 
 const app = document.querySelector('#app');
 const toast = document.querySelector('#toast');
@@ -55,6 +56,7 @@ async function boot() {
     concepts = conceptData;
     errorRules = errorRuleData;
     document.querySelector('#settings-open').addEventListener('click', renderSettings);
+    document.querySelector('#reader-open').addEventListener('click', renderReader);
     renderHome();
   } catch (error) {
     app.innerHTML = `<section class="empty-state"><h1>Learning files are not available yet</h1><p>${safe(error.message)}</p><p>Check that the site is being served from its project root.</p></section>`;
@@ -106,6 +108,23 @@ function renderHome() {
     const first = curriculum.find((unit) => isUnitUnlocked(unit.id, curriculum, sentences, state));
     if (first) startUnit(first.id);
   });
+}
+
+function renderReader() {
+  active = null;
+  current = null;
+  answerState = null;
+  placementMode = false;
+  explanationOpen = false;
+  mountInterlinearReader(app, { sentences, curriculum, onHome: returnHomeFromReader, showToast });
+  const title = app.querySelector('.reader-heading h1');
+  title?.setAttribute('tabindex', '-1');
+  title?.focus();
+}
+
+function returnHomeFromReader() {
+  renderHome();
+  document.querySelector('#reader-open')?.focus();
 }
 
 function renderSettings() {
@@ -388,6 +407,7 @@ document.addEventListener('keydown', (event) => {
     document.querySelector('#explain-answer')?.focus();
     return;
   }
+  if (event.key === 'Escape' && document.querySelector('.reader-page')) { returnHomeFromReader(); return; }
   if (event.key === 'Escape' && active) renderHome();
   if (event.key === 'Enter' && answerState && active && !event.target.closest('button')) {
     event.preventDefault();

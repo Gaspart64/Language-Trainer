@@ -24,6 +24,10 @@ Each current A1 drill has an optional, collapsed **Hints** disclosure. It uses t
 
 Use the header moon/sun button to switch between day and night colors. The choice is saved with local progress and also applies to the full-screen Explain view.
 
+## Interlinear reader
+
+Open **Reader** from the header, paste up to 1,500 characters of Spanish, and choose **Read**. The helper reveals glosses for recognized words in descending frequency within the available course annotations, while preserving passage word order. Select a word to see its course lemma, English gloss, part of speech, and annotated morphology; revealed terms also appear in **Words in English**. Lookup uses the bundled A1 course vocabulary and works offline. Unknown words are left unglossed, and entries may be ambiguous; the current lesson vocabulary is awaiting tutor review.
+
 ## Content schema and adding units
 
 `data/curriculum.json` is the source for CEFR levels, unit titles, concept IDs, and new lemmas. `data/concepts.json` maps concept IDs to one-sentence rules and optional tables. `data/sentences.json` stores one drill per record; each `es` field is an array of accepted translations, `tokens` annotates the expected Spanish forms, and `review.status` tracks its review state. `data/error_rules.json` holds concept/error-specific feedback rules.
