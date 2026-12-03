@@ -112,3 +112,35 @@ html[data-theme="night"] .accent-soft{color:#dfbf7c}
 html[data-theme="night"] .explanation-disclosure{color:var(--ink);border-top-color:var(--line)}
 html[data-theme="night"] .explanation-disclosure li p{color:#c6c0b4}
 .explanation-rows .explain-change em{color:var(--muted)}
+
+
+/* Dictionary-backed Reader controls and attribution. */
+.reader-dictionary-status{margin:8px 0 0;color:var(--muted);font-size:12px;line-height:1.45}
+.reader-toolbar{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:12px 0}
+.reader-toolbar .secondary-button{padding:7px 10px;font-size:12px}
+.reader-examples select{flex:1 1 180px;min-width:0;max-width:100%;padding:6px 8px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:inherit}
+.reader-saved-count{margin-left:auto;color:var(--muted);font-size:12px;white-space:nowrap}
+.reader-course-badge{display:inline-block;margin-left:6px;padding:1px 5px;border:1px solid var(--line);border-radius:99px;color:var(--accent);font:500 10px/1.4 var(--sans);white-space:nowrap}
+.reader-saved-mark{margin-left:3px;color:#9a7627;font:500 12px var(--sans)}
+.reader-no-entry{display:block;color:var(--muted);font:italic 10px/1.15 var(--sans);white-space:nowrap}
+.reader-no-entry-detail{color:var(--muted);font-size:13px;line-height:1.5}
+.reader-no-entry-detail strong{color:var(--red)}
+.reader-entry-label{grid-column:1/-1;color:var(--accent);font-size:10px;font-weight:650;letter-spacing:.06em;text-transform:uppercase}
+.reader-entry.is-alternative{opacity:.9}
+.reader-fallback-note{font-style:italic}
+.reader-senses{grid-column:1/-1;color:var(--muted);font-size:12px}
+.reader-senses summary{width:max-content;max-width:100%;cursor:pointer;color:var(--accent)}
+.reader-senses ol{padding-left:19px;margin:5px 0}
+.reader-segments,.reader-source-note{color:var(--muted);font-size:12px;line-height:1.5}
+.reader-source-credit,.reader-footer-attribution{margin:7px 0 0;color:var(--muted);font-size:11px;line-height:1.5;overflow-wrap:anywhere}
+.reader-source-credit a,.reader-footer-attribution a,.reader-disclaimer a{color:var(--accent)}
+.reader-rules{max-width:950px;margin:10px auto;color:var(--muted);font-size:12px}
+.reader-rules summary{width:max-content;cursor:pointer;color:var(--accent);font-weight:600}
+.reader-rules ul{padding-left:20px;line-height:1.55}
+.reader-save-control{margin:5px 0 10px}
+.reader-save-control .secondary-button{padding:6px 9px;font-size:12px}
+.reader-vocab-row{grid-template-columns:minmax(54px,.7fr) 15px minmax(0,1.2fr)}
+.reader-vocab-row .reader-course-badge{grid-column:1/-1;margin:0;width:max-content}
+html[data-theme="night"] .reader-course-badge{border-color:#575245}
+html[data-theme="night"] .reader-no-entry-detail strong{color:var(--red)}
+@media(max-width:520px){.reader-toolbar{gap:6px}.reader-toolbar .secondary-button{font-size:11px;padding:7px 8px}.reader-saved-count{width:100%;margin-left:0}.reader-rules{font-size:11px}.reader-dictionary-status{font-size:11px}}

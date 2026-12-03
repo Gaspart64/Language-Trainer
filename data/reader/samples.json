@@ -1,0 +1,55 @@
+{
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.es",
+  "attribution_note": "The underlying works are public domain. These excerpts are reproduced from the cited Spanish Wikisource transcriptions, which state CC BY-SA 4.0. Excerpts are continuous, unmodernized selections; no translation is included.",
+  "samples": [
+    {
+      "id": "don-quijote",
+      "title": "El ingenioso hidalgo Don Quijote de la Mancha",
+      "author": "Miguel de Cervantes",
+      "section": "Parte primera, capítulo primero",
+      "edition": "1905 Spanish edition transcription on Wikisource",
+      "text": "En un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempo que vivía un hidalgo de los de lanza en astillero, adarga antigua, rocín flaco y galgo corredor. Una olla de algo más vaca que carnero, salpicón las más noches, duelos y quebrantos los sábados, lantejas los viernes, algún palomino de añadidura los domingos, consumían las tres partes de su hacienda. El resto della concluían sayo de velarte, calzas de velludo para las fiestas, con sus pantuflos de lo mismo, y los días de entre semana se honraba con su vellorí de lo más fino.",
+      "source_name": "Wikisource en español",
+      "source_url": "https://es.wikisource.org/wiki/El_ingenioso_hidalgo_Don_Quijote_de_la_Mancha_(1905)/Tomo_I/Cap%C3%ADtulo_I",
+      "source_revision_url": "https://es.wikisource.org/w/index.php?title=El_ingenioso_hidalgo_Don_Quijote_de_la_Mancha_(1905)/Tomo_I/Cap%C3%ADtulo_I&oldid=1420662",
+      "source_text_license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "lazarillo",
+      "title": "La vida de Lazarillo de Tormes y de sus fortunas y adversidades",
+      "author": "Anónimo",
+      "section": "Tratado primero",
+      "edition": "1921 transcription on Wikisource; the work was first published in 1554",
+      "text": "Mi viuda madre, como sin marido y sin abrigo se viese, determinó arrimarse a los buenos por ser uno dellos, y vínose a vivir a la ciudad, y alquiló una casilla, y metióse a guisar de comer a ciertos estudiantes, y lavaba la ropa a ciertos mozos de caballos del comendador de la Magdalena, de manera que fué frecuentando las caballerizas. Ella y un hombre moreno de aquellos que las bestias curaban vinieron en conoscimiento. Este, algunas veces se venía a nuestra casa y se iba a la mañana. Otras veces, de día llegaba a la puerta, en achaque de comprar huevos, y entrábase en casa.",
+      "source_name": "Wikisource en español",
+      "source_url": "https://es.wikisource.org/wiki/El_Lazarillo_de_Tormes/Tratado_primero",
+      "source_revision_url": "https://es.wikisource.org/w/index.php?title=El_Lazarillo_de_Tormes/Tratado_primero&oldid=1648197",
+      "source_text_license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "la-vida-es-sueno",
+      "title": "La vida es sueño",
+      "author": "Pedro Calderón de la Barca",
+      "section": "Jornada primera, escena primera",
+      "edition": "Wikisource transcription based on a scanned edition; the source page links the scan",
+      "text": "Hipogrifo violento\nQue corriste parejas con el viento,\n¿Dónde, rayo sin llama,\nPájaro sin matiz, pez sin escama,\nY bruto sin instinto\nNatural, al confuso laberinto\nDestas desnudas peñas\nTe desbocas, arrastras y despeñas?\nQuédate en este monte,\nDonde tengan los brutos su Faetonte;\nQue yo, sin más camino\nQue el que me dan las leyes del destino.\nCiega y desesperada,\nBajaré la aspereza enmarañada\nDeste monte eminente,\nQue arruga al sol el ceño de su frente.",
+      "source_name": "Wikisource en español",
+      "source_url": "https://es.wikisource.org/wiki/La_vida_es_sue%C3%B1o/I",
+      "source_revision_url": "https://es.wikisource.org/w/index.php?title=La_vida_es_sue%C3%B1o/I&oldid=1643271",
+      "source_text_license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "la-regenta",
+      "title": "La Regenta",
+      "author": "Leopoldo Alas, Clarín",
+      "section": "Capítulo I",
+      "edition": "Wikisource transcription of the public-domain novel",
+      "text": "La heroica ciudad dormía la siesta. El viento Sur, caliente y perezoso, empujaba las nubes blanquecinas que se rasgaban al correr hacia el Norte. En las calles no había más ruido que el rumor estridente de los remolinos de polvo, trapos, pajas y papeles que iban de arroyo en arroyo, de acera en acera, de esquina en esquina revolando y persiguiéndose, como mariposas que se buscan y huyen y que el aire envuelve en sus pliegues invisibles.",
+      "source_name": "Wikisource en español",
+      "source_url": "https://es.wikisource.org/wiki/La_Regenta/Cap%C3%ADtulo_I",
+      "source_revision_url": "https://es.wikisource.org/w/index.php?title=La_Regenta/Cap%C3%ADtulo_I&oldid=1391646",
+      "source_text_license": "CC BY-SA 4.0"
+    }
+  ]
+}

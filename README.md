@@ -28,7 +28,33 @@ Use the header moon/sun button to switch between day and night colors. The choic
 
 ## Interlinear reader
 
-Open **Reader** from the header, paste up to 1,500 characters of Spanish, and choose **Read**. The helper reveals glosses for recognized words in descending frequency within the available course annotations, while preserving passage word order. Select a word to see its course lemma, English gloss, part of speech, and annotated morphology; revealed terms also appear in **Words in English**. Lookup uses the bundled A1 course vocabulary and works offline. Unknown words are left unglossed, and entries may be ambiguous; the current lesson vocabulary is awaiting tutor review.
+Open **Reader** from the header, paste up to 1,500 characters of Spanish, and choose **Read**. The helper ranks distinct passage words using wordfreq's Spanish global lemma-frequency scores, counts known and unknown words in its denominator, and reports “N of M words glossed.” The app requests only initial-letter dictionary shards needed for that passage. Once the service worker has cached those shards, the passage lookup works offline. A word sheet shows the selected lemma, source senses and morphology, all candidate readings, contextual auto-pick status, and any course-vocabulary badge. Unknown forms explicitly show “no entry”; the Reader does not fabricate definitions. Inflection glosses are rule-generated, with italicized lemma-gloss fallback when a form rule is uncertain. Machine-selected glosses are not tutor-approved.
+
+### Build and verify the Reader dictionary
+
+Install the pinned build dependency and build the lexicon from the Kaikki English-Wiktionary Spanish JSONL source:
+
+```bash
+python3 -m pip install -r requirements-reader.txt
+python3 tools/build_reader_lexicon.py
+python3 tools/verify_reader_data.py
+node tools/verify_reader_coverage.mjs
+node tools/verify_reader_gold.mjs
+python3 tests/test_reader_lexicon_builder.py
+python3 tests/test_reader_reviews.py
+```
+
+The default build requires at least 15,000 glossed headwords, produces separate form and lemma/sense shards, and enforces a 4 MiB gzip ceiling across the Reader JSON data. The source dump is cached under ignored `.cache/reader-lexicon/`; it is not included in the app. For reproducibility, the build records the actual download timestamp in its manifest. Kaikki currently labels its filtered postprocessed dump deprecated, so a future upstream removal may require a raw Wiktextract extraction and filtering step. See `CREDITS.md` for the data attribution and license terms.
+
+For the phone-sized offline browser smoke test, build and serve the static output in one terminal, then run the Playwright script in another (Python Playwright and Chromium are required): `python3 tools/build.py`, `python3 -m http.server 8000 --directory dist`, and `python3 tools/browser_reader_smoke.py --url http://127.0.0.1:8000/`.
+
+Reader words in the current passage can be exported as a tutor-review CSV. Import a completed CSV into a reviewed-sample-gloss JSON file with:
+
+```bash
+python3 tools/import_reader_reviews.py tutor-review.csv --output data/reader/reviewed-sample-glosses.json
+```
+
+Imported rows remain machine-generated unless the CSV has an explicit tutor decision of `APPROVE`. Blank decisions are never treated as approval. Use `npm run reader:review-import -- tutor-review.csv --output data/reader/reviewed-sample-glosses.json` to import a file.
 
 ## Content schema and adding units
 

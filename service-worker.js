@@ -1,12 +1,12 @@
 // Network-first: while online, every visit fetches the newest files (and refreshes the cache), so a new deploy
 // shows up without anyone bumping a version number. When offline, the cached copies are used.
 // Bump CACHE only to force old caches to be deleted (e.g. after removing files).
-const CACHE = 'esdrills-v5';
+const CACHE = 'esdrills-v6';
 const CORE = [
-  './', './index.html', './manifest.webmanifest', './service-worker.js',
-  './app/main.js', './app/checker.js', './app/content.js', './app/state.js', './app/learning-aids.js', './app/reader.js', './app/render.js', './app/explanation-view.js', './app/styles.css',
+  './', './index.html', './manifest.webmanifest', './service-worker.js', './CREDITS.md',
+  './app/main.js', './app/checker.js', './app/content.js', './app/state.js', './app/learning-aids.js', './app/reader.js', './app/reader-runtime.js', './app/reader-data.js', './app/render.js', './app/explanation-view.js', './app/styles.css',
   './icons/icon.svg',
-  './data/curriculum.json', './data/concepts.json', './data/sentences.json', './data/error_rules.json',
+  './data/curriculum.json', './data/concepts.json', './data/sentences.json', './data/error_rules.json', './data/reader/samples.json', './data/reader/manifest.json',
 ];
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(CORE)).then(() => self.skipWaiting()));
@@ -18,10 +18,12 @@ self.addEventListener('fetch', (event) => {
   const request = event.request;
   if (request.method !== 'GET' || new URL(request.url).origin !== self.location.origin) return;
   event.respondWith(
-    fetch(request).then((response) => {
+    fetch(request).then(async (response) => {
       if (response.ok) {
         const copy = response.clone();
-        caches.open(CACHE).then((cache) => cache.put(request, copy));
+        try {
+          await caches.open(CACHE).then((cache) => cache.put(request, copy));
+        } catch { /* Keep the network response usable if browser storage is full or unavailable. */ }
       }
       return response;
     }).catch(() => caches.match(request).then((cached) => {

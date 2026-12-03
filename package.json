@@ -5,6 +5,11 @@
   "type": "module",
   "scripts": {
     "test": "node --test tests/*.test.js",
+    "reader:build": "python3 tools/build_reader_lexicon.py",
+    "reader:verify": "python3 tools/verify_reader_data.py",
+    "reader:coverage": "node tools/verify_reader_coverage.mjs",
+    "reader:gold": "node tools/verify_reader_gold.mjs",
+    "reader:review-import": "python3 tools/import_reader_reviews.py",
     "build": "python3 tools/build.py"
   }
 }
