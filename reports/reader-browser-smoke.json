@@ -1,0 +1,18 @@
+{
+  "run_at": "2026-12-03T05:43:20+00:00",
+  "base_url": "http://127.0.0.1:8000/",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "flow": [
+    "app loaded and service worker controls page",
+    "settings unlock-all change returns to home",
+    "paste/read, slider to 100%, tap on es shows ser detail",
+    "offline reload reopens cached app and passage dictionary"
+  ],
+  "browser": "156.0.8078.73",
+  "horizontal_overflow_px": 0,
+  "page_errors": [],
+  "ok": true
+}

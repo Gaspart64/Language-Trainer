@@ -1,0 +1,28 @@
+{
+  "passages": [
+    {
+      "id": "wikinews-mexico-earthquake",
+      "genre": "news",
+      "title": "Una semana después del terremoto, México cuenta 98 muertos, 1997 réplicas y fuertes daños en dos estados",
+      "author": "Wikinoticias contributors",
+      "published": "2017-09-14",
+      "text": "Una semana después del terremoto magnitud 8.2 registrado en el sureste de México, las autoridades de ese país confirmaron la cifra de 98 muertos. En un acto público, el presidente Enrique Peña Nieto aseguró que «hasta ahora 98 personas han fallecido» a causa del sismo del 7 de septiembre.",
+      "source_url": "https://es.wikinews.org/w/index.php?title=Una_semana_despu%C3%A9s_del_terremoto,_M%C3%A9xico_cuenta_98_muertos,_1997_r%C3%A9plicas_y_fuertes_da%C3%B1os_en_dos_estados&oldid=613409",
+      "license": "CC BY 4.0 (article footer; legacy site pages may also show CC BY 2.5)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "use": "Coverage-only fixture; not a built-in sample."
+    },
+    {
+      "id": "wikisource-bernarda-dialogue",
+      "genre": "dialogue",
+      "title": "La casa de Bernarda Alba, Acto I",
+      "author": "Federico García Lorca",
+      "published": "1936",
+      "text": "¿Por qué no me das para mi niña, Poncia?\nEntra y llévate también un puñado de garbanzos. ¡Hoy no se dará cuenta!\n¡Bernarda!",
+      "source_url": "https://es.wikisource.org/w/index.php?title=La_casa_de_Bernarda_Alba/Acto_I&oldid=1635528",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.es",
+      "use": "Coverage-only fixture; not a built-in sample."
+    }
+  ]
+}
